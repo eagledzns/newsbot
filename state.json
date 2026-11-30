@@ -47,115 +47,117 @@
   }
  },
  "coverage": {
+  "972a4d6c1f56": 5,
   "dc613864a692": 3,
-  "972a4d6c1f56": 4,
+  "805504b77c44": 6,
   "6961784d97af": 4,
-  "36aa70caa437": 6,
   "9ec1c7d1d56d": 2,
-  "805504b77c44": 4,
-  "8396f2981444": 3,
   "1cff6bb0d84f": 5,
+  "616005fc3c3a": 4,
+  "4dbb674ad335": 3,
+  "40fdb805d94b": 6,
+  "8396f2981444": 2,
   "3ac428c1801d": 4,
   "4fb0bddbdf77": 2,
+  "25646fbf940c": 3,
   "1fb119578cc2": 5,
-  "6b7a91ef0cda": 5,
-  "76eadb452e83": 5,
   "eeaa77bbb736": 3,
   "38cb6caff21d": 4,
   "04e7639f1742": 2,
   "8a75de0fef17": 2,
   "0cb092b55ba4": 4,
-  "464704361559": 2,
   "626e287dcba1": 3,
-  "50f04a96fe3c": 2,
-  "eefc4e5a96a9": 5,
+  "619052d0729e": 5,
+  "bfeaa2e9c2d3": 4,
   "64634bf70974": 2,
+  "ed89edfd0db0": 2,
   "18b1cf287f3c": 2,
   "857e058c08e3": 3,
   "1705e829b007": 3,
   "dc53c26429fd": 3,
+  "b25f1652c8b2": 2,
   "4c898674d4e3": 6,
   "77ce028c57c6": 2,
-  "616005fc3c3a": 2,
   "afb14d5c9568": 2,
-  "619052d0729e": 4,
-  "bfeaa2e9c2d3": 3,
-  "c2ea43c962c6": 5,
+  "358a697a26df": 4,
+  "2584db1887c9": 8,
   "06537e7a6eed": 5,
   "15f2ec94020a": 7,
-  "3a4ce7270253": 6,
-  "6963842a3dee": 6,
   "634714f05ec8": 2,
-  "3dd25224bd3e": 2,
-  "24b29604576d": 3,
+  "99338fa6c51d": 2,
+  "c2ea43c962c6": 5,
+  "3a4ce7270253": 6,
   "1e228168df83": 3,
   "d41f001085ef": 2,
-  "38a99de9a186": 2,
   "66f2248be5eb": 2,
   "7407bd74a267": 2,
-  "ff29a57940c2": 5,
-  "4ecdf9e3d397": 5,
   "43e1aa2ed5f7": 2,
   "ec12122ad3d6": 5,
+  "7d2200d82134": 3,
   "1425ed0e1ff1": 2,
-  "ad3e0452d8e1": 4,
   "7f186dcb878e": 6,
-  "68441ce2c897": 2,
-  "742e23a54961": 4,
-  "73cdb675d77f": 2,
+  "76eadb452e83": 3,
   "56f3d26240a0": 2,
   "e6f054bf8723": 3,
-  "d7ac85f5ce42": 4,
   "971d0667947a": 7,
+  "50ded80573a9": 3,
   "405d9ed0e95d": 2,
   "a08848c32eb4": 2,
   "87ca2eeb17ae": 2,
+  "742e23a54961": 4,
+  "f51a402d4007": 2,
+  "ad3e0452d8e1": 3,
   "591dff46288f": 3,
   "6ba5b05cce14": 5,
-  "f51a402d4007": 2,
-  "f8a36e7e2f93": 3,
   "b418cb5fb366": 2,
+  "41003994a40b": 3,
   "8bd38ba72a26": 2,
   "0b191c4e694a": 4,
-  "41003994a40b": 3,
   "8443e455f2f7": 2,
+  "3c50dc9d57e0": 2,
   "343011b25e7a": 2,
   "fa989f5330c0": 2,
-  "3a56fca5cb0d": 2,
   "3ee775819886": 2,
-  "a45a78843d21": 2,
+  "b8193b51e944": 2,
+  "8e74fc255d30": 2,
+  "36aa70caa437": 5,
   "253a01d92e9b": 3,
+  "a45a78843d21": 2,
   "62e3c6fe44bd": 3,
   "1fbcae144b24": 3,
-  "e1025a128cfd": 5,
-  "00c27d711699": 5,
-  "b36551dd7540": 2,
   "4dfd6e815706": 2,
-  "3f66e931b185": 4,
+  "b36551dd7540": 2,
+  "673f4a2f12aa": 2,
   "6eb6cb889ce9": 3,
   "6adf68a39284": 4,
+  "57bb3c2e3953": 2,
   "78bab14cccde": 2,
   "63895387850f": 2,
-  "66da3c4d8d2b": 2,
-  "def67901be1b": 2,
+  "24b29604576d": 2,
+  "e1025a128cfd": 5,
+  "9374132fbadc": 2,
   "b796f7663f51": 2,
   "dbee0a907877": 2,
-  "01394a427b74": 2,
   "5782e6423d53": 2,
+  "01394a427b74": 2,
   "a829cfb5fc73": 4,
+  "b9149759d2cd": 2,
   "d6ab47adfff5": 2,
+  "00c27d711699": 4,
+  "e0390b68a8af": 2,
   "d5e7a74d858a": 2,
-  "584a951f5160": 2,
-  "7d2200d82134": 2,
+  "3f66e931b185": 3,
+  "f7efd3d4b107": 2,
   "0339b1d414bc": 2,
-  "991456088365": 2,
+  "eeeaeb69c1b2": 2,
   "13dd5234f09c": 2,
+  "7ed4876a40ae": 2,
   "5287f2d7e709": 2,
   "24fb64cc813e": 2,
   "67374b14c9c8": 3,
-  "25646fbf940c": 2,
-  "15b657c5b971": 4,
   "d3cd6e0a0eb6": 2,
+  "d7ac85f5ce42": 2,
+  "ff29a57940c2": 3,
   "54a90cd3b4b7": 2,
   "0c259d618fb9": 2,
   "12885cc14c5a": 2,
@@ -163,54 +165,30 @@
   "0258ca8dac0d": 2,
   "962c53dd82a6": 2,
   "a76b9bd01d63": 2,
+  "15b657c5b971": 4,
   "73d682ab4b81": 2,
   "eba6fc9b2bc6": 3,
+  "336affbc5a27": 3,
   "e0b0aee31d6c": 2,
   "e0c4a625e87e": 3,
-  "8d20d522a7b3": 2,
   "2f14a284f35b": 2,
   "025047a87b84": 2,
-  "f590a9dbf9a0": 2,
+  "e1d0600df6fa": 2,
   "b3339700610f": 3,
-  "a22a979fb8fc": 2,
-  "50ded80573a9": 2,
-  "fbc861c0d11c": 2,
   "4298305929b6": 2,
+  "fbc861c0d11c": 2,
   "b9ca3d040e23": 3,
   "b5d3ea909a43": 2,
+  "d9188debcf15": 2,
   "1f2068daa5d5": 2,
-  "3d897e3605f1": 2,
   "f5bbc0ea26b9": 2,
-  "59123c3e2869": 2,
   "858dcabc5e41": 2,
+  "59123c3e2869": 2,
   "2164eff7d9ae": 3,
   "4b4cd9a8ce9d": 2,
   "30796fa5cbd8": 2
  },
  "posted": {
-  "vt:2b93fbdf27d4": {
-   "at": 1795834667.1156697,
-   "toks": [
-    "change",
-    "colorado",
-    "could",
-    "get",
-    "pace",
-    "resort",
-    "snow"
-   ],
-   "score": 6.03
-  },
-  "vt:8b482cb4213b": {
-   "at": 1795834667.1156697,
-   "toks": [
-    "cub",
-    "hiromi",
-    "itoh",
-    "sign"
-   ],
-   "score": 5.62
-  },
   "vt:c266b2241192": {
    "at": 1795835267.0070415,
    "toks": [
@@ -14181,69 +14159,70 @@
     "up"
    ],
    "score": 5.62
+  },
+  "vt:483f2e908c90": {
+   "at": 1796007591.0146358,
+   "toks": [
+    "account",
+    "dell",
+    "funded",
+    "he",
+    "michael",
+    "still",
+    "trump",
+    "unclaimed"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
    {
-    "title": "গুলশান আরা আহমেদ",
-    "views": 1847,
-    "ratio": 10,
-    "lang": "bn",
-    "link": "https://bn.wikipedia.org/wiki/গুলশান_আরা_আহমেদ"
-   },
-   {
-    "title": "Bronson Reed",
-    "views": 705423,
+    "title": "Mike Love",
+    "views": 428230,
     "ratio": 10,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Bronson_Reed"
+    "link": "https://en.wikipedia.org/wiki/Mike_Love"
    },
    {
-    "title": "Archaic smile",
-    "views": 262694,
+    "title": "2026 Spanish general election",
+    "views": 275039,
+    "ratio": 8.1,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+   },
+   {
+    "title": "The Beach Boys",
+    "views": 216312,
     "ratio": 10,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Archaic_smile"
+    "link": "https://en.wikipedia.org/wiki/The_Beach_Boys"
    },
    {
-    "title": "Jess Wilson",
-    "views": 140649,
-    "ratio": 8.4,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Jess_Wilson"
-   },
-   {
-    "title": "2026 Victorian state election",
-    "views": 106115,
-    "ratio": 8.8,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/2026_Victorian_state_election"
-   },
-   {
-    "title": "The Feeling of Power",
-    "views": 104480,
+    "title": "Al Jardine",
+    "views": 141007,
     "ratio": 10,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/The_Feeling_of_Power"
+    "link": "https://en.wikipedia.org/wiki/Al_Jardine"
+   },
+   {
+    "title": "Brian Wilson",
+    "views": 130253,
+    "ratio": 10,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/Brian_Wilson"
+   },
+   {
+    "title": "Dennis Wilson",
+    "views": 117092,
+    "ratio": 10,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/Dennis_Wilson"
    }
   ]
  },
  "us_posted": {
-  "us:2b93fbdf27d4": {
-   "at": 1795834667.1156697,
-   "toks": [
-    "change",
-    "colorado",
-    "could",
-    "get",
-    "pace",
-    "resort",
-    "snow"
-   ],
-   "score": 6.03
-  },
   "us:412733412734": {
    "at": 1795835267.0070415,
    "toks": [
@@ -16248,6 +16227,31 @@
     "valle"
    ],
    "score": 6.32
+  },
+  "us:0f630b218d0c": {
+   "at": 1796007591.0146358,
+   "toks": [
+    "al",
+    "jardine"
+   ],
+   "score": 7.96
+  },
+  "us:8132d0cc90b7": {
+   "at": 1796007591.0146358,
+   "toks": [
+    "election",
+    "general",
+    "spanish"
+   ],
+   "score": 7.95
+  },
+  "us:976b4c0d72f7": {
+   "at": 1796007591.0146358,
+   "toks": [
+    "brian",
+    "wilson"
+   ],
+   "score": 7.94
   }
  }
 }
