@@ -127,7 +127,7 @@
   }
  },
  "coverage": {
-  "a7733a112f6d": 6,
+  "1d13c99eb106": 5,
   "25a2f12c173f": 11,
   "336be15b48d6": 2,
   "c70ba5fce788": 2,
@@ -144,8 +144,6 @@
   "7ecdb08c0d78": 3,
   "af5e6a6a9134": 2,
   "b2dccaca2438": 3,
-  "3e4845342448": 2,
-  "d83d5884a0f2": 2,
   "20a627ca1b3b": 3,
   "2c8bd24c03e8": 3,
   "568bd45bdd81": 2,
@@ -153,6 +151,7 @@
   "4393ecf36133": 2,
   "84f82747a875": 4,
   "3dabbeea4c53": 3,
+  "621954e87a44": 3,
   "93631e49f34b": 3,
   "b8a88bc81c50": 5,
   "fe1ffa22c6b7": 3,
@@ -163,6 +162,8 @@
   "a803d0c7c19d": 2,
   "0268eaa0613c": 3,
   "28655f4624bc": 2,
+  "7b499e9d5b3e": 3,
+  "7637fa802549": 3,
   "bedda6a3cde5": 2,
   "cc4fb5d7ffb7": 2,
   "173f039a6c78": 3,
@@ -176,21 +177,21 @@
   "c46b178f6eb3": 4,
   "0134c52a7f36": 2,
   "8a6880bcd946": 2,
+  "ff699466ed18": 3,
   "570126cd45c7": 2,
-  "d975b367e812": 2,
+  "2919062f8abe": 3,
   "b1dff1e66819": 2,
   "6714ffcde34a": 2,
   "7663f03c9ff8": 2,
   "ca6fc06d174c": 4,
   "9b70b45ccf0c": 2,
   "4dbd5e4c08e9": 2,
-  "5631f8a51818": 2,
   "32bda678ec91": 4,
   "8f75245d803b": 2,
   "ddfaa95eaff2": 2,
   "0234a86bf74d": 2,
+  "cbf5f52d3f2a": 2,
   "f59f236e40c3": 2,
-  "7637fa802549": 2,
   "21058782bcbb": 2,
   "1776715814af": 3,
   "6443c54e660b": 2,
@@ -198,14 +199,12 @@
   "76a40d39cb73": 2,
   "2cb913cda44d": 2,
   "92292449494f": 2,
-  "621954e87a44": 2,
-  "2d176d2db7c6": 2,
   "db333993f0f8": 2,
   "fbf704bce451": 2,
   "155e712cadf8": 2,
   "f7cf67a840ed": 2,
-  "262c759de5ac": 2,
   "c4ff1c2636a1": 2,
+  "262c759de5ac": 2,
   "e547d264656f": 2,
   "003173b75d41": 2,
   "aadab43598e1": 2,
@@ -219,11 +218,13 @@
   "15ba78d929c6": 2,
   "d5c2427886c7": 2,
   "fd5220df221c": 2,
+  "70e1fb0d32d2": 2,
   "af40eb8d7883": 2,
   "67fa4ccd58c1": 3,
   "f0dc8f093905": 3,
   "be324efe96ef": 2,
-  "0b452bcfca5f": 3,
+  "79884a84057a": 2,
+  "b0a57d9ba2b7": 2,
   "4224f4dc2186": 2,
   "c981eeb03f90": 2,
   "ac23b8c4d310": 2,
@@ -233,31 +234,13 @@
   "ceac1d8cb30c": 2,
   "c1265bef2640": 2,
   "7f6f4fb957a2": 2,
+  "0b452bcfca5f": 2,
   "3ecb5914b26c": 2,
   "5a02e802bb7d": 2,
   "d9920b897873": 2,
   "e83a53956896": 3
  },
  "posted": {
-  "vt:8a5993affc44": {
-   "at": 1796253186.9472857,
-   "toks": [
-    "appeal",
-    "authorize",
-    "close",
-    "death",
-    "execution",
-    "federal",
-    "hasan",
-    "judge",
-    "look",
-    "military",
-    "nidal",
-    "penalty",
-    "stay"
-   ],
-   "score": 5.62
-  },
   "vt:62aaf8724952": {
    "at": 1796253486.2302709,
    "toks": [
@@ -11857,6 +11840,43 @@
     "terminator"
    ],
    "score": 5.62
+  },
+  "vt:4d2316f806e8": {
+   "at": 1796426096.7946064,
+   "toks": [
+    "biggest",
+    "download",
+    "easier",
+    "game",
+    "gta",
+    "just",
+    "made",
+    "much",
+    "name",
+    "one",
+    "pc",
+    "piracy",
+    "port",
+    "rockstar",
+    "unofficial",
+    "vi"
+   ],
+   "score": 6.03
+  },
+  "vt:5ae9b7f211e2": {
+   "at": 1796426096.7946064,
+   "toks": [
+    "ai",
+    "below",
+    "crypto",
+    "market",
+    "panic",
+    "quantum",
+    "sink",
+    "trillion",
+    "value"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13248,6 +13268,20 @@
     "vladimir"
    ],
    "score": 6.03
+  },
+  "us:aca18259bfee": {
+   "at": 1796426096.7946064,
+   "toks": [
+    "adida",
+    "classic",
+    "coronado",
+    "greig",
+    "monsignor",
+    "munir",
+    "pace",
+    "vs"
+   ],
+   "score": 7.11
   }
  }
 }
