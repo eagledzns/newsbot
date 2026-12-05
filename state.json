@@ -1,15 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/trump-steps-away-iran-deal-azerbaijan-calls-peace": {
-   "title": "Trump Walks Away From Iran Deal as Tensions Rise",
-   "desc": "Trump says the US is no longer seeking a deal with Iran; Azerbaijan urges a peaceful solution and warns against Iran developing nuclear weapons.",
-   "ts": 1796197276
-  },
-  "https://www.nutshelltoday.com/article/salahuddin-warns-neighbour-stay-out": {
-   "title": "“Stay Out of Bangladesh’s Affairs”, Salahuddin Warns Neighbouring Country",
-   "desc": "Home Minister Salahuddin Ahmed told a neighbour to stay out of Bangladesh's affairs, accusing Sheikh Hasina of plotting from across the border.",
-   "ts": 1796197253
-  },
   "https://www.nutshelltoday.com/article/rmg-exports-slip-amid-unrest": {
    "title": "RMG Exports Slip Just 0.4% Despite a Month of Unrest",
    "desc": "Garment exports fell 0.4% year-on-year to $3.13bn in November despite production disruptions at more than 200 factories and an ongoing wage dispute.",
@@ -112,35 +102,38 @@
   }
  },
  "coverage": {
-  "817406c1f8bc": 8,
+  "817406c1f8bc": 9,
   "d0b9a0089f59": 3,
   "2902d0345195": 3,
   "4a7cd41f3628": 5,
-  "2b3cdbe7bd33": 4,
-  "bbbd727ff3ec": 7,
   "6da4c8b55ff4": 6,
+  "2f29cef38761": 5,
+  "bbbd727ff3ec": 7,
+  "81ec7edb7c45": 3,
   "272a765430fa": 3,
-  "8249a27de0a6": 3,
   "a593c22b8415": 2,
+  "8249a27de0a6": 3,
+  "f8501d768378": 2,
+  "ea98ea1c4895": 5,
   "9b70b45ccf0c": 6,
   "00fc86628f04": 2,
-  "ea98ea1c4895": 5,
   "8db3d2254a70": 4,
   "baae768cd722": 3,
+  "a888c5794a5c": 2,
   "bfbd4cb8cdef": 2,
+  "b264180f2d50": 3,
   "76179f8f2952": 2,
   "a4de4da61806": 3,
   "6470c809e36d": 4,
-  "17c9f915c69e": 4,
+  "42ff353cf2f2": 2,
   "4a43e7e9c79b": 5,
   "105159c1ef66": 2,
-  "16a0227598a4": 2,
+  "17c9f915c69e": 4,
+  "b25850575acf": 2,
   "a10bb50dd324": 4,
   "51d289a05cab": 2,
   "fe06694942a3": 2,
-  "42ff353cf2f2": 2,
   "0b4b1e79a741": 7,
-  "a888c5794a5c": 2,
   "c190d31b3fd6": 3,
   "1266f7102eba": 2,
   "388dc703f31a": 2,
@@ -148,7 +141,6 @@
   "298c23edb262": 2,
   "0a0536101352": 2,
   "9bab397382f4": 4,
-  "77fb7d518883": 2,
   "bce54931be14": 2,
   "a14efcd2e11c": 2,
   "fc5ee714c4dc": 2,
@@ -156,17 +148,15 @@
   "2eb5531667ad": 3,
   "27145d3564d9": 2,
   "287862826a18": 2,
+  "d2c77f07b9eb": 2,
   "7ce07aaee75a": 2,
   "e50f7f47f2e2": 2,
-  "66b8fb44e93a": 2,
   "4d1689fb72c4": 2,
   "099e4b0358d4": 2,
   "54fda0a2c95c": 2,
-  "b264180f2d50": 2,
   "5818ecad5400": 2,
-  "83f1290833c8": 2,
-  "9eca2548ece9": 2,
   "d9a68d39ad3e": 3,
+  "057b4be1ab87": 2,
   "4b04f2d6044b": 2,
   "26b88b25c65e": 3,
   "ff699466ed18": 4,
@@ -185,8 +175,8 @@
   "336be15b48d6": 2,
   "f0d76ef4daed": 3,
   "1b1413cbd699": 2,
-  "32936798f6b6": 3,
   "edd7378a5964": 2,
+  "32936798f6b6": 3,
   "4907f351ae8a": 6,
   "c5ab72917777": 2,
   "fe1ffa22c6b7": 3,
@@ -206,8 +196,8 @@
   "e4dedfcc730e": 2,
   "9dfabf8786a7": 2,
   "21058782bcbb": 2,
-  "32bda678ec91": 3,
   "393aa396a942": 3,
+  "32bda678ec91": 3,
   "b81ea7f56e24": 2,
   "76a40d39cb73": 2,
   "c496b90c1a91": 2,
@@ -216,39 +206,23 @@
   "621954e87a44": 2,
   "f40c46495681": 3,
   "7ba9659ca544": 2,
-  "3550e1ffa2be": 2,
   "aeab6755c674": 2,
-  "25ec24311d81": 2,
+  "3550e1ffa2be": 2,
   "262c759de5ac": 2,
+  "25ec24311d81": 2,
   "84f82747a875": 3,
   "9bfdb8af4e32": 2,
   "dc7ea9cd5d32": 2,
   "15ba78d929c6": 2,
-  "b25850575acf": 2,
   "70e1fb0d32d2": 2,
   "6c674d95802e": 2,
   "be324efe96ef": 2,
   "f0dc8f093905": 2,
   "0b452bcfca5f": 2,
-  "67fa4ccd58c1": 2,
-  "987108a77935": 2
+  "987108a77935": 2,
+  "67fa4ccd58c1": 2
  },
  "posted": {
-  "vt:384073fa6185": {
-   "at": 1796283800.463178,
-   "toks": [
-    "ca",
-    "lottery",
-    "mega",
-    "menlo",
-    "million",
-    "park",
-    "sold",
-    "ticket",
-    "worth"
-   ],
-   "score": 6.32
-  },
   "6aa6b9e0aa7b": {
    "at": 1796284099.6980755,
    "toks": [
@@ -11933,6 +11907,71 @@
     "শান্তি"
    ],
    "score": 6.06
+  },
+  "81ec7edb7c45": {
+   "at": 1796456718.0110176,
+   "toks": [
+    "attend",
+    "divided",
+    "doe",
+    "donald",
+    "doral",
+    "florida",
+    "g20",
+    "he",
+    "leader",
+    "not",
+    "official",
+    "or",
+    "putin",
+    "russia",
+    "send",
+    "stay",
+    "summit",
+    "think",
+    "top",
+    "trump",
+    "unlikely",
+    "will",
+    "world"
+   ],
+   "score": 6.08
+  },
+  "f8501d768378": {
+   "at": 1796456718.0110176,
+   "toks": [
+    "another",
+    "be",
+    "could",
+    "down",
+    "hit",
+    "hormuz",
+    "iran",
+    "iranian",
+    "jet",
+    "live",
+    "missile",
+    "near",
+    "shot",
+    "tehran",
+    "trump",
+    "us",
+    "war"
+   ],
+   "score": 5.65
+  },
+  "vt:2b75c03fa6bb": {
+   "at": 1796456718.0110176,
+   "toks": [
+    "altından",
+    "aralık",
+    "hisseleriyle",
+    "küresel",
+    "paralel",
+    "seyir",
+    "teknoloji"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -11948,21 +11987,6 @@
   ]
  },
  "us_posted": {
-  "us:384073fa6185": {
-   "at": 1796283800.463178,
-   "toks": [
-    "ca",
-    "lottery",
-    "mega",
-    "menlo",
-    "million",
-    "park",
-    "sold",
-    "ticket",
-    "worth"
-   ],
-   "score": 6.32
-  },
   "us:a2aee3790816": {
    "at": 1796284999.8847814,
    "toks": [
