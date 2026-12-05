@@ -74,11 +74,10 @@
   "46c169ad8bff": 3,
   "2cce073539e6": 3,
   "b75349ed1cad": 2,
-  "d57ff71616fd": 2,
   "c3776452fcf6": 2,
+  "d57ff71616fd": 2,
   "e33855f075a6": 7,
   "96e2c5f21d7e": 3,
-  "ddb312296dc8": 2,
   "fb006c8a30c4": 2,
   "64770fa17307": 4,
   "ff97f03c34ba": 2,
@@ -88,7 +87,6 @@
   "3763de1593f1": 3,
   "39c611870a7e": 2,
   "7f0d47029588": 3,
-  "896bdf793ee0": 2,
   "130b1bf2773d": 2,
   "01bd6460e650": 5,
   "af509fc190f5": 4,
@@ -100,7 +98,7 @@
   "7b3e17613b3f": 3,
   "0c3a422f636e": 2,
   "76f07135743b": 3,
-  "4129a21e6dcd": 3,
+  "ddb312296dc8": 2,
   "7e392968b7a0": 3,
   "65b9074c898c": 5,
   "47b45fa94726": 2,
@@ -109,8 +107,8 @@
   "f9b817fa52b6": 2,
   "3f3400932e4a": 3,
   "8afdc1cf6e98": 2,
-  "9dfbd2441a00": 2,
   "8f0c6b27019d": 2,
+  "9dfbd2441a00": 2,
   "cc7af8055718": 2,
   "a5d1f0f68e54": 2,
   "f0897f162eba": 2,
@@ -126,7 +124,6 @@
   "b27805bde133": 3,
   "8279e55f139d": 2,
   "4c8703ff0dea": 2,
-  "aad780a60f3b": 2,
   "3d05d8a6c71e": 2,
   "e6fb1babfdf6": 2,
   "298c23edb262": 2,
@@ -139,8 +136,8 @@
   "1bb2d3705a70": 2,
   "c27b23d81fe9": 2,
   "e50f7f47f2e2": 3,
-  "7c0ae76ddada": 2,
   "ad2f422682ab": 2,
+  "7c0ae76ddada": 2,
   "9857f25a9103": 2,
   "1d5dae611671": 5,
   "9b5dbaabe1d4": 2,
@@ -152,11 +149,12 @@
   "db64ade2c569": 2,
   "4618c20dcf37": 4,
   "c7d2c3273372": 2,
-  "cefec9d3d6b9": 2,
   "65edd54cdcde": 3,
+  "cefec9d3d6b9": 2,
   "5451f1570a34": 2,
   "c3567770ae38": 2,
   "c94c4c36f360": 2,
+  "153ac49e6507": 4,
   "508ab60f1741": 2,
   "0b8146dec8d6": 2,
   "92ff2a2699f1": 2,
@@ -169,13 +167,12 @@
   "aeb08b83c472": 2,
   "9d751c8d8640": 2,
   "ef47637d220c": 2,
-  "fe6bdea87c6b": 4,
   "48098d70b440": 2,
   "170d0d7ae248": 4,
   "36cf2bc31758": 2,
   "7eb8f00d142a": 6,
   "5871cacde4bc": 2,
-  "153ac49e6507": 2,
+  "fe6bdea87c6b": 4,
   "ea98ea1c4895": 4,
   "0a3474c092ca": 2,
   "6bb16486e4ed": 2,
@@ -186,42 +183,6 @@
   "5ad21ba0587c": 3
  },
  "posted": {
-  "vt:7c807dfcbc77": {
-   "at": 1796336041.8920934,
-   "toks": [
-    "'i'm",
-    "boyfriend",
-    "burrow",
-    "burrows'",
-    "celebrity",
-    "chloe",
-    "i'm",
-    "love'",
-    "really",
-    "secret",
-    "star"
-   ],
-   "score": 6.32
-  },
-  "vt:b546f42cc08c": {
-   "at": 1796336041.8920934,
-   "toks": [
-    "aralık",
-    "cuma",
-    "da",
-    "gözler",
-    "günü",
-    "kaymakamlıklarda",
-    "konya",
-    "mi",
-    "ne",
-    "okullar",
-    "tatil",
-    "valilik",
-    "ve"
-   ],
-   "score": 6.32
-  },
   "vt:6d260f3bcebf": {
    "at": 1796336642.2320182,
    "toks": [
@@ -12401,6 +12362,39 @@
     "un"
    ],
    "score": 6.23
+  },
+  "vt:0a140a9d6a3c": {
+   "at": 1796508944.1672812,
+   "toks": [
+    "barcelona",
+    "celta",
+    "ea",
+    "la",
+    "laliga",
+    "latest",
+    "liga",
+    "live",
+    "sport",
+    "update"
+   ],
+   "score": 6.32
+  },
+  "vt:7c807dfcbc77": {
+   "at": 1796508944.1672812,
+   "toks": [
+    "'i'm",
+    "boyfriend",
+    "burrow",
+    "burrows'",
+    "celebrity",
+    "chloe",
+    "i'm",
+    "love'",
+    "really",
+    "secret",
+    "star"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
