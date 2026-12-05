@@ -74,24 +74,23 @@
   "c3776452fcf6": 2,
   "d57ff71616fd": 2,
   "96e2c5f21d7e": 3,
-  "06ab05508cbe": 4,
+  "b8b3e65e4637": 3,
   "8d7392773eb3": 3,
   "64770fa17307": 4,
   "4dca230dd1da": 4,
   "05ce01096daa": 4,
-  "b8b3e65e4637": 3,
   "860d9ef88c2a": 3,
   "8f615f04e614": 2,
   "7f0d47029588": 3,
   "4c8703ff0dea": 3,
   "2f29cef38761": 3,
-  "2cc2dcc74b59": 2,
   "ad2f422682ab": 2,
+  "af509fc190f5": 4,
   "badf496e1ee8": 4,
   "95cb85dd45f4": 4,
   "f0de6c6799c2": 2,
-  "3ad5cc1b44d2": 3,
   "7b3e17613b3f": 3,
+  "3ad5cc1b44d2": 3,
   "0c3a422f636e": 2,
   "76f07135743b": 3,
   "3802c4cd1695": 3,
@@ -102,10 +101,11 @@
   "8ecfdce39231": 3,
   "f553fe463072": 3,
   "65533d58c502": 2,
+  "1eb932c5c8eb": 2,
   "f9b817fa52b6": 2,
-  "3f3400932e4a": 3,
-  "ca4dc6049d0f": 3,
   "8afdc1cf6e98": 2,
+  "ca4dc6049d0f": 3,
+  "06ab05508cbe": 3,
   "9dfbd2441a00": 2,
   "8f0c6b27019d": 2,
   "a5d1f0f68e54": 2,
@@ -113,6 +113,7 @@
   "f0897f162eba": 2,
   "91af41a35201": 3,
   "e5c55cf8a1e7": 2,
+  "894f78fafc2a": 2,
   "50a7f5b3a401": 2,
   "a1925885aa01": 4,
   "9aa165329178": 2,
@@ -121,12 +122,12 @@
   "b27805bde133": 3,
   "8279e55f139d": 2,
   "ab32165e59b6": 4,
-  "aad780a60f3b": 2,
   "3d05d8a6c71e": 2,
+  "aad780a60f3b": 2,
   "130b1bf2773d": 2,
   "e6fb1babfdf6": 2,
   "93e023d95748": 2,
-  "9b82921ade02": 3,
+  "2389a3d3275b": 6,
   "4b924fb45d39": 3,
   "2aa17a43d8d1": 2,
   "f256581d1fe5": 2,
@@ -139,7 +140,7 @@
   "7c0ae76ddada": 2,
   "9857f25a9103": 2,
   "01bd6460e650": 4,
-  "1d5dae611671": 5,
+  "97888b42c0c8": 2,
   "f08a8f384bb0": 2,
   "3874b0505a47": 2,
   "bf3827ebf2cf": 2,
@@ -162,21 +163,21 @@
   "0e24d0e1820f": 2,
   "c2b1d03b1d18": 2,
   "7212c5d6cbe5": 2,
-  "0faa7309282b": 2,
   "ff3932cdb5f2": 2,
   "aeb08b83c472": 2,
   "cfb186a53958": 2,
   "9d751c8d8640": 2,
-  "153ac49e6507": 4,
   "ef47637d220c": 2,
   "0a3474c092ca": 3,
   "48098d70b440": 2,
   "12a30abcf468": 2,
+  "d9a68d39ad3e": 2,
+  "36cf2bc31758": 2,
   "896bdf793ee0": 2,
   "170d0d7ae248": 4,
-  "36cf2bc31758": 2,
   "7eb8f00d142a": 6,
   "5871cacde4bc": 2,
+  "153ac49e6507": 2,
   "fe6bdea87c6b": 4,
   "ea98ea1c4895": 4,
   "6bb16486e4ed": 2,
@@ -188,40 +189,6 @@
   "db1a79068dbe": 2
  },
  "posted": {
-  "vt:661927dd6a2a": {
-   "at": 1796331226.4549227,
-   "toks": [
-    "amendment",
-    "amy",
-    "ar",
-    "barrett",
-    "brett",
-    "case",
-    "come",
-    "coney",
-    "fore",
-    "history",
-    "kavanaugh",
-    "pro",
-    "second"
-   ],
-   "score": 6.32
-  },
-  "vt:b89dc80fb627": {
-   "at": 1796331226.4549227,
-   "toks": [
-    "center",
-    "coppa",
-    "frecciarossa",
-    "il",
-    "italia",
-    "juventu",
-    "live",
-    "match",
-    "sassuolo"
-   ],
-   "score": 5.73
-  },
   "vt:d6ad6df648fe": {
    "at": 1796333043.1105802,
    "toks": [
@@ -12171,6 +12138,46 @@
     "vs"
    ],
    "score": 5.62
+  },
+  "vt:2a4abb8ddaab": {
+   "at": 1796504143.7847831,
+   "toks": [
+    "best",
+    "bet",
+    "cfb",
+    "championship",
+    "college",
+    "football",
+    "game",
+    "georgia",
+    "odd",
+    "other",
+    "pick",
+    "texa",
+    "title",
+    "today",
+    "weekend"
+   ],
+   "score": 6.59
+  },
+  "vt:cd819c06ae1b": {
+   "at": 1796504143.7847831,
+   "toks": [
+    "adding",
+    "ago",
+    "building",
+    "but",
+    "enterable",
+    "game",
+    "gta",
+    "ha",
+    "more",
+    "rockstar",
+    "stopped",
+    "vi",
+    "year"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12186,38 +12193,6 @@
   ]
  },
  "us_posted": {
-  "us:088897b58a6f": {
-   "at": 1796331226.4549227,
-   "toks": [
-    "angele",
-    "area",
-    "breaking",
-    "earthquake",
-    "lo",
-    "magnitude",
-    "strike"
-   ],
-   "score": 7.58
-  },
-  "us:661927dd6a2a": {
-   "at": 1796331226.4549227,
-   "toks": [
-    "amendment",
-    "amy",
-    "ar",
-    "barrett",
-    "brett",
-    "case",
-    "come",
-    "coney",
-    "fore",
-    "history",
-    "kavanaugh",
-    "pro",
-    "second"
-   ],
-   "score": 6.32
-  },
   "us:a8b73ced38ea": {
    "at": 1796337542.068573,
    "toks": [
@@ -13712,6 +13687,27 @@
     "prediction",
     "projection",
     "top"
+   ],
+   "score": 6.59
+  },
+  "us:2a4abb8ddaab": {
+   "at": 1796504143.7847831,
+   "toks": [
+    "best",
+    "bet",
+    "cfb",
+    "championship",
+    "college",
+    "football",
+    "game",
+    "georgia",
+    "odd",
+    "other",
+    "pick",
+    "texa",
+    "title",
+    "today",
+    "weekend"
    ],
    "score": 6.59
   }
