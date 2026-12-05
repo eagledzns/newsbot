@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/world-bank-200m-coastal-resilience-19-districts": {
-   "title": "19 Districts, $200 Million: The Plan to Keep Bangladesh's Coast Standing",
-   "desc": "World Bank pledges US$200 million for a coastal resilience programme across 19 Bangladeshi districts to cut disaster risk and protect livelihoods.",
-   "ts": 1796200855
-  },
   "https://www.nutshelltoday.com/article/dse-brokers-scrap-tk2000-crore-capital-rule-dividends": {
    "title": "DSE Brokers Urge Bangladesh Bank to Scrap Tk2,000 Crore Capital Rule for Bank Cash Dividends",
    "desc": "DSE Brokers urge Bangladesh Bank to scrap Tk2,000 crore paid-up capital rule blocking many banks' cash dividends, warning it could weaken the stock market.",
@@ -92,29 +87,29 @@
   }
  },
  "coverage": {
-  "817406c1f8bc": 7,
+  "817406c1f8bc": 6,
   "0b4b1e79a741": 8,
   "82f11da422f1": 3,
-  "2902d0345195": 4,
   "6da4c8b55ff4": 6,
+  "2902d0345195": 4,
   "774d3506de57": 6,
+  "9b70b45ccf0c": 7,
   "2f29cef38761": 5,
   "42ff353cf2f2": 2,
-  "9b70b45ccf0c": 6,
   "4a7cd41f3628": 5,
   "eb7916a36337": 2,
   "ea98ea1c4895": 6,
   "a10bb50dd324": 6,
   "00fc86628f04": 2,
   "17c9f915c69e": 4,
-  "4618c20dcf37": 4,
   "bbbd727ff3ec": 7,
   "bfbd4cb8cdef": 2,
   "d0d4d2fcea5d": 4,
-  "8249a27de0a6": 2,
-  "16a0227598a4": 3,
+  "4618c20dcf37": 4,
   "76179f8f2952": 2,
+  "16a0227598a4": 3,
   "a593c22b8415": 2,
+  "0e775c83cc3f": 2,
   "46ae519ab8ee": 2,
   "a224f9125225": 2,
   "601b6691d551": 3,
@@ -122,6 +117,7 @@
   "05ce01096daa": 2,
   "272a765430fa": 3,
   "baae768cd722": 2,
+  "8249a27de0a6": 3,
   "fe06694942a3": 2,
   "ba0318ca0062": 2,
   "783dfa5cb8f2": 2,
@@ -136,14 +132,13 @@
   "94e2d0125ca2": 2,
   "aa0e4210a891": 2,
   "298c23edb262": 2,
-  "0a0536101352": 2,
   "9bab397382f4": 4,
   "32dd7d9f40f3": 3,
   "2eb5531667ad": 3,
   "27145d3564d9": 2,
   "5ad21ba0587c": 4,
-  "287862826a18": 2,
   "d2c77f07b9eb": 2,
+  "287862826a18": 2,
   "e50f7f47f2e2": 2,
   "4d1689fb72c4": 2,
   "099e4b0358d4": 2,
@@ -152,7 +147,6 @@
   "5818ecad5400": 2,
   "83f1290833c8": 2,
   "d9a68d39ad3e": 3,
-  "4b04f2d6044b": 2,
   "26b88b25c65e": 3,
   "6470c809e36d": 2,
   "ff699466ed18": 4,
@@ -187,18 +181,18 @@
   "7fb1b72d483f": 2,
   "4dbd5e4c08e9": 2,
   "8e87a5346e7c": 2,
-  "9dfabf8786a7": 2,
   "e2ab3ccfca78": 2,
   "e4dedfcc730e": 2,
   "21058782bcbb": 2,
+  "9dfabf8786a7": 2,
   "393aa396a942": 3,
   "b81ea7f56e24": 2,
   "76a40d39cb73": 2,
-  "2d176d2db7c6": 2,
   "c496b90c1a91": 2,
+  "2d176d2db7c6": 2,
   "621954e87a44": 2,
-  "7ba9659ca544": 2,
   "f40c46495681": 3,
+  "7ba9659ca544": 2,
   "3550e1ffa2be": 2,
   "25ec24311d81": 2,
   "262c759de5ac": 2,
@@ -207,33 +201,11 @@
   "15ba78d929c6": 2,
   "70e1fb0d32d2": 2,
   "be324efe96ef": 2,
-  "f0dc8f093905": 2,
   "67fa4ccd58c1": 2,
   "987108a77935": 2,
   "32bda678ec91": 2
  },
  "posted": {
-  "vt:bb4c3481c443": {
-   "at": 1796287400.215299,
-   "toks": [
-    "'ramayana'",
-    "crore",
-    "crosse",
-    "despite",
-    "down",
-    "globally",
-    "kapoor",
-    "mark",
-    "movie",
-    "nitesh",
-    "ramayana",
-    "ranbir",
-    "rs",
-    "slowing",
-    "tiwari"
-   ],
-   "score": 6.32
-  },
   "796433c429da": {
    "at": 1796287700.6161761,
    "toks": [
@@ -12017,6 +11989,19 @@
     "হওয়ায়"
    ],
    "score": 5.52
+  },
+  "vt:441bce15a2c7": {
+   "at": 1796460318.1269698,
+   "toks": [
+    "কুকি",
+    "কেএনএফ",
+    "চা",
+    "চিন",
+    "তিনজন",
+    "মুক্তি",
+    "শর্ত"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
