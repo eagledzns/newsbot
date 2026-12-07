@@ -133,29 +133,28 @@
   "693cc8c4636a": 5,
   "8c4ff89b0630": 2,
   "0d5009a5ada2": 2,
+  "b5f1acee70a9": 3,
   "109db2950eb4": 2,
   "624b36de85f1": 5,
   "da513989f886": 2,
   "75ac6484b18b": 2,
   "fcc6c198d4cd": 6,
   "41ddca417000": 2,
+  "ba1b571e06ab": 2,
   "7841c28b218f": 2,
-  "2fd6b3a4f106": 3,
-  "8483694e3f7a": 2,
-  "ef38bbae46c7": 2,
   "0513cb955b9b": 2,
+  "ef38bbae46c7": 2,
   "ee0aeeaba341": 2,
   "0ab3931c0cdf": 2,
   "3ef28798472f": 2,
   "ab61c01854a2": 3,
   "1485413f0d4a": 2,
   "9404b8c5f4af": 3,
-  "401d8ff0759f": 3,
-  "b5f1acee70a9": 2,
   "7a8435bd2661": 3,
   "ee8b49b2d600": 2,
   "e244fa28c623": 2,
   "2885784d6844": 2,
+  "2fd6b3a4f106": 3,
   "d89f36d92a99": 2,
   "cce84580af09": 2,
   "f36644c82739": 3,
@@ -164,7 +163,6 @@
   "8566782dd457": 2,
   "9749b7de8200": 5,
   "606a7b9e7604": 4,
-  "06b700a3d1e3": 2,
   "adc4658431e3": 4,
   "d402d765167f": 2,
   "538f6d297333": 3,
@@ -200,6 +198,7 @@
   "5e6606d583a8": 3,
   "2d77f60c6f64": 2,
   "6da4c12d5471": 2,
+  "401d8ff0759f": 2,
   "22fabf780825": 3,
   "551edc3924db": 2,
   "f54d84524c5e": 3,
@@ -219,20 +218,20 @@
   "8262bb72cc4f": 2,
   "8d1a9f827a94": 2,
   "f8c89867355e": 3,
-  "2a6e56a0814d": 2,
+  "7562738967ec": 4,
   "7f0206e1dcde": 2,
   "5e4128aa9acf": 2,
   "83ed50c81035": 2,
   "6f0d8baf03e0": 3,
   "2c009d3d51a7": 2,
   "f03b31dffa09": 2,
-  "56caf5d336fb": 3,
   "3fa4e791b1ff": 2,
   "6fd8cfec784a": 3,
   "14a31e44c072": 2,
   "38d4ec80803a": 3,
   "9985910ff33e": 3,
   "4bbbf3a37a32": 2,
+  "d9c104fe5b3a": 3,
   "0bab05afa517": 2,
   "82d897ef25b3": 2,
   "882ff85b2499": 2,
@@ -251,54 +250,20 @@
   "a85c1c6eb64b": 6,
   "6bed7e0501e0": 3,
   "ff6df5ddd254": 2,
-  "d9c104fe5b3a": 2,
   "f4c309a091f8": 2,
   "52cf007abcd3": 2,
   "2715c657e201": 2,
   "bb433e3a833b": 2,
-  "e04e7629c5c8": 3,
   "c472f9453348": 2,
+  "e04e7629c5c8": 3,
   "75b28c94b475": 4,
-  "c7bbadf8f746": 3,
   "70684fa32944": 2,
+  "c7bbadf8f746": 3,
   "53212010393f": 2,
   "5f4ce77306a9": 2,
   "a505789f4117": 2
  },
  "posted": {
-  "vt:0a140a9d6a3c": {
-   "at": 1796508944.1672812,
-   "toks": [
-    "barcelona",
-    "celta",
-    "ea",
-    "la",
-    "laliga",
-    "latest",
-    "liga",
-    "live",
-    "sport",
-    "update"
-   ],
-   "score": 6.32
-  },
-  "vt:7c807dfcbc77": {
-   "at": 1796508944.1672812,
-   "toks": [
-    "'i'm",
-    "boyfriend",
-    "burrow",
-    "burrows'",
-    "celebrity",
-    "chloe",
-    "i'm",
-    "love'",
-    "really",
-    "secret",
-    "star"
-   ],
-   "score": 6.03
-  },
   "vt:1a1296b7dfaf": {
    "at": 1796509244.4249487,
    "toks": [
@@ -14291,6 +14256,39 @@
     "share"
    ],
    "score": 5.62
+  },
+  "vt:7d909e2cfe69": {
+   "at": 1796681872.63162,
+   "toks": [
+    "celebrity",
+    "franci",
+    "ha",
+    "jungle",
+    "left",
+    "leigh",
+    "line",
+    "up",
+    "who"
+   ],
+   "score": 6.91
+  },
+  "vt:3fe1cc2c7f7e": {
+   "at": 1796681872.63162,
+   "toks": [
+    "austin",
+    "draft",
+    "early",
+    "hopeful",
+    "latest",
+    "missouri",
+    "mock",
+    "nfl",
+    "roundup",
+    "season",
+    "simmon",
+    "what"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -16863,6 +16861,22 @@
     "week"
    ],
    "score": 8.4
+  },
+  "us:93ba0dbe00de": {
+   "at": 1796681872.63162,
+   "toks": [
+    "battle",
+    "court",
+    "game",
+    "hunger",
+    "invoke",
+    "parental",
+    "right",
+    "supreme",
+    "tran",
+    "youth"
+   ],
+   "score": 6.32
   }
  }
 }
