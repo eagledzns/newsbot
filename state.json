@@ -62,22 +62,22 @@
   }
  },
  "coverage": {
-  "a0fe462009b0": 6,
+  "4251e477dc09": 6,
   "037b643f3860": 6,
-  "4251e477dc09": 5,
+  "a0fe462009b0": 6,
   "aad231a4e42b": 2,
   "dfea08cd354d": 3,
   "7ea5b273f37b": 4,
-  "cce5e6bf574a": 2,
   "40aab28359e3": 6,
   "76eadb452e83": 6,
-  "63a9d80a4264": 3,
   "87bf770eb528": 3,
   "4b43291ce5f2": 4,
   "1db480454170": 2,
   "685f0a0bc9b9": 3,
+  "63a9d80a4264": 3,
   "b1d5292ac9e7": 3,
   "4c8ff54beba9": 2,
+  "161bb35c707d": 2,
   "dcb2136ff898": 2,
   "715ecf0530aa": 2,
   "ae9bf051a22f": 4,
@@ -91,7 +91,9 @@
   "4733b93d0b36": 2,
   "323d321e9728": 4,
   "3dbd034c4196": 2,
+  "6d92d2d9b171": 2,
   "40060fb52820": 2,
+  "ca6c091a4fd8": 4,
   "a09a63b66e09": 3,
   "9449767ec1d3": 2,
   "aebac4e3b04c": 2,
@@ -100,7 +102,6 @@
   "ecde210c982e": 5,
   "689d4e4749f6": 2,
   "47a6a0a6fcb3": 3,
-  "b3b4ca47a2e3": 2,
   "f2a6231b102a": 2,
   "a558f9b0dd24": 2,
   "13135de5543c": 2,
@@ -128,7 +129,6 @@
   "ff1c8894cfee": 2,
   "ea0c3cb93774": 2,
   "25b0f9114d39": 2,
-  "ca6c091a4fd8": 4,
   "372c954ad546": 4,
   "d9e461f072f3": 2,
   "cd4afa84c129": 2,
@@ -136,26 +136,26 @@
   "f303d3bb547d": 2,
   "04ee638d98da": 2,
   "f2712c01dd8d": 6,
-  "cc1772d97c98": 2,
   "6917eee19ce6": 2,
   "5f8734aae741": 2,
+  "cc1772d97c98": 2,
   "24a943bdd435": 2,
-  "797fbb796a24": 2,
   "bb7cf9bdd39c": 2,
   "8f13b687f50d": 2,
   "7d0bbba06803": 2,
-  "09f47de9bf17": 2,
+  "797fbb796a24": 2,
   "c38525a08539": 2,
+  "09f47de9bf17": 2,
   "bfa4529feb4a": 2,
   "7fb3a1b582f5": 2,
   "0d73a2273c4c": 2,
   "05d8c129ab5b": 2,
   "9a9cf6c645bd": 2,
-  "e06d953d6e95": 2,
   "b1154194bba2": 2,
-  "7ed48d4624d4": 2,
+  "e06d953d6e95": 2,
   "6aa633aadda7": 2,
   "54d2d56b2a50": 3,
+  "7ed48d4624d4": 2,
   "01fc7e42ab32": 3,
   "3f54b51929f2": 2,
   "70b384cc01f3": 2,
@@ -183,9 +183,11 @@
   "c378ae7a01e0": 2,
   "2f951895ae39": 2,
   "3fda1121e9a4": 3,
+  "b3b4ca47a2e3": 2,
   "56c9c0e45d6f": 2,
   "b87b5d4afd99": 2,
   "21ccdeee555b": 2,
+  "87d2ed42c414": 2,
   "55409db8000c": 3,
   "35685b0e2222": 2,
   "7cf87b2d9278": 2,
@@ -193,46 +195,6 @@
   "ac1aa3744c6b": 2
  },
  "posted": {
-  "vt:d3f56f6affe8": {
-   "at": 1796429696.535768,
-   "toks": [
-    "anyone",
-    "back",
-    "bad",
-    "but",
-    "care",
-    "david",
-    "doe",
-    "harbour",
-    "night",
-    "review",
-    "santa",
-    "violent"
-   ],
-   "score": 6.32
-  },
-  "vt:dea5a974dbb2": {
-   "at": 1796429696.535768,
-   "toks": [
-    "challenge",
-    "first",
-    "hero",
-    "how",
-    "more",
-    "old",
-    "pga",
-    "round",
-    "shoot",
-    "than",
-    "tiger",
-    "tour",
-    "two",
-    "wood",
-    "world",
-    "year"
-   ],
-   "score": 5.62
-  },
   "vt:a788a49840f8": {
    "at": 1796429996.880448,
    "toks": [
@@ -13792,6 +13754,23 @@
     "witnessed"
    ],
    "score": 6.12
+  },
+  "vt:8efa92640189": {
+   "at": 1796602611.0656924,
+   "toks": [
+    "crib",
+    "jefferson",
+    "jet",
+    "justin",
+    "panther",
+    "reggie",
+    "score",
+    "touchdown",
+    "virgil",
+    "vs",
+    "yard"
+   ],
+   "score": 7.34
   }
  },
  "wiki": {
@@ -13849,24 +13828,6 @@
   ]
  },
  "us_posted": {
-  "us:d3f56f6affe8": {
-   "at": 1796429696.535768,
-   "toks": [
-    "anyone",
-    "back",
-    "bad",
-    "but",
-    "care",
-    "david",
-    "doe",
-    "harbour",
-    "night",
-    "review",
-    "santa",
-    "violent"
-   ],
-   "score": 6.32
-  },
   "us:def0f536b907": {
    "at": 1796431506.3148122,
    "toks": [
@@ -15890,6 +15851,37 @@
     "us"
    ],
    "score": 6.71
+  },
+  "us:b416f5a1997a": {
+   "at": 1796602611.0656924,
+   "toks": [
+    "eisenkot",
+    "exit",
+    "govt",
+    "israeli",
+    "netanyahu",
+    "set",
+    "stage",
+    "unveil"
+   ],
+   "score": 8.19
+  },
+  "us:8efa92640189": {
+   "at": 1796602611.0656924,
+   "toks": [
+    "crib",
+    "jefferson",
+    "jet",
+    "justin",
+    "panther",
+    "reggie",
+    "score",
+    "touchdown",
+    "virgil",
+    "vs",
+    "yard"
+   ],
+   "score": 7.34
   }
  }
 }
