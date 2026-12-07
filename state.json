@@ -124,8 +124,8 @@
  "coverage": {
   "fd61eff09ed2": 8,
   "36e282379213": 2,
-  "b9d9d269ea7b": 4,
   "c6ed68926494": 6,
+  "b9d9d269ea7b": 4,
   "bad5f9aa643d": 8,
   "1918a6d0159b": 2,
   "a4cb1a01b5cc": 2,
@@ -135,28 +135,28 @@
   "9985910ff33e": 3,
   "dae84d586cf0": 2,
   "542b2bf7c421": 4,
+  "445618beddef": 2,
   "693cc8c4636a": 5,
   "8c4ff89b0630": 2,
   "0d5009a5ada2": 2,
   "179f7aca2e0d": 2,
   "624b36de85f1": 5,
+  "41aec9c16bc8": 2,
   "da513989f886": 2,
   "75ac6484b18b": 2,
   "5e6606d583a8": 3,
   "fcc6c198d4cd": 6,
-  "8483694e3f7a": 2,
   "7841c28b218f": 2,
   "ef38bbae46c7": 2,
   "ee0aeeaba341": 2,
   "3ef28798472f": 2,
-  "445618beddef": 2,
   "0ab3931c0cdf": 2,
   "0513cb955b9b": 2,
   "d42875f2136f": 4,
   "9749b7de8200": 4,
   "1485413f0d4a": 2,
+  "d107db953052": 2,
   "aa09824825d8": 2,
-  "fc37875de1f6": 2,
   "6bed7e0501e0": 4,
   "b5f1acee70a9": 2,
   "7a8435bd2661": 3,
@@ -165,11 +165,10 @@
   "2fd6b3a4f106": 3,
   "d89f36d92a99": 2,
   "70684fa32944": 2,
+  "606a7b9e7604": 4,
   "cce84580af09": 2,
   "fc8786fbaabb": 2,
   "8566782dd457": 2,
-  "606a7b9e7604": 4,
-  "06b700a3d1e3": 2,
   "adc4658431e3": 4,
   "d402d765167f": 2,
   "538f6d297333": 3,
@@ -204,12 +203,11 @@
   "551edc3924db": 2,
   "307fdd4eef50": 3,
   "f1aa65a3921f": 2,
-  "d107db953052": 2,
   "c676e2155d49": 2,
   "f8a4799f7317": 2,
   "bc12da0badc0": 2,
-  "294b940dbc2b": 2,
   "26a8bf80bb46": 2,
+  "294b940dbc2b": 2,
   "e2ffefa51e84": 2,
   "75de43f73d18": 2,
   "7a6983d72506": 2,
@@ -242,8 +240,8 @@
   "d9c104fe5b3a": 3,
   "3b5eef014c9f": 2,
   "6f0d8baf03e0": 2,
+  "2a4135c3f2a3": 7,
   "eeb5e70adefc": 2,
-  "a85c1c6eb64b": 6,
   "477cc290583f": 3,
   "4c5e867e7cb9": 3,
   "ff6df5ddd254": 2,
@@ -14299,6 +14297,45 @@
     "thi"
    ],
    "score": 5.62
+  },
+  "vt:ddf6bc4a8ee8": {
+   "at": 1796686673.416067,
+   "toks": [
+    "açıklandı",
+    "hangi",
+    "meb",
+    "mı",
+    "ne",
+    "semineri",
+    "sömestr",
+    "takvimi",
+    "tarihte",
+    "tatili",
+    "yarıyıl",
+    "zaman",
+    "çalışma",
+    "öğretmenlerin"
+   ],
+   "score": 6.03
+  },
+  "vt:fa20dbc55685": {
+   "at": 1796686673.416067,
+   "toks": [
+    "another",
+    "beach",
+    "cluster",
+    "earthquake",
+    "hotspot",
+    "just",
+    "massive",
+    "mile",
+    "now",
+    "shake",
+    "socal",
+    "there",
+    "wa"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -16928,6 +16965,20 @@
     "work"
    ],
    "score": 6.58
+  },
+  "us:503836f4f068": {
+   "at": 1796686673.416067,
+   "toks": [
+    "game",
+    "just",
+    "mnf",
+    "recapping",
+    "road",
+    "seahawk",
+    "streak",
+    "thi"
+   ],
+   "score": 6.03
   }
  }
 }
