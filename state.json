@@ -127,37 +127,42 @@
   "8041c6fbffeb": 4,
   "16098f0af6ca": 2,
   "a4cb1a01b5cc": 2,
+  "12f3cdf1c22b": 3,
   "693cc8c4636a": 5,
-  "0d5009a5ada2": 2,
   "38c7f2c8ddae": 3,
-  "43e605be3cfd": 2,
+  "109db2950eb4": 2,
   "bad5f9aa643d": 8,
+  "624b36de85f1": 5,
   "fcc6c198d4cd": 6,
+  "8483694e3f7a": 2,
   "ef38bbae46c7": 2,
   "0513cb955b9b": 2,
+  "3ef28798472f": 2,
   "ab61c01854a2": 3,
   "7d51a0d6e0e9": 2,
-  "f36644c82739": 3,
   "9404b8c5f4af": 3,
   "401d8ff0759f": 3,
   "fb6ba3d64a9f": 2,
   "d107db953052": 2,
   "b5f1acee70a9": 2,
-  "7a8435bd2661": 3,
   "ee8b49b2d600": 2,
   "f7c1b98ba4bb": 2,
   "e244fa28c623": 2,
   "2885784d6844": 2,
-  "00ab50182631": 3,
+  "f36644c82739": 3,
   "fc8786fbaabb": 2,
   "8566782dd457": 2,
   "9749b7de8200": 5,
   "606a7b9e7604": 4,
+  "adc4658431e3": 4,
   "538f6d297333": 3,
+  "c1fe2415e0b9": 2,
   "58540c51b0ec": 2,
   "75f170817305": 2,
   "6e9c321ef04e": 2,
+  "10d72e7be996": 2,
   "ee65a75c470c": 3,
+  "00ab50182631": 2,
   "2fd6b3a4f106": 2,
   "477cc290583f": 4,
   "1416b8ef3a18": 2,
@@ -209,14 +214,15 @@
   "542b2bf7c421": 3,
   "8262bb72cc4f": 2,
   "f8c89867355e": 3,
+  "7562738967ec": 4,
   "2a6e56a0814d": 2,
   "7f0206e1dcde": 2,
   "5e4128aa9acf": 2,
+  "4cb91d6c92b5": 4,
   "83ed50c81035": 2,
   "2c009d3d51a7": 2,
   "f03b31dffa09": 2,
-  "2a7ef8e1a351": 3,
-  "624b36de85f1": 5,
+  "6bed7e0501e0": 5,
   "3fa4e791b1ff": 2,
   "6fd8cfec784a": 3,
   "14a31e44c072": 2,
@@ -229,11 +235,9 @@
   "a4fcff43c846": 2,
   "dce4a4054933": 2,
   "63a9d80a4264": 2,
-  "78f6d96c1bd3": 2,
   "8b78828053d6": 2,
   "6b5cdc246323": 2,
   "a58c616705cc": 2,
-  "e55b92ce9952": 2,
   "598d7fc691ad": 2,
   "4f0cccba8e92": 2,
   "ee0aeeaba341": 2,
@@ -241,10 +245,8 @@
   "3b5eef014c9f": 2,
   "6f0d8baf03e0": 2,
   "4e192eb4ac9b": 2,
-  "aba977f8bfca": 2,
   "eeb5e70adefc": 2,
   "a85c1c6eb64b": 6,
-  "6bed7e0501e0": 3,
   "7841c28b218f": 2,
   "ff6df5ddd254": 2,
   "d9c104fe5b3a": 2,
@@ -255,54 +257,14 @@
   "c472f9453348": 2,
   "e04e7629c5c8": 3,
   "75b28c94b475": 4,
-  "70684fa32944": 2,
   "c7bbadf8f746": 3,
   "d42875f2136f": 2,
-  "5f4ce77306a9": 2,
-  "1ee7d68e5777": 2,
   "53212010393f": 2,
+  "5f4ce77306a9": 2,
   "17813ca6f35d": 2,
   "a505789f4117": 2
  },
  "posted": {
-  "vt:c889d11f0419": {
-   "at": 1796505344.4024372,
-   "toks": [
-    "athletic",
-    "big",
-    "college",
-    "dampier",
-    "football",
-    "heisman",
-    "lead",
-    "moment",
-    "no",
-    "playoff",
-    "title",
-    "university",
-    "utah",
-    "ute"
-   ],
-   "score": 7.34
-  },
-  "vt:dea56e47f1c6": {
-   "at": 1796505344.4024372,
-   "toks": [
-    "ante",
-    "barcelona",
-    "celta",
-    "de",
-    "del",
-    "el",
-    "en",
-    "mayúscula",
-    "once",
-    "sorpresa",
-    "tre",
-    "vigo"
-   ],
-   "score": 6.03
-  },
   "vt:57128f821e59": {
    "at": 1796505644.3837671,
    "toks": [
@@ -14415,6 +14377,47 @@
     "xi"
    ],
    "score": 5.62
+  },
+  "e9ee478fea63": {
+   "at": 1796678273.4852598,
+   "toks": [
+    "against",
+    "democrat",
+    "shutdown",
+    "trump",
+    "warn"
+   ],
+   "score": 5.55
+  },
+  "vt:f452a4297d0c": {
+   "at": 1796678273.4852598,
+   "toks": [
+    "'ban'",
+    "celeb",
+    "celebrity",
+    "coleen",
+    "i'm",
+    "reuniting",
+    "reveal",
+    "rooney",
+    "wayne"
+   ],
+   "score": 6.32
+  },
+  "vt:0fe22b98e23b": {
+   "at": 1796678273.4852598,
+   "toks": [
+    "alabama",
+    "austin",
+    "concerning",
+    "hit",
+    "mack",
+    "monday",
+    "new",
+    "portal",
+    "transfer"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14437,26 +14440,6 @@
   ]
  },
  "us_posted": {
-  "us:c889d11f0419": {
-   "at": 1796505344.4024372,
-   "toks": [
-    "athletic",
-    "big",
-    "college",
-    "dampier",
-    "football",
-    "heisman",
-    "lead",
-    "moment",
-    "no",
-    "playoff",
-    "title",
-    "university",
-    "utah",
-    "ute"
-   ],
-   "score": 7.34
-  },
   "us:1008b1e84f5d": {
    "at": 1796505644.3837671,
    "toks": [
@@ -17039,6 +17022,18 @@
     "watch"
    ],
    "score": 6.32
+  },
+  "us:c159c7ceafcb": {
+   "at": 1796678273.4852598,
+   "toks": [
+    "against",
+    "democrat",
+    "new",
+    "shutdown",
+    "trump",
+    "warn"
+   ],
+   "score": 6.59
   }
  }
 }
