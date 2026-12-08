@@ -197,15 +197,15 @@
   }
  },
  "coverage": {
-  "7303e5c0db22": 5,
   "eb1acd9770f5": 2,
   "9bb7ad1a704f": 4,
   "15f90a1be3b4": 3,
   "3c3b57b18c8f": 7,
+  "7303e5c0db22": 4,
+  "592786e86cb1": 2,
   "c01b9d65ceef": 4,
   "4e68dfc8e636": 2,
   "124e1c37368b": 4,
-  "bb7512fbf3a4": 3,
   "e797d4060ce9": 5,
   "595f23f955eb": 4,
   "24cfa68a321a": 3,
@@ -218,8 +218,10 @@
   "e38e8582a5d6": 2,
   "8a06c6c0c43b": 4,
   "d1685eb36ad7": 2,
-  "ccdb71db1939": 2,
   "148dbda99c73": 2,
+  "ccdb71db1939": 2,
+  "bb7512fbf3a4": 2,
+  "7b5024830e02": 2,
   "1ffc60cde479": 3,
   "092d2124497a": 2,
   "b836f60307c7": 3,
@@ -245,7 +247,6 @@
   "ecdb1934c486": 2,
   "46c21c7266b9": 2,
   "e51a7e99a435": 3,
-  "636a03cf1a1a": 4,
   "5b74d13b9b85": 2,
   "25efedf6f10a": 2,
   "dccc2471eead": 2,
@@ -276,11 +277,13 @@
   "35df31716d24": 2,
   "9d0463895a46": 2,
   "153bf71529d4": 2,
+  "313a3524994f": 2,
   "d9a1dee64d7e": 2,
-  "c007ef7c46c2": 2,
   "943c35991fa3": 3,
+  "c007ef7c46c2": 2,
   "12913c468e3d": 2,
   "d0d281b92037": 2,
+  "636a03cf1a1a": 3,
   "6cbeb86050f9": 4,
   "5bcbc643dcf4": 2,
   "dd4eaf0bd7b6": 2,
@@ -330,54 +333,6 @@
   "ee104735262f": 2
  },
  "posted": {
-  "vt:8fc759ffa10e": {
-   "at": 1796592411.5779405,
-   "toks": [
-    "bengal",
-    "burrow",
-    "clifford",
-    "elevate",
-    "injury",
-    "joe",
-    "listed",
-    "qb",
-    "questionable",
-    "sean"
-   ],
-   "score": 6.03
-  },
-  "vt:1ee07379078d": {
-   "at": 1796592411.5779405,
-   "toks": [
-    "ankle",
-    "bear",
-    "brock",
-    "cam",
-    "clear",
-    "concussion",
-    "fantasy",
-    "heel",
-    "herbert",
-    "implication",
-    "injury",
-    "justin",
-    "latest",
-    "malik",
-    "naber",
-    "new",
-    "nfl",
-    "out",
-    "protocol",
-    "purdy",
-    "questionable",
-    "ruled",
-    "skattebo",
-    "standing",
-    "tracker",
-    "week"
-   ],
-   "score": 6.03
-  },
   "vt:f550059fc99e": {
    "at": 1796592711.4761772,
    "toks": [
@@ -13895,6 +13850,22 @@
     "world"
    ],
    "score": 6.03
+  },
+  "vt:d43d7d277d7a": {
+   "at": 1796765335.0906155,
+   "toks": [
+    "canli",
+    "donmadan",
+    "fc",
+    "izle",
+    "izlenir",
+    "leipzig",
+    "manchester",
+    "maçı",
+    "nereden",
+    "united"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13902,54 +13873,6 @@
   "items": []
  },
  "us_posted": {
-  "us:8fc759ffa10e": {
-   "at": 1796592411.5779405,
-   "toks": [
-    "bengal",
-    "burrow",
-    "clifford",
-    "elevate",
-    "injury",
-    "joe",
-    "listed",
-    "qb",
-    "questionable",
-    "sean"
-   ],
-   "score": 6.03
-  },
-  "us:1ee07379078d": {
-   "at": 1796592411.5779405,
-   "toks": [
-    "ankle",
-    "bear",
-    "brock",
-    "cam",
-    "clear",
-    "concussion",
-    "fantasy",
-    "heel",
-    "herbert",
-    "implication",
-    "injury",
-    "justin",
-    "latest",
-    "malik",
-    "naber",
-    "new",
-    "nfl",
-    "out",
-    "protocol",
-    "purdy",
-    "questionable",
-    "ruled",
-    "skattebo",
-    "standing",
-    "tracker",
-    "week"
-   ],
-   "score": 6.03
-  },
   "us:c8bc24537ec0": {
    "at": 1796592711.4761772,
    "toks": [
@@ -16529,6 +16452,22 @@
     "trump"
    ],
    "score": 6.32
+  },
+  "us:a0925c63cac0": {
+   "at": 1796765335.0906155,
+   "toks": [
+    "arch",
+    "ask",
+    "be",
+    "defend",
+    "enten",
+    "he",
+    "if",
+    "trump",
+    "trying",
+    "unpopular"
+   ],
+   "score": 7.98
   }
  }
 }
