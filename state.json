@@ -202,34 +202,36 @@
   "d7b0dbdf1d8f": 2,
   "b9d9d269ea7b": 3,
   "9bb7ad1a704f": 2,
+  "e38e8582a5d6": 2,
+  "6d1bd6925ed4": 2,
   "148dbda99c73": 2,
   "3409cf0e7c84": 3,
   "0983886abb96": 2,
   "c01b9d65ceef": 3,
   "16f622621220": 4,
-  "be050baf9567": 2,
   "bb7512fbf3a4": 2,
+  "be050baf9567": 2,
   "1a216523bd78": 2,
   "2729bdf7409d": 2,
   "91a09f6896bf": 4,
+  "9bb552089c15": 2,
   "d041fe8d572c": 2,
   "5ebe268da477": 3,
-  "636a03cf1a1a": 4,
+  "adb904bccbe2": 3,
   "d77819a25e65": 2,
   "0d21b5fe6cb4": 2,
-  "adb904bccbe2": 3,
   "11df93403114": 2,
   "cb41e28836cb": 3,
   "eeb87f1d593f": 2,
   "86a2de83b5d6": 2,
+  "636a03cf1a1a": 4,
   "c6aeb9721f51": 2,
   "9f46ae10e1b3": 2,
   "4f4bc14fd250": 3,
   "97c82ea38c3c": 3,
-  "42b07c4c8b49": 2,
   "3ac8eb1c192f": 2,
-  "725804b40b7e": 3,
   "883e6d46d89b": 2,
+  "725804b40b7e": 3,
   "945eb6a708d3": 2,
   "d9a1dee64d7e": 3,
   "6aa1edf5be37": 5,
@@ -245,8 +247,8 @@
   "93b73e2ab818": 2,
   "5e9feec90925": 2,
   "07ea6b0e4d39": 2,
-  "f497d3430799": 2,
   "64e4c4fa2505": 2,
+  "f497d3430799": 2,
   "1ffc60cde479": 2,
   "892f69f48360": 6,
   "4d5463e932f6": 2,
@@ -259,6 +261,7 @@
   "92f7a526381d": 4,
   "943c35991fa3": 3,
   "c007ef7c46c2": 2,
+  "e51a7e99a435": 2,
   "d0d281b92037": 2,
   "f8812decd00c": 2,
   "e797d4060ce9": 2,
@@ -306,9 +309,9 @@
   "0370501cfc75": 3,
   "2d01284d8a47": 2,
   "b0491f7bbc7b": 2,
-  "8edd2c3113ce": 2,
   "2aedab751980": 2,
   "999183016d34": 2,
+  "8edd2c3113ce": 2,
   "0bd07a0a7ea0": 2,
   "ae707d61c87c": 3,
   "f2d91c6c389c": 3,
@@ -330,42 +333,6 @@
   "ee0aeeaba341": 2
  },
  "posted": {
-  "vt:43fe54aa3441": {
-   "at": 1796581299.4600067,
-   "toks": [
-    "best",
-    "bet",
-    "nfl",
-    "odd",
-    "packer",
-    "pick",
-    "prediction",
-    "prop",
-    "rattler",
-    "saint",
-    "spencer",
-    "today",
-    "vs"
-   ],
-   "score": 5.62
-  },
-  "vt:f0a52e34a1c9": {
-   "at": 1796581299.4600067,
-   "toks": [
-    "bu",
-    "da",
-    "etkisini",
-    "hafta",
-    "hava",
-    "meteorolojik",
-    "soğuk",
-    "sürdürecek",
-    "uyarı",
-    "ve",
-    "yağışlı"
-   ],
-   "score": 5.62
-  },
   "vt:52f3742f1291": {
    "at": 1796581599.262505,
    "toks": [
@@ -14174,6 +14141,21 @@
     "مواجهة"
    ],
    "score": 5.62
+  },
+  "vt:30d565ef2299": {
+   "at": 1796754235.383647,
+   "toks": [
+    "barcelona",
+    "champion",
+    "city",
+    "head",
+    "league",
+    "manchester",
+    "stat",
+    "uefa",
+    "vs"
+   ],
+   "score": 6.59
   }
  },
  "wiki": {
@@ -16989,6 +16971,37 @@
     "war"
    ],
    "score": 6.03
+  },
+  "us:66f91444ebcb": {
+   "at": 1796754235.383647,
+   "toks": [
+    "alleged",
+    "chip",
+    "dryer",
+    "hair",
+    "how",
+    "key",
+    "nvidia",
+    "plot",
+    "smuggling",
+    "wa"
+   ],
+   "score": 8.44
+  },
+  "us:30d565ef2299": {
+   "at": 1796754235.383647,
+   "toks": [
+    "barcelona",
+    "champion",
+    "city",
+    "head",
+    "league",
+    "manchester",
+    "stat",
+    "uefa",
+    "vs"
+   ],
+   "score": 6.59
   }
  }
 }
