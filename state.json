@@ -197,24 +197,23 @@
   }
  },
  "coverage": {
-  "9bb7ad1a704f": 4,
   "722721ddb529": 4,
-  "148dbda99c73": 3,
+  "9bb7ad1a704f": 4,
   "0287062de289": 6,
-  "f84243031775": 4,
   "3c3b57b18c8f": 7,
   "592786e86cb1": 2,
+  "f84243031775": 4,
   "7303e5c0db22": 4,
   "a2c313ec10d2": 3,
   "ccdb71db1939": 2,
-  "c01b9d65ceef": 4,
   "4e68dfc8e636": 2,
   "124e1c37368b": 4,
+  "c01b9d65ceef": 4,
+  "93b73e2ab818": 3,
+  "595f23f955eb": 4,
   "24cfa68a321a": 3,
   "6dd6b3ef47b6": 3,
-  "1ffc60cde479": 3,
   "adb904bccbe2": 4,
-  "2aedab751980": 3,
   "d7b0dbdf1d8f": 2,
   "cf41d0a2c307": 4,
   "e38e8582a5d6": 2,
@@ -225,18 +224,19 @@
   "a29a18508597": 2,
   "7b5024830e02": 2,
   "2457d3bd2237": 2,
+  "1ffc60cde479": 3,
   "092d2124497a": 2,
   "b836f60307c7": 3,
   "bfa3c987fefb": 3,
-  "91a09f6896bf": 4,
   "cfa2db26e6d4": 4,
   "34f4072ce48e": 2,
   "2e72fbf8c63c": 2,
   "38c7f2c8ddae": 2,
-  "9bb552089c15": 2,
+  "91a09f6896bf": 4,
   "3f2b06e4186a": 3,
-  "b6d84da6c3d2": 2,
+  "9bb552089c15": 2,
   "5ec3288ea795": 2,
+  "b6d84da6c3d2": 2,
   "5ebe268da477": 3,
   "a2a66937dd78": 2,
   "6fdee7d16cfd": 2,
@@ -253,8 +253,8 @@
   "4f4bc14fd250": 3,
   "97c82ea38c3c": 3,
   "3ac8eb1c192f": 2,
+  "883e6d46d89b": 2,
   "118d0c2c4ba6": 2,
-  "93b73e2ab818": 2,
   "cb41e28836cb": 2,
   "1235ea808841": 2,
   "af0210f45953": 2,
@@ -262,18 +262,17 @@
   "c5dcf360813f": 2,
   "27d0e55ab9d8": 2,
   "f68c2cca5d9e": 2,
-  "943c35991fa3": 3,
   "d112cc0b9252": 3,
   "3d3a06bfa6cd": 2,
   "5e9feec90925": 2,
   "07ea6b0e4d39": 2,
-  "64e4c4fa2505": 2,
   "f497d3430799": 2,
+  "64e4c4fa2505": 2,
   "35df31716d24": 2,
   "9d0463895a46": 2,
   "153bf71529d4": 2,
-  "313a3524994f": 2,
   "d9a1dee64d7e": 2,
+  "943c35991fa3": 3,
   "c007ef7c46c2": 2,
   "12913c468e3d": 2,
   "636a03cf1a1a": 3,
@@ -295,13 +294,13 @@
   "9c0405f8c820": 2,
   "8e9d5a74d48d": 2,
   "5b8c8eb1392c": 2,
-  "999183016d34": 3,
   "857f5e068f39": 2,
   "7fa4779d17da": 2,
   "3d1a5498f542": 3,
   "86b4cf208d50": 3,
   "7be8130ba18d": 2,
   "6c45217d0f55": 2,
+  "999183016d34": 3,
   "ab0745a39b94": 2,
   "d06f4cee3199": 2,
   "f2153deb78d7": 2,
@@ -317,41 +316,13 @@
   "c61faa3b2184": 2,
   "8613a5a670b0": 2,
   "0306d4938166": 2,
+  "f004cdd10a25": 2,
   "5888ff22d147": 2,
   "c16722dcb856": 2,
   "9da5a058c539": 2,
   "6dfed39d9f01": 2
  },
  "posted": {
-  "vt:9bb7427e26fd": {
-   "at": 1796594811.1830857,
-   "toks": [
-    "against",
-    "before",
-    "carolina",
-    "get",
-    "great",
-    "injury",
-    "jefferson",
-    "justin",
-    "kickoff",
-    "sunday",
-    "update",
-    "viking"
-   ],
-   "score": 6.03
-  },
-  "vt:2b9fc06a47a2": {
-   "at": 1796594811.1830857,
-   "toks": [
-    "johnson",
-    "josh",
-    "nvidia",
-    "snack",
-    "uncrustable"
-   ],
-   "score": 6.03
-  },
   "vt:7c96c6c75fa1": {
    "at": 1796595110.928955,
    "toks": [
@@ -13695,6 +13666,31 @@
     "tyrique"
    ],
    "score": 5.62
+  },
+  "vt:d7ebdeb40a4d": {
+   "at": 1796767735.1864526,
+   "toks": [
+    "bbc",
+    "before",
+    "new",
+    "power",
+    "putin",
+    "wa",
+    "who"
+   ],
+   "score": 6.08
+  },
+  "vt:81c856596937": {
+   "at": 1796767735.1864526,
+   "toks": [
+    "barcelona",
+    "erling",
+    "explain",
+    "haaland",
+    "haircut",
+    "plan"
+   ],
+   "score": 6.04
   }
  },
  "wiki": {
@@ -13702,35 +13698,6 @@
   "items": []
  },
  "us_posted": {
-  "us:9bb7427e26fd": {
-   "at": 1796594811.1830857,
-   "toks": [
-    "against",
-    "before",
-    "carolina",
-    "get",
-    "great",
-    "injury",
-    "jefferson",
-    "justin",
-    "kickoff",
-    "sunday",
-    "update",
-    "viking"
-   ],
-   "score": 6.03
-  },
-  "us:2b9fc06a47a2": {
-   "at": 1796594811.1830857,
-   "toks": [
-    "johnson",
-    "josh",
-    "nvidia",
-    "snack",
-    "uncrustable"
-   ],
-   "score": 6.03
-  },
   "us:e0a482e5f4c9": {
    "at": 1796597211.1567628,
    "toks": [
