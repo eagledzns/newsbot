@@ -205,16 +205,16 @@
   "c01b9d65ceef": 4,
   "4e68dfc8e636": 2,
   "124e1c37368b": 4,
-  "cf41d0a2c307": 4,
   "bb7512fbf3a4": 3,
   "e797d4060ce9": 5,
+  "595f23f955eb": 4,
   "24cfa68a321a": 3,
   "f84243031775": 2,
   "6dd6b3ef47b6": 3,
   "a2c313ec10d2": 2,
-  "2aedab751980": 3,
   "d7b0dbdf1d8f": 2,
   "6d1bd6925ed4": 2,
+  "cf41d0a2c307": 4,
   "e38e8582a5d6": 2,
   "8a06c6c0c43b": 4,
   "d1685eb36ad7": 2,
@@ -248,6 +248,7 @@
   "e51a7e99a435": 3,
   "636a03cf1a1a": 4,
   "5b74d13b9b85": 2,
+  "25efedf6f10a": 2,
   "dccc2471eead": 2,
   "9f46ae10e1b3": 2,
   "4f4bc14fd250": 3,
@@ -263,16 +264,16 @@
   "af0210f45953": 2,
   "82813f11f262": 2,
   "c5dcf360813f": 2,
-  "892f69f48360": 7,
   "27d0e55ab9d8": 2,
   "f68c2cca5d9e": 2,
   "d112cc0b9252": 3,
+  "0bd07a0a7ea0": 2,
   "5e9feec90925": 2,
   "9c0405f8c820": 3,
   "07ea6b0e4d39": 2,
   "f497d3430799": 2,
   "64e4c4fa2505": 2,
-  "c16821f3840d": 4,
+  "892f69f48360": 6,
   "9d0463895a46": 2,
   "153bf71529d4": 2,
   "313a3524994f": 2,
@@ -284,6 +285,7 @@
   "6cbeb86050f9": 4,
   "5bcbc643dcf4": 2,
   "dd4eaf0bd7b6": 2,
+  "c16821f3840d": 4,
   "c4b0cddfa285": 4,
   "adabaf85f9b2": 2,
   "a69df268a4fe": 2,
@@ -296,7 +298,6 @@
   "24c5f4d86f42": 2,
   "9be3bf56ed64": 2,
   "6f1fcb434718": 2,
-  "25efedf6f10a": 2,
   "8e9d5a74d48d": 2,
   "5b8c8eb1392c": 2,
   "857f5e068f39": 2,
@@ -310,20 +311,19 @@
   "d06f4cee3199": 2,
   "f2153deb78d7": 2,
   "b0491f7bbc7b": 2,
-  "999183016d34": 2,
   "8edd2c3113ce": 2,
-  "0bd07a0a7ea0": 2,
+  "999183016d34": 2,
   "f2d91c6c389c": 3,
   "0370501cfc75": 2,
-  "a05170b9ad72": 2,
   "ae707d61c87c": 2,
   "fd811a838e72": 2,
   "29806758b5d2": 2,
   "ff1fe1a35a90": 2,
+  "0d0027991dd8": 2,
+  "c61faa3b2184": 2,
   "8613a5a670b0": 2,
   "3d3a06bfa6cd": 2,
   "f004cdd10a25": 2,
-  "c08ba6391086": 2,
   "5888ff22d147": 2,
   "c16722dcb856": 2,
   "9da5a058c539": 2,
@@ -331,41 +331,6 @@
   "ee104735262f": 2
  },
  "posted": {
-  "vt:9f7ac0487dd3": {
-   "at": 1796591811.293991,
-   "toks": [
-    "advice",
-    "celebrity",
-    "coleen",
-    "colleen",
-    "did",
-    "emotional",
-    "family",
-    "finale",
-    "give",
-    "jungle",
-    "reunion",
-    "rooney",
-    "wayne",
-    "win"
-   ],
-   "score": 6.32
-  },
-  "vt:dfa1ad4bcbba": {
-   "at": 1796591811.293991,
-   "toks": [
-    "araba",
-    "araçlar",
-    "belli",
-    "en",
-    "kampanyaları",
-    "oldu",
-    "sıfır",
-    "türkiye'deki",
-    "ucuz"
-   ],
-   "score": 6.03
-  },
   "vt:f1b7471ad19a": {
    "at": 1796592111.270827,
    "toks": [
@@ -13908,6 +13873,29 @@
     "sarcastic",
     "turn",
     "yamal"
+   ],
+   "score": 5.62
+  },
+  "vt:5807ceda4b1e": {
+   "at": 1796764735.1283488,
+   "toks": [
+    "dietmar",
+    "direktörü",
+    "galibiyet",
+    "hedefi",
+    "kühbauer'in",
+    "lask",
+    "teknik"
+   ],
+   "score": 5.62
+  },
+  "vt:944bce6a8fdc": {
+   "at": 1796764735.1283488,
+   "toks": [
+    "anne",
+    "bölüm",
+    "fragmanı",
+    "yarısı"
    ],
    "score": 5.62
   }
