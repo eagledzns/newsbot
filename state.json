@@ -198,10 +198,10 @@
  },
  "coverage": {
   "7303e5c0db22": 5,
+  "eb1acd9770f5": 2,
   "9bb7ad1a704f": 4,
   "15f90a1be3b4": 3,
   "3c3b57b18c8f": 7,
-  "97022688083a": 3,
   "c01b9d65ceef": 4,
   "4e68dfc8e636": 2,
   "124e1c37368b": 4,
@@ -209,17 +209,17 @@
   "e797d4060ce9": 5,
   "595f23f955eb": 4,
   "24cfa68a321a": 3,
+  "a2c313ec10d2": 2,
   "f84243031775": 2,
   "6dd6b3ef47b6": 3,
-  "a2c313ec10d2": 2,
   "d7b0dbdf1d8f": 2,
   "6d1bd6925ed4": 2,
   "cf41d0a2c307": 4,
   "e38e8582a5d6": 2,
   "8a06c6c0c43b": 4,
   "d1685eb36ad7": 2,
+  "ccdb71db1939": 2,
   "148dbda99c73": 2,
-  "118d0c2c4ba6": 3,
   "1ffc60cde479": 3,
   "092d2124497a": 2,
   "b836f60307c7": 3,
@@ -227,8 +227,8 @@
   "cfa2db26e6d4": 4,
   "34f4072ce48e": 2,
   "2e72fbf8c63c": 2,
-  "d1d490ed5930": 2,
   "d041fe8d572c": 2,
+  "1224038cb797": 2,
   "38c7f2c8ddae": 2,
   "91a09f6896bf": 4,
   "3f2b06e4186a": 3,
@@ -240,7 +240,6 @@
   "6fdee7d16cfd": 2,
   "f87b25b09ff9": 2,
   "11df93403114": 2,
-  "35df31716d24": 2,
   "63c4a40ba797": 2,
   "94554148e80c": 2,
   "ecdb1934c486": 2,
@@ -257,9 +256,9 @@
   "97c82ea38c3c": 3,
   "3ac8eb1c192f": 2,
   "a2c0cc8c4e85": 2,
+  "118d0c2c4ba6": 2,
   "93b73e2ab818": 2,
   "cb41e28836cb": 2,
-  "1224038cb797": 2,
   "1235ea808841": 2,
   "af0210f45953": 2,
   "82813f11f262": 2,
@@ -269,14 +268,14 @@
   "d112cc0b9252": 3,
   "0bd07a0a7ea0": 2,
   "5e9feec90925": 2,
-  "9c0405f8c820": 3,
   "07ea6b0e4d39": 2,
+  "9c0405f8c820": 3,
   "f497d3430799": 2,
   "64e4c4fa2505": 2,
   "892f69f48360": 6,
+  "35df31716d24": 2,
   "9d0463895a46": 2,
   "153bf71529d4": 2,
-  "313a3524994f": 2,
   "d9a1dee64d7e": 2,
   "c007ef7c46c2": 2,
   "943c35991fa3": 3,
@@ -331,46 +330,6 @@
   "ee104735262f": 2
  },
  "posted": {
-  "vt:f1b7471ad19a": {
-   "at": 1796592111.270827,
-   "toks": [
-    "أسكو",
-    "أمام",
-    "الأهلي",
-    "جمعة",
-    "ضد",
-    "طاهر",
-    "كارا",
-    "كورة",
-    "ليلا",
-    "مباراة",
-    "محمد",
-    "من",
-    "موقف",
-    "وائل",
-    "يكشف"
-   ],
-   "score": 6.04
-  },
-  "vt:af0b343de4e3": {
-   "at": 1796592111.270827,
-   "toks": [
-    "arizona",
-    "eagle",
-    "first",
-    "kedon",
-    "make",
-    "nfl",
-    "record",
-    "set",
-    "slovi",
-    "start",
-    "tie",
-    "vs",
-    "when"
-   ],
-   "score": 5.62
-  },
   "vt:8fc759ffa10e": {
    "at": 1796592411.5779405,
    "toks": [
@@ -13898,6 +13857,44 @@
     "yarısı"
    ],
    "score": 5.62
+  },
+  "vt:c4d4a0797821": {
+   "at": 1796765035.4074485,
+   "toks": [
+    "aid",
+    "congres",
+    "divided",
+    "end",
+    "foreign",
+    "gop",
+    "government",
+    "house",
+    "looming",
+    "measure",
+    "remain",
+    "shutdown",
+    "spending",
+    "temporary",
+    "threaten",
+    "trump"
+   ],
+   "score": 6.32
+  },
+  "vt:245fd8df9623": {
+   "at": 1796765035.4074485,
+   "toks": [
+    "championship",
+    "ches",
+    "conference",
+    "full",
+    "game",
+    "gukesh",
+    "pres",
+    "sindarov",
+    "transcript",
+    "world"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -16508,6 +16505,28 @@
     "preview",
     "slavia",
     "vs"
+   ],
+   "score": 6.32
+  },
+  "us:c4d4a0797821": {
+   "at": 1796765035.4074485,
+   "toks": [
+    "aid",
+    "congres",
+    "divided",
+    "end",
+    "foreign",
+    "gop",
+    "government",
+    "house",
+    "looming",
+    "measure",
+    "remain",
+    "shutdown",
+    "spending",
+    "temporary",
+    "threaten",
+    "trump"
    ],
    "score": 6.32
   }
