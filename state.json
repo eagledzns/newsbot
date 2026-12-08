@@ -198,29 +198,27 @@
  },
  "coverage": {
   "7303e5c0db22": 4,
-  "3c3b57b18c8f": 6,
-  "be050baf9567": 3,
   "d7b0dbdf1d8f": 2,
-  "867388098142": 5,
-  "24cfa68a321a": 3,
+  "3c3b57b18c8f": 6,
   "9bb7ad1a704f": 2,
   "b9d9d269ea7b": 3,
+  "e38e8582a5d6": 2,
   "bb7512fbf3a4": 2,
   "6d1bd6925ed4": 2,
+  "be050baf9567": 3,
   "c01b9d65ceef": 4,
-  "e38e8582a5d6": 2,
   "148dbda99c73": 2,
   "3409cf0e7c84": 3,
   "0983886abb96": 2,
   "1a216523bd78": 2,
   "2729bdf7409d": 2,
   "91a09f6896bf": 4,
-  "9bb552089c15": 2,
   "d041fe8d572c": 2,
+  "9bb552089c15": 2,
   "5ebe268da477": 3,
   "d77819a25e65": 2,
+  "867388098142": 4,
   "0d21b5fe6cb4": 2,
-  "c61faa3b2184": 3,
   "11df93403114": 2,
   "eeb87f1d593f": 2,
   "f0615d230a74": 2,
@@ -231,10 +229,13 @@
   "4f4bc14fd250": 3,
   "cb41e28836cb": 2,
   "97c82ea38c3c": 3,
+  "c61faa3b2184": 3,
   "3ac8eb1c192f": 2,
   "725804b40b7e": 3,
+  "883e6d46d89b": 2,
   "d9a1dee64d7e": 3,
   "945eb6a708d3": 2,
+  "1224038cb797": 2,
   "1235ea808841": 2,
   "d0ebb6d073a5": 2,
   "71289476ab60": 3,
@@ -242,15 +243,14 @@
   "97022688083a": 2,
   "82813f11f262": 2,
   "e714532b1be4": 2,
-  "bf02e0d28852": 2,
   "99d96e729df7": 2,
   "d112cc0b9252": 3,
   "93b73e2ab818": 2,
   "adb904bccbe2": 3,
   "5e9feec90925": 2,
   "07ea6b0e4d39": 2,
-  "64e4c4fa2505": 2,
   "f497d3430799": 2,
+  "64e4c4fa2505": 2,
   "1ffc60cde479": 2,
   "892f69f48360": 6,
   "4d5463e932f6": 2,
@@ -279,6 +279,7 @@
   "e06a1ba7e470": 2,
   "0306d4938166": 3,
   "8e885f002811": 2,
+  "ccec63bbc3a0": 3,
   "cf41d0a2c307": 3,
   "d30c5eaea347": 2,
   "a2fec7520362": 4,
@@ -294,15 +295,14 @@
   "8e9d5a74d48d": 2,
   "e2672226d942": 3,
   "5b8c8eb1392c": 2,
-  "7fa4779d17da": 2,
   "857f5e068f39": 2,
+  "7fa4779d17da": 2,
   "3d1a5498f542": 3,
   "86b4cf208d50": 3,
   "cfa2db26e6d4": 4,
   "fac9fb161f06": 2,
   "4439cc8db176": 3,
   "7be8130ba18d": 2,
-  "3ce2ed5fd464": 2,
   "6dd6b3ef47b6": 2,
   "ab0745a39b94": 2,
   "d06f4cee3199": 2,
@@ -323,8 +323,8 @@
   "29806758b5d2": 2,
   "ff1fe1a35a90": 2,
   "f004cdd10a25": 3,
-  "fc8786fbaabb": 2,
   "59c7775bda22": 2,
+  "8613a5a670b0": 2,
   "3d3a06bfa6cd": 2,
   "5888ff22d147": 2,
   "c16722dcb856": 2,
@@ -333,44 +333,6 @@
   "ee0aeeaba341": 2
  },
  "posted": {
-  "vt:224cb285f772": {
-   "at": 1796582799.4134688,
-   "toks": [
-    "darnold",
-    "drake",
-    "fantasy",
-    "favorable",
-    "have",
-    "khalil",
-    "london",
-    "matchup",
-    "nfl",
-    "qb",
-    "sam",
-    "shakir",
-    "sleeper",
-    "week",
-    "wr"
-   ],
-   "score": 6.32
-  },
-  "vt:ce0177860e82": {
-   "at": 1796582799.4134688,
-   "toks": [
-    "apparent",
-    "carted",
-    "detroit",
-    "injury",
-    "leg",
-    "lion",
-    "off",
-    "ot",
-    "penei",
-    "sewell",
-    "update"
-   ],
-   "score": 6.03
-  },
   "vt:c897c9bc9871": {
    "at": 1796583098.7469885,
    "toks": [
@@ -14086,6 +14048,25 @@
     "supreme"
    ],
    "score": 5.62
+  },
+  "vt:cf174eede84b": {
+   "at": 1796755735.3913817,
+   "toks": [
+    "11ª",
+    "coruña",
+    "el",
+    "en",
+    "gana",
+    "liga",
+    "líder",
+    "madrid",
+    "real",
+    "seguida",
+    "su",
+    "suma",
+    "victoria"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14093,55 +14074,6 @@
   "items": []
  },
  "us_posted": {
-  "us:d72d92df9b03": {
-   "at": 1796582799.4134688,
-   "toks": [
-    "first",
-    "play",
-    "tate",
-    "td",
-    "yard"
-   ],
-   "score": 8.23
-  },
-  "us:224cb285f772": {
-   "at": 1796582799.4134688,
-   "toks": [
-    "darnold",
-    "drake",
-    "fantasy",
-    "favorable",
-    "have",
-    "khalil",
-    "london",
-    "matchup",
-    "nfl",
-    "qb",
-    "sam",
-    "shakir",
-    "sleeper",
-    "week",
-    "wr"
-   ],
-   "score": 6.32
-  },
-  "us:ce0177860e82": {
-   "at": 1796582799.4134688,
-   "toks": [
-    "apparent",
-    "carted",
-    "detroit",
-    "injury",
-    "leg",
-    "lion",
-    "off",
-    "ot",
-    "penei",
-    "sewell",
-    "update"
-   ],
-   "score": 6.03
-  },
   "us:75116f855d5a": {
    "at": 1796583098.7469885,
    "toks": [
