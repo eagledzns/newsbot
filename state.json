@@ -203,6 +203,7 @@
   "eeb87f1d593f": 3,
   "d7b0dbdf1d8f": 3,
   "24cfa68a321a": 3,
+  "f84243031775": 2,
   "97022688083a": 3,
   "9bb7ad1a704f": 2,
   "2aedab751980": 3,
@@ -227,6 +228,7 @@
   "3f2b06e4186a": 3,
   "9bb552089c15": 2,
   "5ebe268da477": 3,
+  "b6d84da6c3d2": 2,
   "0d21b5fe6cb4": 2,
   "f87b25b09ff9": 2,
   "11df93403114": 2,
@@ -249,36 +251,33 @@
   "0fb5386c4927": 2,
   "97c82ea38c3c": 3,
   "c61faa3b2184": 3,
-  "0868d045de9e": 2,
   "3ac8eb1c192f": 2,
+  "0868d045de9e": 2,
   "a2c0cc8c4e85": 2,
   "93b73e2ab818": 2,
-  "883e6d46d89b": 2,
   "d9a1dee64d7e": 3,
+  "883e6d46d89b": 2,
   "1224038cb797": 2,
   "1235ea808841": 2,
-  "71289476ab60": 3,
   "af0210f45953": 2,
   "82813f11f262": 2,
   "e714532b1be4": 2,
   "99d96e729df7": 2,
   "d112cc0b9252": 3,
-  "725804b40b7e": 2,
   "5e9feec90925": 2,
-  "9c0405f8c820": 3,
   "07ea6b0e4d39": 2,
-  "f497d3430799": 2,
+  "9c0405f8c820": 3,
   "64e4c4fa2505": 2,
+  "f497d3430799": 2,
   "1ffc60cde479": 2,
   "892f69f48360": 6,
   "cbe90a9fa53e": 2,
   "db813b95ed9b": 2,
-  "41a24cb13c2b": 2,
   "153bf71529d4": 2,
   "313a3524994f": 2,
   "92f7a526381d": 4,
-  "c007ef7c46c2": 2,
   "943c35991fa3": 3,
+  "c007ef7c46c2": 2,
   "12913c468e3d": 2,
   "e51a7e99a435": 2,
   "d0d281b92037": 2,
@@ -296,8 +295,8 @@
   "cf41d0a2c307": 3,
   "d30c5eaea347": 2,
   "a2fec7520362": 4,
-  "c148d41babe0": 2,
   "3235450bb77c": 2,
+  "c148d41babe0": 2,
   "36d3e0c02025": 2,
   "9be3bf56ed64": 2,
   "6dfed39d9f01": 3,
@@ -322,13 +321,13 @@
   "999183016d34": 2,
   "8edd2c3113ce": 2,
   "0bd07a0a7ea0": 2,
-  "c08ba6391086": 3,
   "f2d91c6c389c": 3,
   "0370501cfc75": 2,
+  "c08ba6391086": 3,
   "ae707d61c87c": 2,
   "fd811a838e72": 2,
-  "ff1fe1a35a90": 2,
   "29806758b5d2": 2,
+  "ff1fe1a35a90": 2,
   "f004cdd10a25": 3,
   "8613a5a670b0": 2,
   "3d3a06bfa6cd": 2,
@@ -338,45 +337,6 @@
   "ee104735262f": 2
  },
  "posted": {
-  "vt:4e1664423b06": {
-   "at": 1796586999.2139006,
-   "toks": [
-    "49er",
-    "chasing",
-    "deck",
-    "giant",
-    "miller",
-    "now",
-    "record",
-    "sack",
-    "von",
-    "york"
-   ],
-   "score": 6.03
-  },
-  "vt:1a21ff114f3b": {
-   "at": 1796586999.2139006,
-   "toks": [
-    "bangla",
-    "bigg",
-    "bos",
-    "car",
-    "contestant",
-    "crown",
-    "dey",
-    "get",
-    "home",
-    "lakh",
-    "live",
-    "rajveer",
-    "rs",
-    "season",
-    "take",
-    "update",
-    "winner"
-   ],
-   "score": 5.62
-  },
   "a0fe462009b0": {
    "at": 1796587599.1248999,
    "toks": [
@@ -13883,6 +13843,61 @@
     "şampiyonlar"
    ],
    "score": 5.83
+  },
+  "a2c313ec10d2": {
+   "at": 1796759935.6020076,
+   "toks": [
+    "back",
+    "be",
+    "brawler",
+    "but",
+    "cheung",
+    "decade",
+    "he'll",
+    "hi",
+    "hint",
+    "house",
+    "pugnaciou",
+    "quit",
+    "side",
+    "steven",
+    "trump",
+    "white"
+   ],
+   "score": 5.67
+  },
+  "vt:5d0e9c1d2a89": {
+   "at": 1796759935.6020076,
+   "toks": [
+    "administration",
+    "announce",
+    "cheung",
+    "communication",
+    "director",
+    "he",
+    "house",
+    "leaving",
+    "steven",
+    "trump",
+    "white"
+   ],
+   "score": 6.32
+  },
+  "vt:5aebeb035bac": {
+   "at": 1796759935.6020076,
+   "toks": [
+    "bandarban",
+    "itv",
+    "knf",
+    "আপনজন",
+    "কব",
+    "কেএনএফ",
+    "জিম্মি",
+    "ফিরবেন",
+    "স্বজন",
+    "হা"
+   ],
+   "score": 6.04
   }
  },
  "wiki": {
@@ -13890,22 +13905,6 @@
   "items": []
  },
  "us_posted": {
-  "us:4e1664423b06": {
-   "at": 1796586999.2139006,
-   "toks": [
-    "49er",
-    "chasing",
-    "deck",
-    "giant",
-    "miller",
-    "now",
-    "record",
-    "sack",
-    "von",
-    "york"
-   ],
-   "score": 6.03
-  },
   "us:37475b960d2e": {
    "at": 1796588799.2575521,
    "toks": [
@@ -16550,6 +16549,23 @@
     "suspect"
    ],
    "score": 7.15
+  },
+  "us:5d0e9c1d2a89": {
+   "at": 1796759935.6020076,
+   "toks": [
+    "administration",
+    "announce",
+    "cheung",
+    "communication",
+    "director",
+    "he",
+    "house",
+    "leaving",
+    "steven",
+    "trump",
+    "white"
+   ],
+   "score": 6.32
   }
  }
 }
