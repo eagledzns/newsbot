@@ -197,18 +197,18 @@
   }
  },
  "coverage": {
-  "722721ddb529": 3,
+  "1308a31009d3": 3,
   "f35d95c4a9de": 4,
-  "1308a31009d3": 2,
+  "01b61a881816": 5,
   "8a06c6c0c43b": 4,
+  "15f90a1be3b4": 3,
   "7303e5c0db22": 4,
-  "d13f30020790": 2,
   "84786ef056ed": 3,
   "124e1c37368b": 5,
+  "d13f30020790": 2,
   "a3fd6a0aefc6": 3,
   "ccdb71db1939": 2,
   "286fc26279c8": 2,
-  "01b61a881816": 4,
   "8e26ab31058b": 3,
   "3c3b57b18c8f": 7,
   "66883f9fa851": 4,
@@ -230,8 +230,8 @@
   "2729bdf7409d": 2,
   "46c21c7266b9": 2,
   "c5dcf360813f": 3,
-  "c01b9d65ceef": 3,
   "8eca791f81ef": 2,
+  "c01b9d65ceef": 3,
   "5e688cd8ce73": 4,
   "d47965a10745": 2,
   "86b4cf208d50": 3,
@@ -241,11 +241,10 @@
   "7b5024830e02": 2,
   "6dd6b3ef47b6": 2,
   "2457d3bd2237": 2,
-  "e06a1ba7e470": 4,
   "58d4f9730e06": 2,
   "34f4072ce48e": 2,
-  "5ebe268da477": 5,
   "1ffc60cde479": 2,
+  "e06a1ba7e470": 4,
   "0d0027991dd8": 4,
   "38c7f2c8ddae": 2,
   "91a09f6896bf": 4,
@@ -257,8 +256,8 @@
   "ba99611fce2c": 2,
   "6a942413bd95": 2,
   "c974ddaaf31c": 3,
-  "6fdee7d16cfd": 2,
   "f87b25b09ff9": 2,
+  "6fdee7d16cfd": 2,
   "94554148e80c": 2,
   "e51a7e99a435": 3,
   "25efedf6f10a": 2,
@@ -274,9 +273,10 @@
   "1235ea808841": 2,
   "af0210f45953": 2,
   "97c82ea38c3c": 2,
-  "26c1a6ee7988": 2,
   "a69df268a4fe": 3,
+  "26c1a6ee7988": 2,
   "f68c2cca5d9e": 2,
+  "6a06d558a3b5": 3,
   "6274b84d040f": 2,
   "d112cc0b9252": 3,
   "adb904bccbe2": 3,
@@ -291,13 +291,12 @@
   "28370033db8b": 2,
   "9d0463895a46": 2,
   "4800f58e15bb": 2,
-  "d9a1dee64d7e": 2,
   "943c35991fa3": 3,
+  "d9a1dee64d7e": 2,
   "12913c468e3d": 2,
   "6cbeb86050f9": 4,
   "5bcbc643dcf4": 2,
   "dd4eaf0bd7b6": 2,
-  "6a06d558a3b5": 2,
   "c16821f3840d": 4,
   "c4b0cddfa285": 4,
   "adabaf85f9b2": 2,
@@ -307,20 +306,22 @@
   "a2fec7520362": 4,
   "3235450bb77c": 2,
   "36d3e0c02025": 2,
+  "b4108b95c7a4": 2,
   "9c0405f8c820": 2,
+  "4ae0276f3d7f": 4,
   "5b8c8eb1392c": 2,
   "857f5e068f39": 2,
   "3d1a5498f542": 3,
   "7be8130ba18d": 2,
-  "619ff961324b": 2,
+  "6c45217d0f55": 2,
   "82813f11f262": 2,
+  "619ff961324b": 2,
   "ab0745a39b94": 2,
-  "f2153deb78d7": 2,
-  "999183016d34": 2,
   "8edd2c3113ce": 2,
+  "999183016d34": 2,
   "2ccc05bc361b": 2,
-  "0370501cfc75": 2,
   "b304de490f12": 2,
+  "0370501cfc75": 2,
   "fd811a838e72": 2,
   "29806758b5d2": 2,
   "ff1fe1a35a90": 2,
@@ -331,22 +332,6 @@
   "6dfed39d9f01": 2
  },
  "posted": {
-  "vt:436ec1716161": {
-   "at": 1796608011.3854935,
-   "toks": [
-    "acrisure",
-    "back",
-    "bring",
-    "end",
-    "gold",
-    "stadium",
-    "steeler",
-    "today",
-    "uniform",
-    "zone"
-   ],
-   "score": 5.62
-  },
   "0e43a1293757": {
    "at": 1796608610.8598416,
    "toks": [
@@ -13480,6 +13465,56 @@
     "يشاهد"
    ],
    "score": 6.03
+  },
+  "01b61a881816": {
+   "at": 1796780948.118583,
+   "toks": [
+    "accused",
+    "ai",
+    "allege",
+    "allegedly",
+    "behalf",
+    "billion",
+    "ceo",
+    "charged",
+    "china",
+    "chinese",
+    "chip",
+    "divert",
+    "diverting",
+    "executive",
+    "indict",
+    "intermediary",
+    "linked",
+    "megaspeed",
+    "nvidia",
+    "scam",
+    "technology",
+    "us",
+    "who",
+    "worked",
+    "working",
+    "worth"
+   ],
+   "score": 6.09
+  },
+  "vt:b84c04477f68": {
+   "at": 1796780948.118583,
+   "toks": [
+    "fend",
+    "fleming",
+    "ha",
+    "hat",
+    "johnston",
+    "kingston",
+    "kraken",
+    "late",
+    "off",
+    "push",
+    "star",
+    "trick"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13487,17 +13522,6 @@
   "items": []
  },
  "us_posted": {
-  "us:f7f2b376e937": {
-   "at": 1796608011.3854935,
-   "toks": [
-    "cause",
-    "devastation",
-    "outbreak",
-    "tornado",
-    "widespread"
-   ],
-   "score": 8.46
-  },
   "us:436ec1716161": {
    "at": 1796608610.8598416,
    "toks": [
@@ -15861,6 +15885,34 @@
     "trump"
    ],
    "score": 7.22
+  },
+  "us:f96de92d34c9": {
+   "at": 1796780948.118583,
+   "toks": [
+    "franke",
+    "hearing",
+    "oldest",
+    "out",
+    "parole",
+    "ruby",
+    "son",
+    "speak"
+   ],
+   "score": 8.34
+  },
+  "us:371732814138": {
+   "at": 1796780948.118583,
+   "toks": [
+    "complain",
+    "damaging",
+    "huang",
+    "lawmaker",
+    "nvidia",
+    "testimony",
+    "trump",
+    "undermined"
+   ],
+   "score": 7.31
   }
  }
 }
