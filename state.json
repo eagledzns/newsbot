@@ -177,21 +177,23 @@
   }
  },
  "coverage": {
-  "77a778f0530e": 7,
+  "de33094d6342": 6,
   "b3a95f043d08": 10,
   "9520dc5ba1f4": 4,
   "e4c38d94f03e": 4,
+  "898b05aa8296": 3,
   "561fa4206383": 3,
+  "e27b26fbf55f": 4,
   "105698de8d0f": 2,
-  "0c3ee5fadfd8": 3,
   "a8679dd2a64b": 3,
   "827df0e03fd1": 4,
-  "1489fe317d28": 5,
   "ddfe1fa3c52a": 2,
-  "8838a81a682f": 3,
+  "1489fe317d28": 5,
   "631d6c191586": 3,
-  "d06af2d1f5fc": 3,
+  "07c108c4cdc9": 4,
   "4261854dc282": 2,
+  "d06af2d1f5fc": 3,
+  "0dc30e131258": 2,
   "95f38c1665e8": 3,
   "5beaab553795": 5,
   "5ffc30a932d4": 5,
@@ -205,8 +207,6 @@
   "98e19ca0343a": 5,
   "b2f5dde0f071": 2,
   "13852a1fe892": 2,
-  "0169921ee30f": 2,
-  "e27b26fbf55f": 3,
   "c69880049832": 2,
   "787675662de8": 2,
   "fb8042e8cbdb": 4,
@@ -217,6 +217,7 @@
   "0ed6a9c46643": 2,
   "b3d12c0b8d62": 2,
   "1d724a159bb7": 6,
+  "dfa585d79b14": 3,
   "c07aa78e60fd": 4,
   "ad9d3abfeed7": 3,
   "576fe2063711": 2,
@@ -225,17 +226,16 @@
   "68269c283865": 2,
   "597c33563454": 2,
   "e0fa162d3d0b": 3,
-  "898b05aa8296": 3,
   "01b457622938": 4,
-  "ec0e51559911": 2,
   "6365790efdd2": 5,
+  "ec0e51559911": 2,
   "f38e5229d911": 2,
   "79c6ee060f6c": 2,
   "baabedda393e": 3,
   "510d92283a90": 3,
+  "6255f4049951": 2,
   "35372103e023": 5,
   "3923279ed179": 2,
-  "6255f4049951": 2,
   "f52ad921cec3": 2,
   "ecba7d642e6c": 2,
   "b75b83a21f41": 2,
@@ -260,17 +260,18 @@
   "13b4d445d627": 2,
   "0ffce43c0960": 2,
   "fa74072f883a": 2,
-  "07982e9294ed": 2,
   "13aaa809dc1d": 2,
+  "07982e9294ed": 2,
   "54a50a8b315c": 2,
   "db3d02f3c04e": 2,
   "24aa4f7747ce": 3,
   "0f5d92ec2dc1": 3,
   "2a9691ef3b64": 2,
   "697474fbb6b5": 2,
-  "ea194f0eae6c": 2,
   "7bdb517e8fb1": 2,
+  "ea194f0eae6c": 2,
   "4c44504efa56": 2,
+  "0c3ee5fadfd8": 2,
   "2c4e9da9cb93": 2,
   "3468dcbfe7f4": 3,
   "09ac450edcd5": 4,
@@ -278,13 +279,12 @@
   "8406513ea648": 3,
   "652a5e63e4d0": 2,
   "c1b250a2b1cb": 2,
-  "bec5d56ca750": 2,
   "caa945e729d3": 2,
   "b5356ee1de5f": 2,
   "ced879be5815": 2,
   "3cf5a46fa3cb": 2,
-  "4389ed376544": 2,
   "cd1abbe7646e": 2,
+  "4389ed376544": 2,
   "9496478ba6de": 2,
   "72dd79d34c07": 2,
   "4727fe3f7a03": 2,
@@ -307,25 +307,6 @@
   "66de917d5a8f": 2
  },
  "posted": {
-  "vt:eea268540f1a": {
-   "at": 1796759634.955487,
-   "toks": [
-    "aek",
-    "buruk",
-    "galatasaray",
-    "galatasaray'ın",
-    "ilk",
-    "için",
-    "kararını",
-    "ligi'ndeki",
-    "okan",
-    "rakibi",
-    "uefa",
-    "verdi",
-    "şampiyonlar"
-   ],
-   "score": 5.83
-  },
   "a2c313ec10d2": {
    "at": 1796759935.6020076,
    "toks": [
@@ -13135,6 +13116,39 @@
     "يتراجع"
    ],
    "score": 5.62
+  },
+  "vt:119d2c69cacb": {
+   "at": 1796932552.9688241,
+   "toks": [
+    "beach",
+    "condition",
+    "dangerou",
+    "face",
+    "florida",
+    "severe",
+    "tornado",
+    "warning",
+    "weather"
+   ],
+   "score": 6.32
+  },
+  "vt:c1961765ef43": {
+   "at": 1796932552.9688241,
+   "toks": [
+    "aldi",
+    "cereal",
+    "choking",
+    "due",
+    "hazard",
+    "kroger",
+    "post",
+    "potential",
+    "product",
+    "recall",
+    "voluntarily",
+    "walmart"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14823,6 +14837,21 @@
     "world"
    ],
    "score": 6.03
+  },
+  "us:119d2c69cacb": {
+   "at": 1796932552.9688241,
+   "toks": [
+    "beach",
+    "condition",
+    "dangerou",
+    "face",
+    "florida",
+    "severe",
+    "tornado",
+    "warning",
+    "weather"
+   ],
+   "score": 6.32
   }
  }
 }
