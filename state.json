@@ -189,7 +189,6 @@
  "coverage": {
   "66de917d5a8f": 5,
   "652f92605d46": 3,
-  "e740a03f4986": 2,
   "aaa91fd0fb87": 6,
   "9b11128c3ee9": 2,
   "95fb0accc68f": 4,
@@ -197,7 +196,7 @@
   "4f3874224d39": 6,
   "34ab02b68f0d": 4,
   "17a4a22e7551": 3,
-  "2fa0b927e10b": 4,
+  "e740a03f4986": 2,
   "cf942d1d0a07": 2,
   "3e95fc4b4fa1": 2,
   "bdffd0afb4ab": 3,
@@ -218,13 +217,13 @@
   "85dccabeabcb": 3,
   "777209c4f06e": 2,
   "1b851b667b03": 2,
-  "5ce1b82736a5": 2,
   "58b71c64102e": 2,
   "ed203c873324": 2,
   "fa09891af66e": 2,
   "15b8b4d7eac1": 2,
   "91b2cddf2ca0": 4,
   "3638aa2ff35e": 3,
+  "2fc4a5f71d01": 2,
   "4412d02de012": 2,
   "b3990bcfe006": 2,
   "3f9fb8b0909b": 4,
@@ -245,6 +244,7 @@
   "e1a322251443": 2,
   "cf1817370ab9": 3,
   "7307355dac2a": 2,
+  "2fa0b927e10b": 2,
   "5b6da87c1167": 2,
   "da0fc9fc96ac": 3,
   "9ca3d05c1b5b": 2,
@@ -307,47 +307,28 @@
   "2769cac294df": 2,
   "64e837be6a1a": 2,
   "ed996580ba4e": 2,
-  "2591e1cbef8b": 2,
   "558c7469d0b7": 2,
+  "2591e1cbef8b": 2,
   "903fa89da791": 3,
   "413fbeeab0e1": 2,
   "a80a83f4fa8c": 2,
   "5e10de372525": 2,
-  "2fc4a5f71d01": 2,
   "f09f635e473c": 2,
   "83a5059a78fc": 2,
   "e5b50280ee2a": 2,
-  "6d0f4954d3f9": 2,
   "06d96aeaa26f": 3,
+  "6d0f4954d3f9": 2,
   "2e7605906b4e": 2,
   "d9bd6f83e698": 2,
   "010af688e31a": 2,
   "51f2c7e9bf58": 2,
-  "71146941fb0b": 2,
   "d0ed00d2d14b": 2,
+  "71146941fb0b": 2,
   "3b0d58f6e9ba": 2,
   "c51f082552e8": 2,
   "0b930782752c": 2
  },
  "posted": {
-  "vt:bfaec3400d3a": {
-   "at": 1796695985.1867192,
-   "toks": [
-    "before",
-    "clear",
-    "coach",
-    "cooper",
-    "cowboy",
-    "game",
-    "kupp",
-    "macdonald",
-    "mike",
-    "seahawk",
-    "statu",
-    "up"
-   ],
-   "score": 5.62
-  },
   "vt:aeb4b1c1ccf2": {
    "at": 1796696885.002583,
    "toks": [
@@ -12948,6 +12929,35 @@
     "while"
    ],
    "score": 5.62
+  },
+  "vt:36bb89ebb6ec": {
+   "at": 1796868911.6466696,
+   "toks": [
+    "december",
+    "jamuna",
+    "new",
+    "newspaper",
+    "today",
+    "tv",
+    "আজক",
+    "সংবাদপত্"
+   ],
+   "score": 6.08
+  },
+  "vt:c984d689f437": {
+   "at": 1796868911.6466696,
+   "toks": [
+    "coach",
+    "former",
+    "joining",
+    "lance",
+    "maryland",
+    "michigan",
+    "qb",
+    "staff",
+    "taylor"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12955,44 +12965,6 @@
   "items": []
  },
  "us_posted": {
-  "us:b70f355b9d9b": {
-   "at": 1796695985.1867192,
-   "toks": [
-    "'i",
-    "almost",
-    "avenger",
-    "clip",
-    "doomsday",
-    "fantastic",
-    "four",
-    "head",
-    "meeting",
-    "off'",
-    "reunite",
-    "roger",
-    "show",
-    "steve",
-    "thor",
-    "tore",
-    "up",
-    "your"
-   ],
-   "score": 6.03
-  },
-  "us:dd496fd78142": {
-   "at": 1796695985.1867192,
-   "toks": [
-    "alabama",
-    "coordinator",
-    "fire",
-    "grubb",
-    "offensive",
-    "ryan",
-    "season",
-    "two"
-   ],
-   "score": 6.03
-  },
   "us:112f88261566": {
    "at": 1796696885.002583,
    "toks": [
