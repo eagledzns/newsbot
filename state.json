@@ -108,12 +108,13 @@
  },
  "coverage": {
   "e89f39795619": 6,
-  "7ec1ff837f8e": 9,
   "1b8edfc7cc42": 3,
+  "7ec1ff837f8e": 9,
   "889c238c0999": 3,
+  "1f824fec373c": 2,
+  "c873e3f6a471": 8,
   "d648f4b87f2b": 2,
   "1e11a76d6f7d": 3,
-  "bf1fa7cd77c4": 3,
   "e71b9753c328": 2,
   "accdcfff9de7": 4,
   "931c44b6e727": 5,
@@ -121,19 +122,20 @@
   "b6fceb667b98": 2,
   "216836d886db": 4,
   "118b9b6b6b54": 8,
-  "dd9823fc1742": 3,
   "496ad70de657": 5,
   "1b273b8891cc": 2,
   "f6af1251e57d": 2,
   "2ff575420ec9": 3,
   "c20d6feeef75": 4,
-  "c873e3f6a471": 8,
+  "22e1f4a58632": 2,
   "f86d913a10b7": 2,
   "895cb5d332f4": 4,
+  "dd9823fc1742": 3,
   "f5f054a7fee7": 4,
   "b776a99b2a48": 2,
+  "bf1fa7cd77c4": 2,
   "13e64336e7b8": 2,
-  "1f824fec373c": 2,
+  "2a101d36243e": 2,
   "d66a5f699621": 2,
   "e6567292488c": 2,
   "35848beddf8c": 2,
@@ -143,6 +145,7 @@
   "78df95d3ee6a": 6,
   "b3e37f0e4312": 2,
   "62998623acbc": 6,
+  "f9a885ae2122": 2,
   "82413e29c779": 2,
   "cd2fbd0914e6": 3,
   "a8a22038fc4b": 2,
@@ -151,15 +154,14 @@
   "b8df93e96a98": 3,
   "479c8c29bd28": 2,
   "93cdd71c6e37": 2,
-  "475b9efaf8a1": 2,
   "c97300e57fa3": 2,
-  "a5ff822c7a9b": 2,
+  "475b9efaf8a1": 2,
   "62935e611521": 2,
-  "ee2aabb9f881": 4,
+  "a5ff822c7a9b": 2,
   "ea94cc66dc5b": 2,
   "98ce5a84edc9": 2,
-  "0f04f70483a1": 2,
   "5fc81cff66bc": 3,
+  "0f04f70483a1": 2,
   "034c5971d82b": 3,
   "b9a9d7e56f25": 2,
   "156cf81f598b": 2,
@@ -172,9 +174,10 @@
   "122258c0695b": 2,
   "e33137990b9a": 3,
   "b7ba6457070e": 2,
-  "97421ab95546": 4,
   "490360d32219": 2,
+  "97421ab95546": 4,
   "67e6c4846d7f": 3,
+  "6070d4d69414": 2,
   "e15b4eebd14f": 3,
   "4b49aca5a138": 2,
   "9053a451c392": 2,
@@ -187,6 +190,7 @@
   "bb6bc6bcffe6": 2,
   "273f7d4f1395": 2,
   "9643df2c177d": 2,
+  "ee2aabb9f881": 3,
   "d19ae2e4666b": 2,
   "cee23cec47d1": 2,
   "265900c40bd2": 2,
@@ -199,12 +203,11 @@
   "89b3b132aa58": 2,
   "73d147c3bf9b": 2,
   "23ac544c4e2e": 2,
-  "65ae8626cffc": 3,
   "6dbd72174588": 2,
+  "65ae8626cffc": 3,
   "8f6bd75992da": 2,
   "23dd8e464c2f": 2,
   "2885e623c086": 2,
-  "52c8166450f1": 2,
   "bad99a53cc86": 2,
   "a6b5bca25937": 2,
   "60aff1b1d563": 2,
@@ -221,13 +224,12 @@
   "4d91027bedad": 2,
   "7442c3657ce0": 2,
   "50dc9db158a6": 2,
-  "823be2af64b1": 2,
   "f4f207a46174": 2,
+  "823be2af64b1": 2,
   "61bd25dfb980": 2,
   "b95bef3db168": 2,
   "03e31e2f67c8": 2,
   "757aad434e2e": 2,
-  "f9a885ae2122": 2,
   "c71c42d38ed9": 2,
   "16427c19cc88": 2,
   "62a2ca74a57b": 2,
@@ -236,24 +238,11 @@
   "5ab97c7ea7b3": 2,
   "805cff772972": 2,
   "101c4a550bc4": 2,
-  "bdffd0afb4ab": 2,
   "d0ee88856686": 2,
+  "bdffd0afb4ab": 2,
   "2923b78377f7": 2
  },
  "posted": {
-  "vt:b4711d0b2e5e": {
-   "at": 1796847901.300304,
-   "toks": [
-    "best",
-    "buy",
-    "dec",
-    "gold",
-    "place",
-    "price",
-    "today"
-   ],
-   "score": 5.62
-  },
   "vt:732d21fb515d": {
    "at": 1796848200.6784437,
    "toks": [
@@ -12976,6 +12965,54 @@
     "reasoning"
    ],
    "score": 5.62
+  },
+  "1f824fec373c": {
+   "at": 1797020812.2963903,
+   "toks": [
+    "cup",
+    "draw",
+    "face",
+    "fifa",
+    "group",
+    "ireland",
+    "philippine",
+    "republic",
+    "rival",
+    "stage",
+    "sweden",
+    "usa",
+    "uswnt",
+    "women",
+    "world"
+   ],
+   "score": 5.78
+  },
+  "vt:c31d766a1961": {
+   "at": 1797020812.2963903,
+   "toks": [
+    "exposed",
+    "famou",
+    "global",
+    "hacker",
+    "how",
+    "new",
+    "passport",
+    "podcast",
+    "rich"
+   ],
+   "score": 6.09
+  },
+  "vt:99d7b5e2521c": {
+   "at": 1797020812.2963903,
+   "toks": [
+    "center",
+    "islamic",
+    "live",
+    "milwaukee",
+    "shooting",
+    "update"
+   ],
+   "score": 5.73
   }
  },
  "wiki": {
@@ -13026,34 +13063,6 @@
   ]
  },
  "us_posted": {
-  "us:a7ac4f9e0018": {
-   "at": 1796847901.300304,
-   "toks": [
-    "guard",
-    "latest",
-    "national",
-    "ny",
-    "official",
-    "police",
-    "subway",
-    "surge"
-   ],
-   "score": 8.17
-  },
-  "us:048c0df42146": {
-   "at": 1796847901.300304,
-   "toks": [
-    "addresse",
-    "conference",
-    "hold",
-    "iran",
-    "plan",
-    "pres",
-    "rubio",
-    "zelenskyy"
-   ],
-   "score": 7.53
-  },
   "us:28230bf17e57": {
    "at": 1796849701.113565,
    "toks": [
@@ -15085,6 +15094,26 @@
     "your"
    ],
    "score": 6.03
+  },
+  "us:0c04c4fa169f": {
+   "at": 1797020812.2963903,
+   "toks": [
+    "cup",
+    "draw",
+    "familiar",
+    "fifa",
+    "fifth",
+    "nemesi",
+    "quest",
+    "shape",
+    "sweden",
+    "take",
+    "title",
+    "uswnt",
+    "women",
+    "world"
+   ],
+   "score": 6.32
   }
  }
 }
