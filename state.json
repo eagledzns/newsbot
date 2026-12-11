@@ -121,8 +121,8 @@
   "1e11a76d6f7d": 3,
   "cd2fbd0914e6": 4,
   "62998623acbc": 6,
-  "cb2fc679f3c5": 3,
   "c554a37a2615": 2,
+  "cb2fc679f3c5": 3,
   "b3e37f0e4312": 2,
   "82413e29c779": 2,
   "accdcfff9de7": 2,
@@ -130,7 +130,6 @@
   "9643df2c177d": 3,
   "b8df93e96a98": 3,
   "05aea258b633": 4,
-  "21370d11a47d": 3,
   "0beae864fbd5": 2,
   "93cdd71c6e37": 2,
   "fba36d74e172": 3,
@@ -139,11 +138,13 @@
   "ea94cc66dc5b": 2,
   "7ec1ff837f8e": 9,
   "07c108c4cdc9": 4,
+  "21370d11a47d": 2,
   "6dd6b3ef47b6": 4,
   "0f04f70483a1": 2,
   "034c5971d82b": 3,
   "98ce5a84edc9": 2,
   "156cf81f598b": 2,
+  "3831a00148f1": 2,
   "208a2f42c27e": 2,
   "e4b3cdf32b49": 2,
   "aa41df9d1fe8": 3,
@@ -154,9 +155,7 @@
   "c22256b8ab2c": 2,
   "b7ba6457070e": 2,
   "67e6c4846d7f": 3,
-  "6070d4d69414": 2,
   "e15b4eebd14f": 3,
-  "2844573fa6f4": 5,
   "4b49aca5a138": 2,
   "9053a451c392": 2,
   "931c44b6e727": 5,
@@ -169,6 +168,8 @@
   "bb6bc6bcffe6": 2,
   "273f7d4f1395": 2,
   "f6e087487827": 2,
+  "d19ae2e4666b": 2,
+  "fb9a7c31181d": 3,
   "cee23cec47d1": 2,
   "265900c40bd2": 2,
   "760f34486cfa": 2,
@@ -186,13 +187,12 @@
   "6dbd72174588": 2,
   "65ae8626cffc": 3,
   "8f6bd75992da": 2,
-  "3fd7abe1e014": 2,
   "23dd8e464c2f": 2,
-  "e71b9753c328": 2,
   "2885e623c086": 2,
   "bad99a53cc86": 2,
   "a6b5bca25937": 2,
   "60aff1b1d563": 2,
+  "8ba3ee0090de": 2,
   "46e977d2c324": 2,
   "1a4ccc7f706b": 2,
   "10fe41bcd4d8": 2,
@@ -200,10 +200,11 @@
   "5fb7ff882647": 2,
   "baf3b088781a": 2,
   "6288d6e34a4d": 2,
-  "de2846f82f67": 5,
-  "71fb41bdcaa8": 2,
   "edeb10f1d181": 2,
+  "de2846f82f67": 5,
   "ce8b4b448d8c": 3,
+  "71fb41bdcaa8": 2,
+  "2844573fa6f4": 2,
   "27319977d383": 2,
   "69a8dda94f05": 2,
   "dbafe5ef5813": 2,
@@ -217,7 +218,6 @@
   "61bd25dfb980": 2,
   "03e31e2f67c8": 2,
   "f9a885ae2122": 2,
-  "5d4661d4110e": 2,
   "c71c42d38ed9": 2,
   "16427c19cc88": 2,
   "62935e611521": 2,
@@ -233,42 +233,10 @@
   "bdffd0afb4ab": 2,
   "d55d5bbd7fb1": 2,
   "2923b78377f7": 2,
+  "9cb4578f7cc8": 2,
   "d7351cce62eb": 2
  },
  "posted": {
-  "vt:592d6b3eb781": {
-   "at": 1796838288.1094975,
-   "toks": [
-    "américa",
-    "copa",
-    "de",
-    "del",
-    "derbi",
-    "en",
-    "gole",
-    "hoy",
-    "intercontinental",
-    "la",
-    "palmeira",
-    "resultado",
-    "toluca",
-    "vivo"
-   ],
-   "score": 6.03
-  },
-  "vt:5669a5b02215": {
-   "at": 1796838288.1094975,
-   "toks": [
-    "boost",
-    "city",
-    "clement",
-    "fan",
-    "philippe",
-    "support",
-    "will"
-   ],
-   "score": 5.62
-  },
   "a04e9f213e8a": {
    "at": 1796838588.0603266,
    "toks": [
@@ -13161,6 +13129,41 @@
     "يكافئ"
    ],
    "score": 5.62
+  },
+  "vt:6e004590e54e": {
+   "at": 1797011211.8346233,
+   "toks": [
+    "coach",
+    "dickert",
+    "facility",
+    "forest",
+    "held",
+    "jake",
+    "meeting",
+    "michigan",
+    "player",
+    "source",
+    "wake"
+   ],
+   "score": 6.59
+  },
+  "vt:92e3447137b4": {
+   "at": 1797011211.8346233,
+   "toks": [
+    "'wheel",
+    "blake",
+    "bring",
+    "fortune",
+    "fortune'",
+    "holiday",
+    "magic",
+    "roberson",
+    "streak",
+    "teacher",
+    "wheel",
+    "winning"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -15253,6 +15256,24 @@
     "taylor",
     "us",
     "wear"
+   ],
+   "score": 6.32
+  },
+  "us:92e3447137b4": {
+   "at": 1797011211.8346233,
+   "toks": [
+    "'wheel",
+    "blake",
+    "bring",
+    "fortune",
+    "fortune'",
+    "holiday",
+    "magic",
+    "roberson",
+    "streak",
+    "teacher",
+    "wheel",
+    "winning"
    ],
    "score": 6.32
   }
