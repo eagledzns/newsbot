@@ -96,7 +96,6 @@
   "ca56badadad0": 2,
   "7075f75a1245": 8,
   "91d851c6fef7": 2,
-  "34036cfa8e80": 4,
   "bff9b3deec19": 4,
   "a744fe846a80": 5,
   "e15b4eebd14f": 4,
@@ -105,6 +104,7 @@
   "e8dd5fb8eb99": 4,
   "c214262d5582": 3,
   "0a6be8d10887": 2,
+  "34036cfa8e80": 3,
   "883857c2e8d8": 4,
   "23a713eec469": 2,
   "3b4bb9fa1fbc": 3,
@@ -116,6 +116,7 @@
   "346a17df88ab": 2,
   "42e52b9ad1bb": 2,
   "90b28e84c986": 2,
+  "d56bc394704a": 2,
   "5685ddc027e9": 2,
   "f361395d5649": 2,
   "3d101a3c771c": 4,
@@ -126,12 +127,11 @@
   "6fe4a2891106": 3,
   "cedcb331b09b": 3,
   "48d36f9784a9": 2,
-  "18bebdd44bb3": 4,
+  "8c8d2756faba": 4,
   "bf66c677ec5d": 2,
   "348cb61ee0da": 2,
   "baa9efd1c4eb": 2,
   "83a95b917dff": 2,
-  "bfdbac7cd877": 2,
   "386f44ec6044": 2,
   "13a5784270dd": 2,
   "614c1bc17a60": 3,
@@ -159,6 +159,7 @@
   "4b0e43a71625": 2,
   "c7861d0eb056": 2,
   "bf1fa7cd77c4": 3,
+  "64ae155f1a1b": 2,
   "8835b8cce68f": 2,
   "50dc9db158a6": 2,
   "0cdc30d92c82": 2,
@@ -173,8 +174,8 @@
   "f5f054a7fee7": 3,
   "c507f98f5158": 2,
   "0b930782752c": 2,
-  "9e0bedbe71e5": 3,
   "106d6d08f3f2": 2,
+  "9e0bedbe71e5": 3,
   "93cdd71c6e37": 2,
   "accdcfff9de7": 2,
   "01b457622938": 4,
@@ -201,39 +202,23 @@
   "e05ae408c0b0": 4,
   "5a0425b42fa9": 2,
   "17cf39db113c": 2,
-  "5fc81cff66bc": 2,
   "10333effc8d0": 2,
-  "841e24cebc82": 2,
+  "5fc81cff66bc": 2,
   "21b5be32b1f5": 2,
+  "841e24cebc82": 2,
   "cee23cec47d1": 2,
   "eeaa5e7e7ef2": 2,
   "6dbd72174588": 2,
   "ee6cb4f61783": 2,
   "e71b9753c328": 2,
-  "a6b5bca25937": 2,
   "ba491e533241": 2,
+  "a6b5bca25937": 2,
   "8ba3ee0090de": 2,
   "e3e90351b965": 2,
   "56399add0eea": 2,
   "7442c3657ce0": 2
  },
  "posted": {
-  "vt:5cc230ee709b": {
-   "at": 1796887521.727397,
-   "toks": [
-    "'kumar'",
-    "camera",
-    "chennai",
-    "escape",
-    "live",
-    "new",
-    "spotted",
-    "thermal",
-    "tiger",
-    "vandalur"
-   ],
-   "score": 6.31
-  },
   "c79869b5ca1d": {
    "at": 1796888122.4122987,
    "toks": [
@@ -12216,6 +12201,32 @@
     "وإصابة"
    ],
    "score": 5.62
+  },
+  "vt:ba8433540a3f": {
+   "at": 1797060443.8330724,
+   "toks": [
+    "andy",
+    "burnham",
+    "city",
+    "detail",
+    "event",
+    "greater",
+    "man",
+    "manchester",
+    "mayor",
+    "met",
+    "minister",
+    "new",
+    "no",
+    "official",
+    "prime",
+    "release",
+    "sky",
+    "uk",
+    "where",
+    "while"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14128,6 +14139,19 @@
     "trump"
    ],
    "score": 8.43
+  },
+  "us:e6fe3f0fee16": {
+   "at": 1797060443.8330724,
+   "toks": [
+    "anthony",
+    "fight",
+    "fury",
+    "highlight",
+    "joshua",
+    "tyson",
+    "vs"
+   ],
+   "score": 8.19
   }
  }
 }
