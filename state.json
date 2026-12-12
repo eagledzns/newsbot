@@ -110,17 +110,17 @@
   "a529345166ba": 7,
   "883857c2e8d8": 4,
   "8c8d2756faba": 4,
+  "b769f6ccaa67": 4,
   "8a19e5ece40a": 4,
   "17107bd2d0ac": 2,
   "1e1fb5105a3e": 2,
   "9740c12f118c": 3,
-  "6288d6e34a4d": 3,
   "8d0eb102ad83": 3,
   "bf1fa7cd77c4": 5,
-  "5f1bc7a525c0": 3,
   "614c1bc17a60": 3,
   "e89f39795619": 2,
   "6955cd5e1315": 2,
+  "6288d6e34a4d": 3,
   "34036cfa8e80": 2,
   "a744fe846a80": 4,
   "118b9b6b6b54": 9,
@@ -162,14 +162,13 @@
   "2ff575420ec9": 3,
   "62998623acbc": 6,
   "95b26a14afe0": 2,
-  "6dd6b3ef47b6": 5,
   "65835ec048c4": 5,
   "892f69f48360": 2,
   "50a5466ffece": 3,
   "757aad434e2e": 2,
   "0604c09c893f": 2,
-  "711668eaadbc": 3,
   "51dd13d6a185": 2,
+  "6dd6b3ef47b6": 5,
   "16f0e495e9d1": 2,
   "e6567292488c": 2,
   "66e870b567fd": 2,
@@ -179,12 +178,14 @@
   "cd2fbd0914e6": 3,
   "8dafabe6c8ef": 2,
   "67e6c4846d7f": 3,
+  "05aea258b633": 3,
+  "69a8dda94f05": 2,
   "aa6158df9813": 2,
   "475b9efaf8a1": 2,
   "a5ff822c7a9b": 2,
   "98ce5a84edc9": 2,
-  "5fc81cff66bc": 3,
   "0f04f70483a1": 2,
+  "5fc81cff66bc": 3,
   "17cf39db113c": 2,
   "abe347bddb01": 3,
   "990dec948c6c": 2,
@@ -201,21 +202,20 @@
   "eeaa5e7e7ef2": 2,
   "78b22e1db908": 3,
   "23ac544c4e2e": 2,
-  "97421ab95546": 2,
   "6dbd72174588": 2,
+  "97421ab95546": 2,
   "ee6cb4f61783": 2,
   "23dd8e464c2f": 2,
   "e71b9753c328": 2,
+  "60aff1b1d563": 2,
   "4910195639bf": 2,
   "a6b5bca25937": 2,
-  "60aff1b1d563": 2,
-  "46e977d2c324": 2,
   "8ba3ee0090de": 2,
+  "46e977d2c324": 2,
   "e3e90351b965": 2,
   "75040de44a63": 2,
   "034c5971d82b": 2,
   "7442c3657ce0": 2,
-  "05aea258b633": 2,
   "ce8b4b448d8c": 2,
   "0529d03c4bf9": 2,
   "61bd25dfb980": 2,
@@ -223,19 +223,6 @@
   "de2846f82f67": 2
  },
  "posted": {
-  "vt:9fdedb608790": {
-   "at": 1796873712.0069954,
-   "toks": [
-    "itv",
-    "knf",
-    "special",
-    "আস্তানাও",
-    "কেএনএফ",
-    "পাব",
-    "রক্ষা"
-   ],
-   "score": 6.06
-  },
   "1ddae672c163": {
    "at": 1796874311.6681004,
    "toks": [
@@ -12630,6 +12617,61 @@
     "হুতি"
    ],
    "score": 5.6
+  },
+  "b769f6ccaa67": {
+   "at": 1797046644.6761963,
+   "toks": [
+    "avert",
+    "averting",
+    "bill",
+    "christma",
+    "closer",
+    "congres",
+    "funding",
+    "government",
+    "it",
+    "move",
+    "passe",
+    "senate",
+    "send",
+    "shutdown",
+    "signature",
+    "trump",
+    "us",
+    "vote"
+   ],
+   "score": 5.99
+  },
+  "vt:c3a3fe4ffba3": {
+   "at": 1797046644.6761963,
+   "toks": [
+    "back",
+    "blundell",
+    "fight",
+    "gritty",
+    "knock",
+    "nicholls'",
+    "tom",
+    "zealand"
+   ],
+   "score": 6.99
+  },
+  "vt:d07eb540fa55": {
+   "at": 1797046644.6761963,
+   "toks": [
+    "addresse",
+    "anthea",
+    "death",
+    "eamonn",
+    "feud",
+    "holme",
+    "new",
+    "presenter",
+    "sky",
+    "turner",
+    "tv"
+   ],
+   "score": 6.59
   }
  },
  "wiki": {
@@ -12666,30 +12708,6 @@
   ]
  },
  "us_posted": {
-  "us:d35dfce1bf25": {
-   "at": 1796873712.0069954,
-   "toks": [
-    "contra",
-    "de",
-    "deportivo",
-    "el",
-    "en",
-    "fagúndez",
-    "fe",
-    "franco",
-    "impactar",
-    "independiente",
-    "insólito",
-    "medellín",
-    "penalti",
-    "posicione",
-    "puede",
-    "que",
-    "santa",
-    "vs"
-   ],
-   "score": 6.03
-  },
   "us:d81bc536e3e8": {
    "at": 1796875812.4175217,
    "toks": [
@@ -14561,6 +14579,22 @@
     "that"
    ],
    "score": 7.67
+  },
+  "us:968c7ac973f7": {
+   "at": 1797046644.6761963,
+   "toks": [
+    "cyber",
+    "day",
+    "disruption",
+    "electrical",
+    "food",
+    "microsoft",
+    "next",
+    "or",
+    "possible",
+    "water"
+   ],
+   "score": 7.25
   }
  }
 }
