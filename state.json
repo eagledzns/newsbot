@@ -110,12 +110,12 @@
   "a529345166ba": 7,
   "9740c12f118c": 4,
   "883857c2e8d8": 4,
-  "6e66f4f5c9f5": 3,
   "b769f6ccaa67": 4,
   "17107bd2d0ac": 2,
-  "a58dad9dfc52": 3,
+  "88f644aa71b2": 3,
   "1d18b7cc8a69": 2,
   "062917d32ed1": 2,
+  "a58dad9dfc52": 3,
   "8d0eb102ad83": 3,
   "bf1fa7cd77c4": 5,
   "614c1bc17a60": 3,
@@ -130,23 +130,24 @@
   "118b9b6b6b54": 9,
   "d8b2c1d0a676": 3,
   "f52a78105a09": 2,
+  "9fc866deaeb3": 2,
   "dc4047e9b6a8": 2,
   "0e0774d17583": 3,
   "f9def96e9263": 4,
   "3334196709c8": 2,
   "6c6533242b06": 2,
-  "16427c19cc88": 3,
   "b8df93e96a98": 4,
   "5631f8a51818": 4,
   "50dc9db158a6": 2,
   "0cdc30d92c82": 2,
   "366f3f389f92": 2,
+  "aa5af028514c": 2,
   "aafbc3597468": 2,
   "ac3a09d9ee4e": 3,
   "c6e25415347b": 2,
   "6336591775ea": 2,
-  "bf1c1fe6c32d": 2,
   "accdcfff9de7": 2,
+  "bf1c1fe6c32d": 2,
   "2844573fa6f4": 5,
   "e8dd5fb8eb99": 2,
   "0ea1605ea549": 2,
@@ -174,11 +175,10 @@
   "65835ec048c4": 4,
   "09ab8908f557": 6,
   "16f0e495e9d1": 2,
-  "6dd6b3ef47b6": 4,
   "7fbb5e81733a": 2,
   "66e870b567fd": 2,
   "b3e37f0e4312": 2,
-  "761042780fba": 3,
+  "6dd6b3ef47b6": 3,
   "cd2fbd0914e6": 3,
   "8dafabe6c8ef": 2,
   "67e6c4846d7f": 3,
@@ -186,9 +186,9 @@
   "aa6158df9813": 2,
   "475b9efaf8a1": 2,
   "a5ff822c7a9b": 2,
+  "761042780fba": 2,
   "98ce5a84edc9": 2,
   "5fc81cff66bc": 3,
-  "05aea258b633": 3,
   "17cf39db113c": 2,
   "abe347bddb01": 3,
   "990dec948c6c": 2,
@@ -197,27 +197,28 @@
   "4b49aca5a138": 2,
   "9053a451c392": 2,
   "10333effc8d0": 2,
-  "841e24cebc82": 2,
   "21b5be32b1f5": 2,
+  "841e24cebc82": 2,
   "bb6bc6bcffe6": 2,
   "f1a5f694dafd": 2,
   "cee23cec47d1": 2,
   "eeaa5e7e7ef2": 2,
   "78b22e1db908": 3,
-  "6dbd72174588": 2,
   "97421ab95546": 2,
+  "6dbd72174588": 2,
   "ee6cb4f61783": 2,
   "23dd8e464c2f": 2,
   "e71b9753c328": 2,
   "4910195639bf": 2,
   "a6b5bca25937": 2,
   "60aff1b1d563": 2,
-  "46e977d2c324": 2,
   "8ba3ee0090de": 2,
+  "46e977d2c324": 2,
   "e3e90351b965": 2,
   "75040de44a63": 2,
   "034c5971d82b": 2,
   "7442c3657ce0": 2,
+  "05aea258b633": 2,
   "ce8b4b448d8c": 2,
   "0529d03c4bf9": 2,
   "61bd25dfb980": 2,
@@ -225,58 +226,6 @@
   "de2846f82f67": 2
  },
  "posted": {
-  "1779111a683b": {
-   "at": 1796874911.7798493,
-   "toks": [
-    "ban",
-    "banning",
-    "bill",
-    "buying",
-    "government",
-    "house",
-    "lawmaker",
-    "official",
-    "passe",
-    "president",
-    "stock",
-    "that",
-    "us",
-    "would"
-   ],
-   "score": 5.58
-  },
-  "vt:b6262d4c716e": {
-   "at": 1796874911.7798493,
-   "toks": [
-    "amid",
-    "bank",
-    "bse",
-    "buying",
-    "consumer",
-    "higher",
-    "indian",
-    "market",
-    "open",
-    "psu",
-    "stock"
-   ],
-   "score": 6.03
-  },
-  "vt:aa7ac8cd5e0a": {
-   "at": 1796874911.7798493,
-   "toks": [
-    "'tripledemic'",
-    "case",
-    "concern",
-    "covid",
-    "flu",
-    "fuel",
-    "louisiana",
-    "surging",
-    "variant"
-   ],
-   "score": 5.62
-  },
   "vt:d4167c555f40": {
    "at": 1796875211.6243827,
    "toks": [
@@ -12666,6 +12615,34 @@
     "হত"
    ],
    "score": 5.62
+  },
+  "vt:6d0161ed02ef": {
+   "at": 1797047844.3154888,
+   "toks": [
+    "adam",
+    "commissioner",
+    "nba",
+    "possible",
+    "provide",
+    "return",
+    "silver",
+    "sonic",
+    "update"
+   ],
+   "score": 6.59
+  },
+  "vt:645479d1260d": {
+   "at": 1797047844.3154888,
+   "toks": [
+    "ayları",
+    "değerlendirelim",
+    "iyi",
+    "izmir",
+    "namaz",
+    "vakitleri",
+    "üç"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -14605,6 +14582,21 @@
     "year"
    ],
    "score": 8.4
+  },
+  "us:6d0161ed02ef": {
+   "at": 1797047844.3154888,
+   "toks": [
+    "adam",
+    "commissioner",
+    "nba",
+    "possible",
+    "provide",
+    "return",
+    "silver",
+    "sonic",
+    "update"
+   ],
+   "score": 6.59
   }
  }
 }
