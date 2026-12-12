@@ -74,8 +74,8 @@
   "0e11d23b2c12": 4,
   "92853c8838b8": 2,
   "9a45d6beedfa": 4,
-  "66b0fde1c64d": 3,
   "177ddc34f401": 6,
+  "66b0fde1c64d": 3,
   "8edec827ac78": 3,
   "66bfe12a4aa6": 2,
   "892f69f48360": 7,
@@ -84,8 +84,10 @@
   "36e4014d57ba": 2,
   "71c166b1a726": 4,
   "a6f96e9d3138": 5,
-  "40a2f360cf08": 2,
   "f0db81ac8142": 3,
+  "40a2f360cf08": 2,
+  "72792df74aa5": 2,
+  "17b27db82040": 2,
   "55902d2da118": 2,
   "9efb3b9f46bb": 3,
   "ce80901f5883": 2,
@@ -93,6 +95,7 @@
   "1ce53b7b712e": 3,
   "2dc98d640071": 6,
   "dced21aace0d": 4,
+  "ad459a3391ee": 2,
   "2a33145c2501": 2,
   "6bfbd022eb33": 4,
   "c477edd30d9f": 2,
@@ -101,7 +104,7 @@
   "61dc403f11ba": 3,
   "ab446996b6f3": 4,
   "ddf27f245923": 2,
-  "916fe93de2b5": 2,
+  "a09e0e60b6d6": 2,
   "d34d0a21d089": 2,
   "495b8f71efcb": 3,
   "1e7200c9f064": 3,
@@ -124,27 +127,25 @@
   "209603ea7869": 2,
   "824face3f82b": 2,
   "07399117098a": 3,
+  "a744fe846a80": 4,
   "c1bd583bf9eb": 2,
   "32626e5b4366": 3,
-  "91d851c6fef7": 2,
   "3f0f514f3825": 3,
-  "a744fe846a80": 4,
   "58aa988e9b60": 2,
   "bff9b3deec19": 7,
   "9828d45cad96": 2,
   "5861eedb777a": 2,
   "c432eccc80bd": 2,
-  "318e54b7dd0d": 2,
   "68b4c23d55c7": 3,
+  "318e54b7dd0d": 2,
   "015740d2f73b": 2,
-  "0a6be8d10887": 2,
   "21e3f28e557c": 2,
   "7dfc2882334e": 3,
+  "0a6be8d10887": 2,
   "b08326a8b978": 2,
   "dc0a2f117b1e": 2,
   "f5f054a7fee7": 3,
   "766c0300542f": 4,
-  "298113e979f0": 2,
   "3c6d3d894158": 2,
   "96baf94b2853": 2,
   "17e1f36fd7f3": 2,
@@ -155,11 +156,11 @@
   "c08ba6391086": 2,
   "a26f05d02c0f": 2,
   "b9f49fec53f4": 2,
+  "0aae39a0d6ae": 2,
   "c9dfc765ab33": 2,
   "b577e32fe6dc": 2,
   "706470cb4c5b": 2,
   "44fbe7abcd92": 2,
-  "f49b1458632e": 2,
   "1b3880ef1fa9": 2,
   "3d5b0518dd4e": 2,
   "1d3091a94118": 2,
@@ -172,9 +173,9 @@
   "df7e026aa654": 2,
   "96c40aac3c4d": 2,
   "23f0fa736864": 2,
+  "f21c92cea7a1": 2,
   "d88603b89280": 2,
   "470c3a4446f6": 2,
-  "f21c92cea7a1": 2,
   "40775b13a83e": 2,
   "2b2a2a420bf0": 2,
   "7ae273cc39a3": 3,
@@ -189,8 +190,8 @@
   "d3c1232a8020": 2,
   "692f222a8040": 3,
   "8f993b3d1717": 2,
-  "293fc6104e3f": 2,
   "823be2af64b1": 2,
+  "293fc6104e3f": 2,
   "a2a8e8efe2ba": 2,
   "3d101a3c771c": 2,
   "4db0b479f38a": 2,
@@ -204,41 +205,6 @@
   "45213a6ac7ae": 2
  },
  "posted": {
-  "vt:b89dc80fb627": {
-   "at": 1796927152.9251473,
-   "toks": [
-    "atalanta",
-    "boga",
-    "conceicao",
-    "de",
-    "elma",
-    "europa",
-    "formazioni",
-    "juve",
-    "juventu",
-    "ketelaere",
-    "la",
-    "scamacca",
-    "scelta",
-    "su",
-    "ufficiali"
-   ],
-   "score": 5.73
-  },
-  "vt:9e9721fac094": {
-   "at": 1796927152.9251473,
-   "toks": [
-    "busines",
-    "hairstyle",
-    "mind",
-    "own",
-    "pregnant",
-    "swift",
-    "taylor",
-    "your"
-   ],
-   "score": 5.62
-  },
   "vt:63e7189fd535": {
    "at": 1796927452.4691231,
    "toks": [
@@ -11939,6 +11905,38 @@
     "underpayment"
    ],
    "score": 5.62
+  },
+  "vt:91cb315a6405": {
+   "at": 1797100064.5587,
+   "toks": [
+    "chelsea",
+    "city",
+    "league",
+    "manchester",
+    "premier"
+   ],
+   "score": 6.41
+  },
+  "vt:28bd6a6fdb7b": {
+   "at": 1797100064.5587,
+   "toks": [
+    "avenger",
+    "do",
+    "doomsday",
+    "feige",
+    "filming",
+    "kevin",
+    "kirby",
+    "patrick",
+    "perfection",
+    "recall",
+    "row",
+    "stewart",
+    "take",
+    "vanessa",
+    "watching"
+   ],
+   "score": 6.04
   }
  },
  "wiki": {
@@ -11975,16 +11973,6 @@
   ]
  },
  "us_posted": {
-  "us:52116a8cac28": {
-   "at": 1796927152.9251473,
-   "toks": [
-    "did",
-    "life",
-    "real",
-    "steel"
-   ],
-   "score": 7.11
-  },
   "us:194ef2b16ec1": {
    "at": 1796927452.4691231,
    "toks": [
