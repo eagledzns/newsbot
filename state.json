@@ -111,6 +111,7 @@
   "e89f39795619": 7,
   "883857c2e8d8": 4,
   "d91ead360ea3": 2,
+  "6c6533242b06": 2,
   "a744fe846a80": 4,
   "4d560a241c02": 3,
   "d9a7d0e6cf90": 3,
@@ -126,16 +127,16 @@
   "65ae8626cffc": 3,
   "62998623acbc": 6,
   "f5f054a7fee7": 3,
+  "69247e8193ef": 3,
   "496ad70de657": 7,
+  "216836d886db": 5,
   "c507f98f5158": 2,
   "0b930782752c": 2,
-  "6c6533242b06": 2,
   "106d6d08f3f2": 2,
-  "93cdd71c6e37": 2,
   "91e590235caa": 2,
   "97421ab95546": 3,
-  "4ca0a7b07e41": 4,
   "931c44b6e727": 4,
+  "4ca0a7b07e41": 4,
   "f6af1251e57d": 2,
   "bdffd0afb4ab": 2,
   "56b2a001bfd3": 2,
@@ -166,13 +167,12 @@
   "b8df93e96a98": 3,
   "aa6158df9813": 2,
   "0e0774d17583": 2,
-  "abe3d073b0a3": 3,
-  "c97300e57fa3": 2,
   "475b9efaf8a1": 2,
+  "c97300e57fa3": 2,
   "a5ff822c7a9b": 2,
   "98ce5a84edc9": 2,
-  "0f04f70483a1": 2,
   "5fc81cff66bc": 3,
+  "0f04f70483a1": 2,
   "05aea258b633": 3,
   "17cf39db113c": 2,
   "abe347bddb01": 3,
@@ -191,7 +191,6 @@
   "841e24cebc82": 2,
   "87e742867ef4": 2,
   "bb6bc6bcffe6": 2,
-  "d19ae2e4666b": 2,
   "cee23cec47d1": 2,
   "265900c40bd2": 2,
   "e1dd693433b2": 3,
@@ -201,8 +200,8 @@
   "23ac544c4e2e": 2,
   "6dbd72174588": 2,
   "ee6cb4f61783": 2,
-  "23dd8e464c2f": 2,
   "3fd7abe1e014": 2,
+  "23dd8e464c2f": 2,
   "bad99a53cc86": 2,
   "a6b5bca25937": 2,
   "60aff1b1d563": 2,
@@ -210,16 +209,16 @@
   "46e977d2c324": 2,
   "10fe41bcd4d8": 2,
   "4eadb27f6a89": 2,
-  "e3e90351b965": 2,
   "ac3a09d9ee4e": 2,
+  "e3e90351b965": 2,
   "6288d6e34a4d": 2,
+  "ce8b4b448d8c": 3,
   "71fb41bdcaa8": 2,
   "034c5971d82b": 2,
-  "ce8b4b448d8c": 3,
   "69a8dda94f05": 2,
   "7442c3657ce0": 2,
-  "0529d03c4bf9": 2,
   "f4f207a46174": 2,
+  "0529d03c4bf9": 2,
   "61bd25dfb980": 2,
   "16427c19cc88": 2,
   "62a2ca74a57b": 2,
@@ -230,24 +229,6 @@
   "805cff772972": 2
  },
  "posted": {
-  "vt:ffed552765b6": {
-   "at": 1796863501.502584,
-   "toks": [
-    "academy",
-    "alba",
-    "appearance",
-    "guest",
-    "jessica",
-    "luncheon",
-    "photo",
-    "surprise",
-    "swift",
-    "taylor",
-    "unannounced",
-    "women"
-   ],
-   "score": 6.32
-  },
   "vt:2b0a51eae033": {
    "at": 1796864101.1067429,
    "toks": [
@@ -12687,6 +12668,19 @@
     "versatile"
    ],
    "score": 5.62
+  },
+  "vt:472040f76185": {
+   "at": 1797036428.8162928,
+   "toks": [
+    "alo",
+    "gymwear",
+    "huntington",
+    "pose",
+    "provocatively",
+    "rosie",
+    "whiteley"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12737,24 +12731,6 @@
   ]
  },
  "us_posted": {
-  "us:ffed552765b6": {
-   "at": 1796863501.502584,
-   "toks": [
-    "academy",
-    "alba",
-    "appearance",
-    "guest",
-    "jessica",
-    "luncheon",
-    "photo",
-    "surprise",
-    "swift",
-    "taylor",
-    "unannounced",
-    "women"
-   ],
-   "score": 6.32
-  },
   "us:fdc71f9afa9c": {
    "at": 1796864701.5124881,
    "toks": [
