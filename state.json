@@ -61,11 +61,10 @@
   "30657b9e93ab": 5,
   "4ee4ea006a71": 3,
   "807854c3fadd": 2,
-  "f16102ca467e": 3,
   "670881cd8eb0": 5,
   "f7016d23358a": 4,
-  "4d94ac4d3b73": 4,
   "4e3f0b04631d": 2,
+  "192d88c9b606": 2,
   "e8ffb10e9b5b": 4,
   "8dc8ac2a67d5": 2,
   "a798be582042": 6,
@@ -73,6 +72,7 @@
   "002aa72a468d": 2,
   "a8bfb5043bfe": 5,
   "dd2a5ee4a17a": 6,
+  "8bcef274e22e": 3,
   "afc051339851": 2,
   "33defa43d9e9": 2,
   "f79d23f743f1": 7,
@@ -86,12 +86,10 @@
   "9d09fafe6bcf": 4,
   "514565742a49": 3,
   "e37d7decbd5e": 3,
-  "f7daf0c2feac": 4,
   "31201dc29286": 3,
   "b3ccd3486cea": 2,
   "18abb3305170": 3,
   "50bd459d1603": 2,
-  "b0d02b9fb554": 4,
   "012e66e58c16": 2,
   "85b698e9c51f": 2,
   "49825a3973ab": 3,
@@ -100,40 +98,41 @@
   "4d5fa3bae3a7": 2,
   "b6afaabd98cf": 2,
   "5596af1c4274": 3,
-  "efafcfd331e3": 3,
   "03b560f01fdd": 2,
   "05e6f5b80545": 3,
   "2d61c27c1167": 2,
   "7282f5c9ac60": 3,
-  "21c9f6281563": 2,
   "c48d39acf3ad": 3,
+  "21c9f6281563": 2,
   "a2e20f190e3e": 2,
   "cbce6ef12961": 3,
-  "b999c5ea7e9d": 2,
   "b962a7f96053": 3,
+  "ff7179c544d8": 4,
+  "b999c5ea7e9d": 2,
   "ff35c7092554": 3,
   "351e913b85ef": 2,
   "393982869805": 2,
   "8d70cc046d2a": 2,
   "1781194dc5e4": 3,
+  "f7daf0c2feac": 3,
   "4fc794e686ea": 3,
-  "35770057eeeb": 3,
   "ebdc7fd9f82c": 3,
+  "35770057eeeb": 3,
   "45ab8a455a27": 2,
   "1068c6494c6f": 2,
   "091514384a53": 2,
   "6a1d8a735278": 2,
   "6215803eaf6c": 2,
   "1f00f2303186": 2,
+  "b0d02b9fb554": 3,
   "20175ca84bdc": 2,
   "04021e4e3cd9": 3,
   "1178e15bd637": 2,
   "3abf61346e90": 2,
   "45caea291ae0": 2,
   "019131500eb5": 2,
-  "7f81c1e8696b": 2,
-  "3d8e1f64696f": 2,
   "2a0e5813bd34": 2,
+  "7f81c1e8696b": 2,
   "af2ac8716e74": 2,
   "92a7fe27cd56": 2,
   "e25b94fab4d4": 3,
@@ -143,6 +142,7 @@
   "e4ec4c54d1e6": 2,
   "582727f326d7": 2,
   "558d78f56b80": 2,
+  "f85e526578b7": 2,
   "817a017d4975": 3,
   "f4e9540f09e5": 2,
   "c49f092ee1c1": 2,
@@ -152,6 +152,7 @@
   "bdffd0afb4ab": 2,
   "5338d536d17d": 2,
   "9b76f32f1116": 2,
+  "70964fde0227": 2,
   "e69e3002f0e4": 3,
   "d0b49d5de186": 2,
   "b20a91248904": 7,
@@ -159,12 +160,10 @@
   "e9bad9b0a3ac": 2,
   "6154fc76a6ee": 4,
   "48c02fc5fe9a": 2,
-  "65747aa76e6c": 3,
-  "8dbd8c0d9785": 3,
   "6f9883a8778f": 3,
+  "b2d426970d29": 2,
   "4701f30f20ed": 2,
   "8ff95af88302": 2,
-  "b2d426970d29": 2,
   "7ac6db32b35e": 3,
   "ac3befff95d0": 2,
   "076210fb4c8c": 2,
@@ -177,11 +176,12 @@
   "aa7ecb31518f": 2,
   "65747d60b5c6": 2,
   "e63809117df2": 2,
+  "175a75e2d253": 2,
   "a791f600b029": 2,
   "a699cc503103": 2,
   "151bd37082b2": 2,
   "7a76a3dacb29": 2,
-  "081e0f7d3f22": 2,
+  "65747aa76e6c": 2,
   "b2b84bd06ec6": 2,
   "f3e70fc0d378": 2,
   "04a37bd29c90": 3,
@@ -193,34 +193,6 @@
   "bf2f022dfa2c": 2
  },
  "posted": {
-  "vt:db1e5f0e3a90": {
-   "at": 1797027127.8223488,
-   "toks": [
-    "december",
-    "euro",
-    "euromillion",
-    "live",
-    "lottery",
-    "number",
-    "result",
-    "thunderball",
-    "tuesday",
-    "winning"
-   ],
-   "score": 5.62
-  },
-  "vt:3230ba2a5ea4": {
-   "at": 1797027127.8223488,
-   "toks": [
-    "altın",
-    "altında",
-    "düşüş",
-    "fiyatı",
-    "gram",
-    "sürüyor"
-   ],
-   "score": 5.62
-  },
   "vt:a1afddffcb88": {
    "at": 1797028028.776264,
    "toks": [
@@ -12791,6 +12763,53 @@
     "ts"
    ],
    "score": 5.62
+  },
+  "d669919a17cb": {
+   "at": 1797200015.6097052,
+   "toks": [
+    "bring",
+    "laliga",
+    "madrid",
+    "mourinho",
+    "osasuna",
+    "rout",
+    "up",
+    "win"
+   ],
+   "score": 5.57
+  },
+  "vt:3d42593bdfca": {
+   "at": 1797200015.6097052,
+   "toks": [
+    "afc",
+    "brown",
+    "division",
+    "entering",
+    "make",
+    "nfl",
+    "north",
+    "race",
+    "standing",
+    "surprising",
+    "what",
+    "whiparound"
+   ],
+   "score": 6.32
+  },
+  "vt:ea87de41cf1c": {
+   "at": 1797200015.6097052,
+   "toks": [
+    "afc",
+    "bhayshul",
+    "likely",
+    "monday",
+    "play",
+    "south",
+    "steeler",
+    "tuten",
+    "vs"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -12848,22 +12867,6 @@
   ]
  },
  "us_posted": {
-  "us:51f9c1e3bdc6": {
-   "at": 1797027127.8223488,
-   "toks": [
-    "cabinet",
-    "feud",
-    "furiou",
-    "gain",
-    "latest",
-    "lawmaker",
-    "nvidia",
-    "out",
-    "stock",
-    "wiped"
-   ],
-   "score": 7.98
-  },
   "us:c714a7c58307": {
    "at": 1797027728.376328,
    "toks": [
@@ -14536,6 +14539,39 @@
     "york"
    ],
    "score": 8.63
+  },
+  "us:3d42593bdfca": {
+   "at": 1797200015.6097052,
+   "toks": [
+    "afc",
+    "brown",
+    "division",
+    "entering",
+    "make",
+    "nfl",
+    "north",
+    "race",
+    "standing",
+    "surprising",
+    "what",
+    "whiparound"
+   ],
+   "score": 6.32
+  },
+  "us:ea87de41cf1c": {
+   "at": 1797200015.6097052,
+   "toks": [
+    "afc",
+    "bhayshul",
+    "likely",
+    "monday",
+    "play",
+    "south",
+    "steeler",
+    "tuten",
+    "vs"
+   ],
+   "score": 6.03
   }
  }
 }
