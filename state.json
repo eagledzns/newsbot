@@ -57,25 +57,24 @@
   }
  },
  "coverage": {
-  "828144df63a4": 2,
-  "2457d859319d": 3,
-  "670881cd8eb0": 5,
+  "807854c3fadd": 2,
   "f7016d23358a": 4,
-  "bf2f022dfa2c": 4,
+  "828144df63a4": 2,
   "4e3f0b04631d": 2,
-  "131a4dc25b45": 3,
   "30657b9e93ab": 5,
-  "e8ffb10e9b5b": 4,
+  "4d94ac4d3b73": 3,
   "21fdea36c229": 2,
+  "e8ffb10e9b5b": 4,
   "8dc8ac2a67d5": 2,
   "a798be582042": 6,
+  "670881cd8eb0": 4,
   "a8bfb5043bfe": 5,
-  "8bcef274e22e": 3,
-  "f79d23f743f1": 7,
-  "dd2a5ee4a17a": 6,
   "65b885bb409c": 3,
+  "dd2a5ee4a17a": 6,
   "158b0ee547aa": 3,
   "016d876a9c59": 5,
+  "2457d859319d": 3,
+  "bf2f022dfa2c": 4,
   "d0e66ee2ce8b": 4,
   "05e6f5b80545": 3,
   "6d62584651ae": 3,
@@ -83,9 +82,9 @@
   "514565742a49": 3,
   "e37d7decbd5e": 3,
   "18abb3305170": 3,
+  "b3ccd3486cea": 2,
   "012e66e58c16": 2,
   "85b698e9c51f": 2,
-  "96ff7ee2f871": 2,
   "49825a3973ab": 3,
   "9e4be778ab3a": 3,
   "98046e94d9bf": 2,
@@ -119,28 +118,28 @@
   "b0d02b9fb554": 3,
   "20175ca84bdc": 2,
   "04021e4e3cd9": 3,
-  "1178e15bd637": 2,
   "c18ab348146f": 4,
+  "1178e15bd637": 2,
   "a93108271e1d": 2,
   "3abf61346e90": 2,
   "45caea291ae0": 2,
   "019131500eb5": 2,
-  "2a0e5813bd34": 2,
   "7f81c1e8696b": 2,
+  "2a0e5813bd34": 2,
   "af2ac8716e74": 2,
   "92a7fe27cd56": 2,
   "e25b94fab4d4": 3,
   "6cb96c4775d1": 2,
-  "c01e6431a60b": 2,
   "4747b46702b5": 2,
+  "c01e6431a60b": 2,
   "e4ec4c54d1e6": 2,
   "582727f326d7": 2,
   "558d78f56b80": 2,
-  "c49f092ee1c1": 2,
   "817a017d4975": 3,
   "c8343d2c6231": 2,
   "1f00f2303186": 2,
   "f4e9540f09e5": 2,
+  "c49f092ee1c1": 2,
   "eb3dfee0530c": 2,
   "bd0cd0fb3491": 2,
   "bdffd0afb4ab": 2,
@@ -152,7 +151,6 @@
   "7808341768f7": 2,
   "b20a91248904": 7,
   "e9bad9b0a3ac": 2,
-  "076210fb4c8c": 2,
   "d888360325f9": 2,
   "6154fc76a6ee": 4,
   "48c02fc5fe9a": 2,
@@ -162,6 +160,7 @@
   "6f9883a8778f": 3,
   "4701f30f20ed": 2,
   "8ff95af88302": 2,
+  "5cd658dc9618": 2,
   "7ac6db32b35e": 3,
   "ac3befff95d0": 2,
   "0725ca1c17ab": 3,
@@ -169,9 +168,8 @@
   "25af28d55b63": 2,
   "503d7e5befd1": 2,
   "810aca991431": 2,
-  "3aa8d22471b2": 2,
   "c19f6ad23a5c": 2,
-  "b2d426970d29": 2,
+  "3aa8d22471b2": 2,
   "aa7ecb31518f": 2,
   "65747d60b5c6": 2,
   "e63809117df2": 2,
@@ -180,7 +178,6 @@
   "a699cc503103": 2,
   "151bd37082b2": 2,
   "7a76a3dacb29": 2,
-  "081e0f7d3f22": 2,
   "65747aa76e6c": 2,
   "b2b84bd06ec6": 2,
   "f3e70fc0d378": 2,
@@ -188,31 +185,13 @@
   "9858db0dc0de": 2,
   "5bb576008210": 2,
   "be70e83470f7": 2,
+  "f79d23f743f1": 6,
   "622820143947": 2,
   "50bd459d1603": 2,
   "4ee4ea006a71": 2,
   "9786646ae809": 3
  },
  "posted": {
-  "vt:ae381616dcd0": {
-   "at": 1797024712.3464742,
-   "toks": [
-    "bbc",
-    "bomb",
-    "bu",
-    "car",
-    "chief",
-    "condemn",
-    "deadly",
-    "kill",
-    "kyiv",
-    "military",
-    "new",
-    "strike",
-    "zelensky"
-   ],
-   "score": 6.13
-  },
   "vt:fef5858da7c3": {
    "at": 1797025012.1408858,
    "toks": [
@@ -12674,6 +12653,44 @@
     "up"
    ],
    "score": 5.62
+  },
+  "vt:74a0a808dc50": {
+   "at": 1797197615.3481011,
+   "toks": [
+    "'they",
+    "arsenal",
+    "battle",
+    "before",
+    "bernardo",
+    "don't",
+    "england",
+    "happening",
+    "know",
+    "mourinho",
+    "negreira",
+    "reignite",
+    "row",
+    "silva",
+    "spain'",
+    "what"
+   ],
+   "score": 6.75
+  },
+  "vt:71d5f86495de": {
+   "at": 1797197615.3481011,
+   "toks": [
+    "afc",
+    "bracket",
+    "nfc",
+    "nfl",
+    "picture",
+    "playoff",
+    "standing",
+    "tiebreaker",
+    "updated",
+    "week"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -12731,25 +12748,6 @@
   ]
  },
  "us_posted": {
-  "us:54465d629a62": {
-   "at": 1797024712.3464742,
-   "toks": [
-    "cyber",
-    "did",
-    "expert",
-    "expose",
-    "hack",
-    "he",
-    "how",
-    "info",
-    "it",
-    "leaders'",
-    "online",
-    "reveal",
-    "tech"
-   ],
-   "score": 8.38
-  },
   "us:f2a37e85fd70": {
    "at": 1797025312.0034645,
    "toks": [
@@ -14354,6 +14352,42 @@
     "you'"
    ],
    "score": 6.03
+  },
+  "us:5f3e22b09453": {
+   "at": 1797197615.3481011,
+   "toks": [
+    "atlanta",
+    "brown",
+    "cleveland",
+    "colt",
+    "eagle",
+    "falcon",
+    "game",
+    "highlight",
+    "indianapoli",
+    "nfl",
+    "philadephia",
+    "season",
+    "vs",
+    "week"
+   ],
+   "score": 8.5
+  },
+  "us:71d5f86495de": {
+   "at": 1797197615.3481011,
+   "toks": [
+    "afc",
+    "bracket",
+    "nfc",
+    "nfl",
+    "picture",
+    "playoff",
+    "standing",
+    "tiebreaker",
+    "updated",
+    "week"
+   ],
+   "score": 6.32
   }
  }
 }
