@@ -57,25 +57,27 @@
   }
  },
  "coverage": {
+  "6518edfca0f5": 2,
+  "4d94ac4d3b73": 4,
   "30657b9e93ab": 5,
-  "670881cd8eb0": 5,
   "807854c3fadd": 2,
+  "670881cd8eb0": 5,
   "f7016d23358a": 4,
   "828144df63a4": 2,
   "4e3f0b04631d": 2,
-  "4d94ac4d3b73": 3,
   "21fdea36c229": 2,
   "e8ffb10e9b5b": 4,
-  "f79d23f743f1": 7,
-  "4d5fa3bae3a7": 3,
   "8dc8ac2a67d5": 2,
   "a798be582042": 6,
+  "2e675ca184b9": 3,
+  "002aa72a468d": 2,
   "a8bfb5043bfe": 5,
   "dd2a5ee4a17a": 6,
   "65b885bb409c": 3,
   "158b0ee547aa": 3,
   "afc051339851": 2,
   "016d876a9c59": 5,
+  "4d5fa3bae3a7": 3,
   "2457d859319d": 3,
   "bf2f022dfa2c": 4,
   "d0e66ee2ce8b": 4,
@@ -89,21 +91,19 @@
   "012e66e58c16": 2,
   "85b698e9c51f": 2,
   "49825a3973ab": 3,
-  "9e4be778ab3a": 3,
   "98046e94d9bf": 2,
+  "9e4be778ab3a": 3,
   "b6afaabd98cf": 2,
-  "5c399042b941": 3,
   "5596af1c4274": 3,
   "03b560f01fdd": 2,
-  "7282f5c9ac60": 3,
   "21c9f6281563": 2,
   "c48d39acf3ad": 3,
   "a2e20f190e3e": 2,
+  "cbce6ef12961": 3,
   "b999c5ea7e9d": 2,
+  "b962a7f96053": 3,
   "ff7179c544d8": 4,
   "ff35c7092554": 3,
-  "002aa72a468d": 4,
-  "7b9c1b498953": 2,
   "351e913b85ef": 2,
   "393982869805": 2,
   "8d70cc046d2a": 2,
@@ -124,12 +124,13 @@
   "04021e4e3cd9": 3,
   "c18ab348146f": 4,
   "1178e15bd637": 2,
+  "7282f5c9ac60": 2,
   "a93108271e1d": 2,
   "3abf61346e90": 2,
   "45caea291ae0": 2,
   "019131500eb5": 2,
-  "7f81c1e8696b": 2,
   "2a0e5813bd34": 2,
+  "7f81c1e8696b": 2,
   "af2ac8716e74": 2,
   "92a7fe27cd56": 2,
   "e25b94fab4d4": 3,
@@ -138,20 +139,22 @@
   "4747b46702b5": 2,
   "e4ec4c54d1e6": 2,
   "582727f326d7": 2,
-  "f85e526578b7": 2,
   "c8343d2c6231": 2,
   "558d78f56b80": 2,
   "f4e9540f09e5": 2,
   "c49f092ee1c1": 2,
   "eb3dfee0530c": 2,
   "817a017d4975": 3,
+  "7666dcb603a0": 3,
   "bd0cd0fb3491": 2,
   "bdffd0afb4ab": 2,
   "5338d536d17d": 2,
+  "9b76f32f1116": 2,
   "e69e3002f0e4": 3,
   "d0b49d5de186": 2,
   "b20a91248904": 7,
   "e9bad9b0a3ac": 2,
+  "076210fb4c8c": 2,
   "6154fc76a6ee": 4,
   "48c02fc5fe9a": 2,
   "68c51c3613b7": 2,
@@ -161,7 +164,6 @@
   "8ff95af88302": 2,
   "7ac6db32b35e": 3,
   "ac3befff95d0": 2,
-  "0dbeab7a3f9e": 2,
   "0725ca1c17ab": 3,
   "d4d65aeaa844": 2,
   "25af28d55b63": 2,
@@ -185,33 +187,13 @@
   "9858db0dc0de": 2,
   "5bb576008210": 2,
   "be70e83470f7": 2,
+  "f79d23f743f1": 6,
   "622820143947": 2,
   "50bd459d1603": 2,
   "4ee4ea006a71": 2,
   "9786646ae809": 3
  },
  "posted": {
-  "vt:41b92454af61": {
-   "at": 1797025312.0034645,
-   "toks": [
-    "air",
-    "arabia",
-    "coalition",
-    "defense",
-    "destroy",
-    "drone",
-    "headed",
-    "houthi",
-    "intercept",
-    "new",
-    "riyadh",
-    "saudi",
-    "southern",
-    "toward",
-    "two"
-   ],
-   "score": 5.62
-  },
   "vt:650212aaaab6": {
    "at": 1797025611.9054124,
    "toks": [
@@ -12708,6 +12690,36 @@
     "world"
    ],
    "score": 5.62
+  },
+  "vt:9db3bf9728c3": {
+   "at": 1797198215.0569663,
+   "toks": [
+    "december",
+    "england",
+    "gametracker",
+    "live",
+    "minnesota",
+    "nfl",
+    "patriot",
+    "score",
+    "standing",
+    "stat",
+    "viking",
+    "vs"
+   ],
+   "score": 6.91
+  },
+  "vt:5370caf08d54": {
+   "at": 1797198215.0569663,
+   "toks": [
+    "buc",
+    "buccaneer",
+    "merit",
+    "raven",
+    "tampa",
+    "teaser"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -12765,21 +12777,6 @@
   ]
  },
  "us_posted": {
-  "us:f2a37e85fd70": {
-   "at": 1797025312.0034645,
-   "toks": [
-    "35m",
-    "cabinet",
-    "catastrophe",
-    "cfo",
-    "counterintel",
-    "feud",
-    "latest",
-    "nvidia",
-    "payday"
-   ],
-   "score": 7.65
-  },
   "us:650212aaaab6": {
    "at": 1797025611.9054124,
    "toks": [
@@ -14405,6 +14402,55 @@
     "week"
    ],
    "score": 6.32
+  },
+  "us:9db3bf9728c3": {
+   "at": 1797198215.0569663,
+   "toks": [
+    "december",
+    "england",
+    "gametracker",
+    "live",
+    "minnesota",
+    "nfl",
+    "patriot",
+    "score",
+    "standing",
+    "stat",
+    "viking",
+    "vs"
+   ],
+   "score": 6.59
+  },
+  "us:5370caf08d54": {
+   "at": 1797198215.0569663,
+   "toks": [
+    "buc",
+    "buccaneer",
+    "merit",
+    "raven",
+    "tampa",
+    "teaser"
+   ],
+   "score": 6.32
+  },
+  "us:11b7fec5a36c": {
+   "at": 1797198215.0569663,
+   "toks": [
+    "about",
+    "bowl",
+    "brutally",
+    "chance",
+    "falcon",
+    "fan",
+    "future",
+    "get",
+    "honest",
+    "nfl",
+    "panther",
+    "standing",
+    "super"
+   ],
+   "score": 6.03
   }
  }
 }
