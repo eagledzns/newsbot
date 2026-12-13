@@ -62,7 +62,6 @@
   }
  },
  "coverage": {
-  "5395377ab78f": 3,
   "d52b75eb06ca": 4,
   "8a7dab003353": 4,
   "f361e85e7b49": 4,
@@ -75,10 +74,11 @@
   "ac94a398c268": 5,
   "76465994477f": 2,
   "51e8dc0281d3": 4,
-  "3a0d6b70e151": 2,
-  "0ad73165e85a": 6,
   "eabee8d36157": 2,
+  "5b40255352a5": 2,
   "894b512e13d1": 2,
+  "5aa571bec3cd": 3,
+  "0ad73165e85a": 5,
   "66b0fde1c64d": 3,
   "f44dd29ff198": 2,
   "ad01e9b97dcc": 4,
@@ -90,21 +90,22 @@
   "c7cf7e1369a1": 2,
   "5fe76d71cc04": 3,
   "3004e6281b40": 2,
+  "19108fd5b30f": 2,
   "f54acfe7f243": 2,
   "a2a8e8efe2ba": 3,
   "8a2624f94224": 3,
   "66640466916c": 2,
   "bf077922766b": 2,
   "192f56e361ec": 4,
-  "70c4f9533439": 9,
+  "3a0d6b70e151": 2,
   "7366ea884559": 2,
   "77a6d361c70e": 2,
+  "70c4f9533439": 9,
   "894e5d9ef0a4": 3,
   "ac6ccd642dc7": 4,
   "325b3170ecfd": 2,
   "7c464095d063": 3,
   "2dac954a4f65": 2,
-  "c49a56c8a1ff": 2,
   "a80b7e55e5aa": 3,
   "ae2d9075c951": 2,
   "4aa509ac988f": 5,
@@ -114,11 +115,10 @@
   "30515c9ce0e8": 3,
   "76a360678592": 4,
   "5e1a746448f3": 2,
-  "df2412c1e28b": 2,
   "a4da1db00f94": 4,
   "ec26f8592799": 2,
-  "e0e614216bbb": 2,
   "62a34a4a3354": 4,
+  "e0e614216bbb": 2,
   "6ff2ed784666": 3,
   "917f5faf81e2": 3,
   "a470af7ad381": 3,
@@ -131,10 +131,8 @@
   "28153642cee9": 2,
   "9e844cb81d19": 3,
   "5fa731f9e7fa": 2,
-  "20b853b62db6": 2,
-  "ac768c59cdb3": 4,
   "c984e6f4bf83": 2,
-  "1077094b2efa": 2,
+  "ac768c59cdb3": 4,
   "9efb3b9f46bb": 3,
   "c96392bf781f": 2,
   "15a0401e3fc9": 2,
@@ -147,16 +145,16 @@
   "6d4377025bf5": 2,
   "75a30596cee3": 2,
   "2975270f3ccf": 2,
-  "38962076e689": 2,
   "a09e0e60b6d6": 2,
+  "38962076e689": 2,
   "fc3dc56869b8": 2,
   "78b96ea4efa6": 2,
   "ac088672298b": 2,
   "a6f96e9d3138": 4,
   "c8d6af6123d5": 2,
   "573aad071e19": 2,
-  "0afc00add146": 2,
   "19e23e01e64c": 3,
+  "0afc00add146": 2,
   "728dbca3858f": 2,
   "9d0937e37077": 2,
   "209603ea7869": 2,
@@ -182,8 +180,9 @@
   "96baf94b2853": 2,
   "17e1f36fd7f3": 2,
   "cdabe3cedc55": 2,
-  "a26f05d02c0f": 2,
   "b9f49fec53f4": 2,
+  "a26f05d02c0f": 2,
+  "0aae39a0d6ae": 2,
   "44fbe7abcd92": 2,
   "0ba9a4a16ab9": 2,
   "9a57c4a74a3c": 2,
@@ -198,35 +197,6 @@
   "73d5f798cdf3": 2
  },
  "posted": {
-  "vt:e1b957c93f50": {
-   "at": 1796960466.7677836,
-   "toks": [
-    "commando",
-    "drone",
-    "escape",
-    "goat",
-    "india",
-    "prompt",
-    "search",
-    "tiger",
-    "using",
-    "vandalur",
-    "zoo"
-   ],
-   "score": 5.62
-  },
-  "vt:f4ee2c22e98d": {
-   "at": 1796960466.7677836,
-   "toks": [
-    "'genuinely",
-    "forecast",
-    "hot",
-    "scientist",
-    "shocked'",
-    "temperature"
-   ],
-   "score": 5.62
-  },
   "vt:bcb0aa01edcc": {
    "at": 1796960767.2455478,
    "toks": [
@@ -11773,6 +11743,37 @@
     "öğretir"
    ],
    "score": 6.32
+  },
+  "vt:3f8cfae191e0": {
+   "at": 1797133385.1382246,
+   "toks": [
+    "conceicao",
+    "fight",
+    "flyweight",
+    "interview",
+    "post",
+    "roque",
+    "ufc"
+   ],
+   "score": 6.32
+  },
+  "vt:3d952202c6c9": {
+   "at": 1797133385.1382246,
+   "toks": [
+    "andrew",
+    "avenger",
+    "biggest",
+    "doomsday",
+    "feige",
+    "garfield",
+    "get",
+    "kevin",
+    "man",
+    "mystery",
+    "response",
+    "spider"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -13331,6 +13332,48 @@
     "magic",
     "sixer",
     "specter"
+   ],
+   "score": 6.03
+  },
+  "us:0f3558d1a5d4": {
+   "at": 1797133385.1382246,
+   "toks": [
+    "center",
+    "heat",
+    "kaseya",
+    "knick",
+    "take"
+   ],
+   "score": 6.32
+  },
+  "us:3f8cfae191e0": {
+   "at": 1797133385.1382246,
+   "toks": [
+    "conceicao",
+    "fight",
+    "flyweight",
+    "interview",
+    "post",
+    "roque",
+    "ufc"
+   ],
+   "score": 6.32
+  },
+  "us:3d952202c6c9": {
+   "at": 1797133385.1382246,
+   "toks": [
+    "andrew",
+    "avenger",
+    "biggest",
+    "doomsday",
+    "feige",
+    "garfield",
+    "get",
+    "kevin",
+    "man",
+    "mystery",
+    "response",
+    "spider"
    ],
    "score": 6.03
   }
