@@ -104,6 +104,11 @@
    "title": "Bengali Muslims Under the Bulldozer and Now the CBI: Assam's Nellie Row Takes a Communal Turn",
    "desc": "Assam’s Nellie evictions, ‘Miya’ remarks and CBI probe claims intensify concerns over alleged targeting of Bengali-speaking Muslims.",
    "ts": 1797251489
+  },
+  "https://www.nutshelltoday.com/article/bangla-language-munier-keyboard-digitalisation": {
+   "title": "From Letters to the Grave",
+   "desc": "How Bangla survived political suppression and adapted from typewriters to digital keyboards through Munier Chowdhury’s pioneering work.",
+   "ts": 1797244205
   }
  },
  "coverage": {
@@ -113,63 +118,65 @@
   "34cdb08fd3ab": 2,
   "00f955f5b1c9": 5,
   "cdcb51933fbe": 2,
+  "9d09fafe6bcf": 5,
   "755e35c92a1d": 5,
+  "a4841175d849": 4,
   "67de16993c66": 5,
-  "f896dc6f6663": 3,
+  "b7a32c226299": 3,
   "0ef37d908c50": 5,
+  "f896dc6f6663": 3,
   "a8d71a8e130a": 2,
   "d0124b7186ac": 3,
   "cd0ee6014d91": 2,
   "e7036b11fe53": 3,
-  "b7a32c226299": 2,
   "3e9488af2fb1": 2,
   "2253e6416a33": 2,
   "115a514b6ab9": 2,
   "48192a42804f": 2,
-  "0a68f7e38939": 4,
+  "0bb8f2074f10": 2,
   "c27c95572570": 3,
   "285b41c70aa7": 3,
-  "0bb8f2074f10": 2,
   "a5369c0b6d76": 2,
   "8320e69db5b5": 2,
-  "c542ddb12ed7": 3,
   "792a9773626a": 2,
-  "72dd6d1f11d1": 3,
   "761a6ee15d4b": 2,
   "35372103e023": 3,
   "c51846271995": 2,
   "8729dc863320": 2,
   "0f48b0c1a637": 2,
   "116ed0062b6d": 2,
+  "0a68f7e38939": 4,
   "0e999359e0da": 2,
+  "c542ddb12ed7": 2,
   "3217664a8813": 2,
   "a6893291e9dd": 2,
   "43302e41447c": 2,
   "b20a91248904": 2,
   "d2acc5309043": 2,
-  "75500af3bb51": 3,
+  "5ab39388f336": 2,
+  "72dd6d1f11d1": 3,
   "0df7b74c2f2a": 2,
   "e331b3002e3d": 2,
+  "ed501556e459": 2,
   "301a990ad1b4": 2,
   "95106b77a53c": 4,
+  "096e6193099c": 2,
+  "525b0c4b0ac7": 2,
   "b43246c63cb3": 3,
   "109ef6282f26": 4,
   "c1b15e576015": 2,
   "6f592198edad": 2,
-  "096e6193099c": 2,
   "2199878ab214": 2,
   "e77df63e6e4f": 2,
   "964293d74d40": 2,
   "ac3506d7158c": 2,
-  "5fd861acc417": 2,
   "61cab3269935": 2,
+  "5fd861acc417": 2,
   "68ea9dfee536": 4,
   "30834e256c06": 5,
-  "9d09fafe6bcf": 4,
   "f131eefaff27": 2,
   "b033da6916bc": 3,
   "19c86923ad91": 3,
-  "73c21a56e307": 2,
   "39c34e720660": 2,
   "dedef1ce5faf": 5,
   "eb73167f2e53": 2,
@@ -184,20 +191,22 @@
   "fd45172e01c4": 2,
   "3abcacdf74e6": 2,
   "cd315e079e90": 2,
-  "315c8b3efc8e": 3,
   "98749322e35f": 3,
   "c6120d46d85e": 2,
   "0e66f437041c": 2,
   "8414d0af2e46": 2,
   "1e51f305d1b5": 2,
   "ebd420afce78": 2,
+  "95b9aad831b5": 2,
+  "282a589643ac": 2,
   "3132d6e263dc": 4,
   "e6cea257959e": 2,
   "e544dfae1094": 2,
   "247437c04937": 2,
+  "0bd1b5c9f2b3": 2,
   "bdc6f4bfdfb7": 2,
-  "a83316ba80df": 2,
   "6733025c404b": 2,
+  "07a59ae1e0e3": 2,
   "18b0ad85b278": 2,
   "8ad67a160e9c": 2,
   "d19ae2e4666b": 2,
@@ -213,6 +222,7 @@
   "606f2a1584fe": 3,
   "846476cfdfd1": 2,
   "7f354bac48f6": 2,
+  "315c8b3efc8e": 2,
   "3bb2ff4cba9c": 2,
   "8aace3e6e7d7": 2,
   "54f69ccb1e38": 3,
@@ -224,62 +234,29 @@
   "77f3acd97de2": 2,
   "c8d221963bf7": 2,
   "6847fa40e7e6": 2,
-  "14ac1b1f844f": 6,
+  "14ac1b1f844f": 5,
   "ca447c13fcc4": 2,
   "807a6f7c590e": 2,
   "842eec36d960": 2,
   "c35daeb4ef5c": 2,
   "96d10af3af92": 2,
+  "83331f0377fa": 2,
   "c1146ce4b3e8": 2,
   "aa34da2cf222": 2,
   "a15b68f5c129": 2,
   "ed251e2023bd": 3,
   "6d508b11a97d": 2,
-  "a685ae389d2e": 2,
   "76bd2450e192": 2,
   "248f410e7df8": 3,
+  "8113b70be843": 2,
+  "bde548bb33b7": 2,
   "5ca35ddf4e7b": 2,
   "87cdfac4b979": 2,
-  "0b3550092006": 2,
   "9306d5ef8441": 2,
   "fc13bf7a58be": 2,
   "3e8ee5e3e688": 2
  },
  "posted": {
-  "vt:728fc9342c98": {
-   "at": 1797104263.7230248,
-   "toks": [
-    "agent",
-    "barcelona",
-    "club",
-    "final",
-    "gabriel",
-    "jesu",
-    "move",
-    "out",
-    "reveal",
-    "rule",
-    "serie"
-   ],
-   "score": 6.59
-  },
-  "vt:0c60d47dde8a": {
-   "at": 1797104263.7230248,
-   "toks": [
-    "10th",
-    "barca",
-    "barcelona",
-    "champion",
-    "dominant",
-    "malaga",
-    "prediction",
-    "row",
-    "target",
-    "vs",
-    "win"
-   ],
-   "score": 6.23
-  },
   "vt:d04f0a3967a2": {
    "at": 1797104564.1090982,
    "toks": [
@@ -13644,6 +13621,31 @@
     "t20"
    ],
    "score": 5.83
+  },
+  "vt:fd641cedcdbf": {
+   "at": 1797277186.7983048,
+   "toks": [
+    "athletic",
+    "coach",
+    "depart",
+    "fever",
+    "indiana",
+    "stephanie",
+    "white"
+   ],
+   "score": 5.62
+  },
+  "vt:4a6391486a35": {
+   "at": 1797277186.7983048,
+   "toks": [
+    "juventu",
+    "juventus'a",
+    "kenan",
+    "monza",
+    "müjdesi",
+    "yıldız"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13708,17 +13710,6 @@
   ]
  },
  "us_posted": {
-  "us:17a03635629f": {
-   "at": 1797104263.7230248,
-   "toks": [
-    "blast",
-    "explosive",
-    "factory",
-    "massive",
-    "serbia"
-   ],
-   "score": 8.46
-  },
   "us:d90bb0cf31d7": {
    "at": 1797106675.2824686,
    "toks": [
@@ -15872,6 +15863,21 @@
     "prior"
    ],
    "score": 6.03
+  },
+  "us:07d4fb8ef7d0": {
+   "at": 1797277186.7983048,
+   "toks": [
+    "about",
+    "admission",
+    "ai",
+    "analyst",
+    "anthropic",
+    "ceo",
+    "model",
+    "react",
+    "stunning"
+   ],
+   "score": 8.46
   }
  }
 }
