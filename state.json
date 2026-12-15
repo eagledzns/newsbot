@@ -167,10 +167,9 @@
   }
  },
  "coverage": {
-  "05eafbbdd644": 4,
+  "05eafbbdd644": 3,
   "8806414d406e": 5,
-  "cb69280737bf": 4,
-  "81819d3b5f31": 2,
+  "cb69280737bf": 3,
   "964c6f8f186d": 2,
   "4b18c6093479": 8,
   "e55039efd3d9": 2,
@@ -179,14 +178,14 @@
   "ff35c7092554": 3,
   "145117b01061": 3,
   "928beab17407": 4,
-  "99e21ce681f5": 4,
+  "4f101539308a": 2,
   "7c7070ebd3ae": 3,
   "8c9124f067c4": 2,
   "45efd310077d": 2,
   "9172a764b23a": 3,
+  "4348baf444c1": 2,
   "492b5c76bada": 2,
   "523d25854659": 3,
-  "cd30087f20b9": 3,
   "ce5210415fb0": 3,
   "b5e4f98941d5": 3,
   "ceb7e107e868": 2,
@@ -194,9 +193,10 @@
   "4c0b837465eb": 3,
   "c218bd2b9245": 3,
   "99c657e9e85b": 2,
+  "cd30087f20b9": 3,
   "34bfc8cecf67": 2,
-  "c6af6dff68b8": 2,
   "eeb324ceeb9f": 2,
+  "c6af6dff68b8": 2,
   "9ed2bdc81f33": 4,
   "9849c3db59df": 2,
   "e5911a74b263": 2,
@@ -229,15 +229,16 @@
   "ff045b86c9d8": 2,
   "315674cadcbc": 2,
   "77c60ce9f2d2": 2,
+  "a67a39149815": 4,
   "71cf29160396": 4,
   "d792dcc34f35": 2,
   "d70cbf2ab2e4": 2,
   "341c6b8ccbd3": 2,
   "eb96ebdcbe97": 2,
-  "c19d4fbcbd77": 4,
   "e6d7f716d392": 2,
   "d76ef7b8ce44": 2,
   "5221706d40be": 2,
+  "99e21ce681f5": 3,
   "e4ddd3d10c66": 3,
   "f7ad08a20610": 2,
   "0b53db62cc45": 2,
@@ -245,13 +246,13 @@
   "b008a0783c46": 2,
   "a53c2e3e6f9c": 3,
   "846568642601": 3,
+  "7b95b6b96c91": 2,
   "0ca4eb64572e": 2,
   "b7e235edb2e5": 2,
   "b1b1ef8e1c57": 2,
   "a84c51d74d5c": 2,
   "e278f1d72ade": 2,
   "ad9cdaec995a": 3,
-  "f9735354f11d": 2,
   "73ce8537d42c": 4,
   "d4a1fea5ef6d": 3,
   "8852fb4327fe": 2,
@@ -262,20 +263,6 @@
   "3be027d2ab37": 2
  },
  "posted": {
-  "vt:8e113caded25": {
-   "at": 1797188015.4997706,
-   "toks": [
-    "birth",
-    "cb",
-    "crisi",
-    "depopulation",
-    "fall",
-    "global",
-    "rate",
-    "worldwide"
-   ],
-   "score": 5.62
-  },
   "vt:cafb87f7c7c6": {
    "at": 1797188615.2557323,
    "toks": [
@@ -12812,17 +12799,6 @@
   ]
  },
  "us_posted": {
-  "us:237501aff407": {
-   "at": 1797188015.4997706,
-   "toks": [
-    "break",
-    "free",
-    "raheim",
-    "sander",
-    "td"
-   ],
-   "score": 8.14
-  },
   "us:54c8cf2a4bfe": {
    "at": 1797188615.2557323,
    "toks": [
@@ -15060,6 +15036,37 @@
     "ruta",
     "urbano",
     "zamora"
+   ],
+   "score": 6.03
+  },
+  "us:3c17e38d77e9": {
+   "at": 1797360948.4019804,
+   "toks": [
+    "attack",
+    "chef",
+    "crisi",
+    "disturbing",
+    "erupt",
+    "expose",
+    "fatal",
+    "nyc",
+    "subway",
+    "video"
+   ],
+   "score": 7.06
+  },
+  "us:47a05abc7749": {
+   "at": 1797360948.4019804,
+   "toks": [
+    "approve",
+    "blood",
+    "cancer",
+    "detecting",
+    "fda",
+    "galleri",
+    "multiple",
+    "test",
+    "type"
    ],
    "score": 6.03
   }
