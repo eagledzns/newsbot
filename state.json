@@ -167,17 +167,19 @@
   }
  },
  "coverage": {
+  "32fd2fd04b91": 4,
   "05eafbbdd644": 4,
+  "eb78ef621f2f": 3,
   "8806414d406e": 6,
-  "3a7320c49d0d": 2,
+  "8d27113f7007": 4,
+  "81819d3b5f31": 2,
   "cb69280737bf": 3,
   "4b18c6093479": 8,
   "964c6f8f186d": 2,
-  "e55039efd3d9": 2,
   "7c3cb9331504": 2,
   "2b7d8426b72b": 4,
-  "f4bee1224a15": 5,
   "ff35c7092554": 3,
+  "f4bee1224a15": 5,
   "145117b01061": 3,
   "928beab17407": 4,
   "4f101539308a": 2,
@@ -191,23 +193,22 @@
   "ce5210415fb0": 3,
   "b5e4f98941d5": 3,
   "ceb7e107e868": 2,
-  "eb78ef621f2f": 2,
   "b0d81b548a0a": 2,
-  "c218bd2b9245": 3,
   "99c657e9e85b": 2,
+  "cd30087f20b9": 3,
   "34bfc8cecf67": 2,
-  "eeb324ceeb9f": 2,
   "c6af6dff68b8": 2,
+  "eeb324ceeb9f": 2,
   "9ed2bdc81f33": 4,
   "9849c3db59df": 2,
-  "af0697e2ce57": 3,
   "e5911a74b263": 2,
   "b2a99ecbe4be": 2,
   "ee43dc846320": 3,
-  "32fd2fd04b91": 3,
+  "a525732618c2": 2,
   "37cf97143363": 2,
   "d1a1899b3c0f": 2,
   "1bc997837130": 2,
+  "939109a2d31b": 3,
   "74cc955e1794": 2,
   "1a52804fd62f": 2,
   "d4d3ee922274": 2,
@@ -215,8 +216,7 @@
   "9d09fafe6bcf": 5,
   "c1ef709039d0": 2,
   "e9aa64350e6b": 2,
-  "568a782c5ee8": 2,
-  "1ec40cd65c12": 2,
+  "c218bd2b9245": 2,
   "85249078b046": 2,
   "48377ac6f00e": 2,
   "76d82af4f564": 2,
@@ -227,14 +227,11 @@
   "f8facb7c7b4f": 2,
   "ced8c0745398": 2,
   "98300389b681": 4,
-  "a87ebef9e079": 2,
-  "ff045b86c9d8": 2,
   "315674cadcbc": 2,
   "77c60ce9f2d2": 2,
   "a67a39149815": 4,
   "71cf29160396": 4,
-  "a53c2e3e6f9c": 3,
-  "0ca4eb64572e": 3,
+  "af0697e2ce57": 2,
   "d792dcc34f35": 2,
   "d70cbf2ab2e4": 2,
   "341c6b8ccbd3": 2,
@@ -244,15 +241,18 @@
   "5221706d40be": 2,
   "99e21ce681f5": 3,
   "e4ddd3d10c66": 3,
+  "0ca4eb64572e": 3,
   "f7ad08a20610": 2,
   "013bf50541cc": 2,
   "b008a0783c46": 2,
+  "a53c2e3e6f9c": 3,
   "846568642601": 3,
   "7b95b6b96c91": 2,
   "b1b1ef8e1c57": 2,
   "a84c51d74d5c": 2,
   "e278f1d72ade": 2,
   "ad9cdaec995a": 3,
+  "f9735354f11d": 2,
   "73ce8537d42c": 4,
   "d4a1fea5ef6d": 3,
   "198e5849c648": 2,
@@ -264,42 +264,6 @@
   "3be027d2ab37": 2
  },
  "posted": {
-  "vt:cafb87f7c7c6": {
-   "at": 1797188615.2557323,
-   "toks": [
-    "bir",
-    "biçilemez",
-    "bu",
-    "crystal",
-    "içindeyiz",
-    "manchester",
-    "oyuncu",
-    "paha",
-    "palace",
-    "pochettino",
-    "united",
-    "yarışın",
-    "özel"
-   ],
-   "score": 6.03
-  },
-  "vt:43fe54aa3441": {
-   "at": 1797188615.2557323,
-   "toks": [
-    "case",
-    "ha",
-    "how",
-    "nfl",
-    "qb",
-    "rattler",
-    "saints'",
-    "since",
-    "spencer",
-    "starting",
-    "worst"
-   ],
-   "score": 5.62
-  },
   "vt:75116f855d5a": {
    "at": 1797188915.637216,
    "toks": [
@@ -12745,6 +12709,41 @@
     "test"
    ],
    "score": 6.03
+  },
+  "vt:43ed3584b7ff": {
+   "at": 1797361548.3541942,
+   "toks": [
+    "addresse",
+    "bronson",
+    "chri",
+    "femi",
+    "honor",
+    "oba",
+    "reed",
+    "return",
+    "van",
+    "video",
+    "vliet",
+    "wwe"
+   ],
+   "score": 5.62
+  },
+  "vt:07789841a470": {
+   "at": 1797361548.3541942,
+   "toks": [
+    "almanya'da",
+    "aviv",
+    "avrupa",
+    "ekibiyle",
+    "fenerbahçe",
+    "hapoel",
+    "karşılaşacak",
+    "ligi'nde",
+    "srail",
+    "tarfin",
+    "tel"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12816,22 +12815,6 @@
   ]
  },
  "us_posted": {
-  "us:54c8cf2a4bfe": {
-   "at": 1797188615.2557323,
-   "toks": [
-    "all",
-    "full",
-    "interview",
-    "lead",
-    "lutnick",
-    "nvidia",
-    "road",
-    "scandal",
-    "thom",
-    "tilli"
-   ],
-   "score": 8.46
-  },
   "us:75116f855d5a": {
    "at": 1797188915.637216,
    "toks": [
