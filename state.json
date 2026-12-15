@@ -154,6 +154,11 @@
    "title": "The Celluloid Pedestal",
    "desc": "Bangladesh’s box-office revival is drawing packed multiplexes, but films glorifying violent, patriarchal heroism raise questions about youth and culture.",
    "ts": 1797327271
+  },
+  "https://www.nutshelltoday.com/article/zahed-briefing-faridpur-helicopter-drones-hasina-ticket": {
+   "title": "Faridpur Helicopter Probe, Drones and Hasina’s Ticket: Zahed’s Briefing at a Glance",
+   "desc": "Zahed Ur Rahman called for a Faridpur helicopter probe, confirmed a drone shot down in Bangladesh airspace and addressed Hasina’s return and India ties.",
+   "ts": 1797332271
   }
  },
  "coverage": {
@@ -166,24 +171,24 @@
   "2b7d8426b72b": 2,
   "f4bee1224a15": 2,
   "928beab17407": 6,
-  "e6a4dcb55bbc": 2,
+  "98300389b681": 4,
   "9d09fafe6bcf": 3,
   "66d3cffff034": 3,
-  "99e21ce681f5": 3,
   "7bb963d5366e": 3,
-  "cdcb51933fbe": 3,
+  "99e21ce681f5": 3,
   "3bad7447290f": 2,
+  "0716e85cd514": 4,
   "7b2443af5464": 3,
   "8640c7988f17": 2,
   "48dfc318e91a": 4,
   "b7e235edb2e5": 2,
   "3c0b11ab8706": 2,
-  "98300389b681": 3,
   "052eb6d7c408": 2,
   "295c9fb40a83": 2,
   "013bf50541cc": 2,
   "1b660f1b7466": 2,
   "ccbbe8ec203f": 2,
+  "a0b115f38035": 2,
   "3a5ee6f2b148": 2,
   "99b0792bbb5c": 2,
   "ea413e6e5c6d": 2,
@@ -191,6 +196,7 @@
   "27ba587edb7e": 3,
   "ae41dae6d96c": 2,
   "2c7ecb11a89a": 2,
+  "cdcb51933fbe": 3,
   "9c307e246f0f": 2,
   "c36de9824746": 2,
   "8806414d406e": 3,
@@ -201,7 +207,6 @@
   "1b698305566f": 2,
   "3a2e790b4f4a": 2,
   "a53c2e3e6f9c": 2,
-  "0716e85cd514": 3,
   "42224b761145": 3,
   "150fedd3b988": 2,
   "ae64f6ba32d3": 2,
@@ -211,8 +216,8 @@
   "3a2ce2715506": 2,
   "97ba410eb634": 2,
   "1acf2ca3fc92": 2,
-  "aa95dac6e883": 2,
   "52e84db9adf0": 2,
+  "aa95dac6e883": 2,
   "198e5849c648": 2,
   "d999bed076ff": 2,
   "3cb404f95119": 2,
@@ -235,8 +240,8 @@
   "dedef1ce5faf": 2,
   "18b0ad85b278": 2,
   "5f9640eb0e6d": 2,
-  "c42ac01d88c6": 2,
   "80974f673511": 2,
+  "c42ac01d88c6": 2,
   "5f956bac27d8": 2,
   "109ef6282f26": 2,
   "feef66b722d1": 2,
@@ -257,58 +262,11 @@
   "1029853323ff": 2,
   "285ece34b997": 2,
   "7a64084a24c7": 2,
-  "ea1a3ea96ef4": 2,
-  "4b6bf3af2cf2": 2,
   "de665812b0dc": 2,
   "e7036b11fe53": 2,
   "f4262598fa68": 2
  },
  "posted": {
-  "cc2989e2f960": {
-   "at": 1797159495.1371732,
-   "toks": [
-    "dbc",
-    "jamunatv",
-    "live",
-    "new",
-    "primeminister",
-    "অনুষ্ঠান",
-    "আউটা",
-    "কথা",
-    "কার্ড",
-    "কৃষক",
-    "কৃষি",
-    "চট্টগ্রাম",
-    "জনসভা",
-    "তারেক",
-    "দিয়েছেন",
-    "পৌঁছেছেন",
-    "প্রধানমন্ত্রী",
-    "ফ্যামিলি",
-    "বলছেন",
-    "বিতরণ",
-    "মাঠ",
-    "যোগ",
-    "রহমান",
-    "স্টেডিয়াম"
-   ],
-   "score": 6.92
-  },
-  "vt:b5f3729e5418": {
-   "at": 1797159495.1371732,
-   "toks": [
-    "asset",
-    "attache",
-    "betelnut",
-    "case",
-    "crore",
-    "ed",
-    "guwahati",
-    "myanmar",
-    "smuggling"
-   ],
-   "score": 5.62
-  },
   "57828da8a140": {
    "at": 1797159795.797988,
    "toks": [
@@ -13378,6 +13336,23 @@
     "yıldız"
    ],
    "score": 5.62
+  },
+  "vt:d15a09b8e08c": {
+   "at": 1797332436.0896556,
+   "toks": [
+    "اذان",
+    "الاثنين",
+    "الصلاة",
+    "الظهر",
+    "العشاء",
+    "اليوم",
+    "بورسعيد",
+    "في",
+    "مساء",
+    "مواقيت",
+    "موعد"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
