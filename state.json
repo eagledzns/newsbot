@@ -167,62 +167,62 @@
   }
  },
  "coverage": {
-  "a503ba67e7f3": 8,
+  "a503ba67e7f3": 9,
   "208afc897881": 3,
   "b6fb6fd91d84": 3,
-  "8806414d406e": 6,
   "ff35c7092554": 3,
   "32fd2fd04b91": 4,
+  "8806414d406e": 6,
   "e9aa64350e6b": 2,
-  "f4bee1224a15": 5,
+  "8bdc7fad5c83": 2,
   "e5911a74b263": 3,
   "964c6f8f186d": 2,
   "9d09fafe6bcf": 5,
   "7c3cb9331504": 2,
   "94d62ae8ce68": 3,
+  "f4bee1224a15": 5,
   "97ba410eb634": 3,
   "81819d3b5f31": 2,
   "a53c2e3e6f9c": 3,
   "9ded117c0665": 3,
+  "9172a764b23a": 3,
   "4f101539308a": 2,
   "928beab17407": 4,
   "352a86e845af": 3,
   "1bc997837130": 3,
   "18205b3d98a7": 2,
-  "8bdc7fad5c83": 2,
+  "7c7070ebd3ae": 3,
   "b8fbf0ce1ab9": 2,
   "45efd310077d": 2,
   "eb78ef621f2f": 2,
   "1e4e175497e0": 2,
-  "a985e8e75fad": 2,
+  "4348baf444c1": 2,
   "b2a99ecbe4be": 2,
   "568a782c5ee8": 3,
   "ce5210415fb0": 3,
   "ceb7e107e868": 2,
   "d6c0681f3661": 2,
   "50926dd13673": 2,
-  "a073c912137e": 2,
+  "8f090759712c": 2,
   "3d369912b3af": 2,
   "d4d3ee922274": 2,
   "4c0b837465eb": 2,
   "eeb324ceeb9f": 2,
-  "34bfc8cecf67": 2,
   "9ed2bdc81f33": 4,
   "1f9c40e2f000": 2,
-  "dff821141040": 2,
-  "02678402e294": 4,
   "8d744c3c498e": 2,
   "ee43dc846320": 3,
-  "9172a764b23a": 2,
   "a525732618c2": 2,
-  "37cf97143363": 2,
   "d1a1899b3c0f": 2,
+  "fe688896ad7d": 2,
+  "951d0a8e4420": 2,
   "1a52804fd62f": 2,
   "af0697e2ce57": 2,
   "c1e1a56e1933": 2,
   "686a60bc9812": 2,
   "3432824f8e58": 2,
   "85249078b046": 2,
+  "a67a39149815": 4,
   "821573ae22ab": 2,
   "8852fb4327fe": 2,
   "4a1d7db27a89": 2,
@@ -231,19 +231,21 @@
   "904a39a1d21c": 2,
   "4d968dd437a0": 2,
   "daecfb1a398c": 2,
+  "02678402e294": 4,
+  "f8facb7c7b4f": 2,
   "3bad7447290f": 2,
   "ced8c0745398": 2,
   "98300389b681": 4,
   "315674cadcbc": 2,
   "77c60ce9f2d2": 2,
-  "e4ddd3d10c66": 3,
   "d792dcc34f35": 2,
   "4882ebc8878a": 2,
-  "c19d4fbcbd77": 3,
-  "d76ef7b8ce44": 2,
   "71cf29160396": 3,
+  "d76ef7b8ce44": 2,
   "bb5e6823c973": 2,
+  "e4ddd3d10c66": 3,
   "f7ad08a20610": 2,
+  "b7e235edb2e5": 2,
   "013bf50541cc": 2,
   "99e21ce681f5": 2,
   "b008a0783c46": 2,
@@ -257,39 +259,6 @@
   "9224ca049224": 2
  },
  "posted": {
-  "vt:11b7fec5a36c": {
-   "at": 1797198515.5829825,
-   "toks": [
-    "about",
-    "bowl",
-    "brutally",
-    "chance",
-    "falcon",
-    "fan",
-    "future",
-    "get",
-    "honest",
-    "nfl",
-    "panther",
-    "standing",
-    "super"
-   ],
-   "score": 6.03
-  },
-  "vt:19ac69b1c87a": {
-   "at": 1797198515.5829825,
-   "toks": [
-    "afc",
-    "arda",
-    "arsenal",
-    "başladı",
-    "bournemouth",
-    "canli",
-    "güler",
-    "maçı"
-   ],
-   "score": 5.83
-  },
   "vt:c23a07acd6a8": {
    "at": 1797198814.8615758,
    "toks": [
@@ -12576,6 +12545,37 @@
     "winger"
    ],
    "score": 6.13
+  },
+  "vt:8c3460dca0a3": {
+   "at": 1797371459.2074113,
+   "toks": [
+    "another",
+    "barcelona",
+    "cancelo",
+    "clash",
+    "during",
+    "joão",
+    "málaga",
+    "role",
+    "star",
+    "tested"
+   ],
+   "score": 5.83
+  },
+  "vt:e7a22da5b715": {
+   "at": 1797371459.2074113,
+   "toks": [
+    "add",
+    "bbc",
+    "council",
+    "fee",
+    "government",
+    "licence",
+    "oppose",
+    "scottish",
+    "tax"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14721,6 +14721,19 @@
     "win"
    ],
    "score": 8.08
+  },
+  "us:df45be68fa29": {
+   "at": 1797371459.2074113,
+   "toks": [
+    "'seriou",
+    "development",
+    "federal",
+    "omar",
+    "pressed",
+    "probe",
+    "smoke'"
+   ],
+   "score": 7.31
   }
  }
 }
