@@ -167,24 +167,24 @@
   }
  },
  "coverage": {
+  "e595675324d3": 4,
   "2b7d8426b72b": 5,
   "a503ba67e7f3": 3,
-  "cb69280737bf": 4,
   "4b18c6093479": 8,
+  "cb69280737bf": 4,
   "ff35c7092554": 3,
-  "e595675324d3": 3,
   "eb78ef621f2f": 3,
   "9172a764b23a": 3,
   "492b5c76bada": 2,
-  "88c03d76361e": 4,
   "32fd2fd04b91": 3,
   "8806414d406e": 5,
   "4d968dd437a0": 3,
   "c218bd2b9245": 3,
+  "88c03d76361e": 4,
   "c6af6dff68b8": 2,
-  "e5911a74b263": 2,
   "9ed2bdc81f33": 4,
   "9849c3db59df": 2,
+  "e5911a74b263": 2,
   "b2a99ecbe4be": 2,
   "d1a1899b3c0f": 2,
   "1a52804fd62f": 2,
@@ -192,6 +192,7 @@
   "9d09fafe6bcf": 5,
   "c1ef709039d0": 2,
   "e9aa64350e6b": 2,
+  "5aabbc02cfad": 2,
   "568a782c5ee8": 2,
   "af0697e2ce57": 2,
   "48377ac6f00e": 2,
@@ -205,17 +206,16 @@
   "ced8c0745398": 2,
   "98300389b681": 4,
   "9b213bb1f902": 2,
-  "4ec7b0a8d951": 2,
-  "ff045b86c9d8": 2,
+  "a87ebef9e079": 2,
   "315674cadcbc": 2,
+  "ff045b86c9d8": 2,
   "57f0e105d800": 2,
+  "84c5ae81fe83": 3,
   "2e25e9c10d13": 2,
   "77c60ce9f2d2": 2,
-  "a67a39149815": 4,
   "71cf29160396": 4,
   "4996fbdbc117": 2,
-  "02678402e294": 2,
-  "0ca4eb64572e": 3,
+  "7b2443af5464": 4,
   "614045df754b": 2,
   "f4bee1224a15": 3,
   "d792dcc34f35": 2,
@@ -225,6 +225,7 @@
   "5221706d40be": 2,
   "e4ddd3d10c66": 3,
   "f7ad08a20610": 2,
+  "0ca4eb64572e": 3,
   "013bf50541cc": 2,
   "99e21ce681f5": 2,
   "b008a0783c46": 2,
@@ -255,43 +256,6 @@
   "1029853323ff": 2
  },
  "posted": {
-  "vt:cca7faa9d8dd": {
-   "at": 1797183803.7245173,
-   "toks": [
-    "bozuldu",
-    "değişti",
-    "durumu",
-    "eşitlik",
-    "gol",
-    "kralı",
-    "lig'de",
-    "puan",
-    "süper",
-    "zirvede"
-   ],
-   "score": 6.32
-  },
-  "vt:ec6e65c79f60": {
-   "at": 1797183803.7245173,
-   "toks": [
-    "así",
-    "colombiano",
-    "damnificado",
-    "del",
-    "diciembre",
-    "el",
-    "esta",
-    "lo",
-    "muy",
-    "navidad",
-    "se",
-    "terremoto",
-    "triste",
-    "ve",
-    "viven"
-   ],
-   "score": 6.03
-  },
   "vt:28239d6140b4": {
    "at": 1797184103.7457037,
    "toks": [
@@ -12711,6 +12675,21 @@
     "সেনাবাহিনী"
    ],
    "score": 6.05
+  },
+  "vt:927f22e1531b": {
+   "at": 1797356748.7251225,
+   "toks": [
+    "become",
+    "contender",
+    "diego",
+    "lightweight",
+    "lope",
+    "meta",
+    "no",
+    "ranking",
+    "ufc"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12782,27 +12761,6 @@
   ]
  },
  "us_posted": {
-  "us:ec6e65c79f60": {
-   "at": 1797183803.7245173,
-   "toks": [
-    "así",
-    "colombiano",
-    "damnificado",
-    "del",
-    "diciembre",
-    "el",
-    "esta",
-    "lo",
-    "muy",
-    "navidad",
-    "se",
-    "terremoto",
-    "triste",
-    "ve",
-    "viven"
-   ],
-   "score": 6.03
-  },
   "us:b36071f44fd4": {
    "at": 1797185015.2485447,
    "toks": [
