@@ -117,50 +117,59 @@
   }
  },
  "coverage": {
+  "150c06eaf137": 4,
   "806cf87dc846": 4,
   "290c802553a9": 5,
   "5ef01407d953": 7,
-  "150c06eaf137": 2,
+  "03eed4d66535": 4,
+  "b202a57a4366": 2,
+  "cd3b22eaa4f0": 2,
   "6a6343d646c5": 5,
-  "ab62822a9180": 5,
-  "7514707a8654": 6,
-  "c367fac7fe40": 2,
   "b7963b82aa89": 4,
+  "5c5ace3c1c7f": 2,
+  "0287a3d9c342": 2,
+  "ab62822a9180": 5,
   "5f334660150e": 2,
   "7e6a1120ea70": 3,
   "8b4065849c3b": 2,
   "e4ced790c769": 3,
+  "7514707a8654": 5,
+  "2c84188b730e": 2,
   "c1ba4bfe8512": 2,
-  "91a3dd8eaaa7": 3,
   "b0d5fada8b8f": 2,
   "cbbdd270af25": 2,
   "96a422f69407": 2,
   "70a18ebe6793": 2,
   "baa54e9dc0a7": 3,
-  "c6a559c650bb": 2,
   "2406fb1a7033": 2,
   "7fc0a2f2fe9f": 4,
+  "3e1483fe23eb": 2,
   "98180198f20b": 2,
+  "44225b6502bf": 2,
   "f0ff18bb5d32": 2,
   "3d9967a1fe7f": 3,
+  "662b8304885f": 2,
   "be4649bfaf33": 2,
+  "91a3dd8eaaa7": 2,
   "f999aaa3fe69": 2,
   "cc39774ad64c": 2,
-  "6575fc4c079d": 2,
+  "14972afd720f": 2,
   "69d3759ec1f5": 2,
   "884cdbf7b4e4": 2,
-  "37c9e78ededc": 2,
   "d344b488d894": 3,
+  "ba0cd17f0ea4": 2,
   "6950210c39f8": 2,
   "710c554d3707": 2,
   "6f19429db0f9": 2,
   "575e51781fde": 2,
+  "0d9f8cfba20a": 2,
   "717fa42290cf": 2,
   "88248795c623": 3,
   "150d5357fb8c": 2,
   "38a4a9172381": 2,
   "1cf31c2440c5": 2,
   "272d1ac32c74": 3,
+  "a3c06bc10821": 2,
   "fe11e89a699f": 3,
   "448929bd4372": 2,
   "e2969fa294d6": 2,
@@ -170,12 +179,11 @@
   "1e257035cf6c": 2,
   "4ebc3a1bb8b4": 2,
   "2ff26845dd0a": 2,
-  "9485b592f007": 2,
   "51080dd42c20": 2,
+  "9485b592f007": 2,
   "8095f3117fc7": 3,
-  "0d9f8cfba20a": 2,
-  "7003a854099e": 2,
   "af3173172f9f": 2,
+  "7003a854099e": 2,
   "66cf7dd567d3": 2,
   "bf827f77eb92": 2,
   "68b5dd1ab28e": 2,
@@ -183,59 +191,22 @@
   "ef7c314a840b": 2,
   "f896dc6f6663": 2,
   "55c794359ac1": 2,
+  "a66f78e49979": 2,
   "9f06d06e3d92": 3,
   "fa00108ade83": 2,
   "d1c641cc0a62": 2,
   "a985e8e75fad": 2,
   "198e5849c648": 3,
-  "94d62ae8ce68": 2,
   "5537d52efb4a": 3,
+  "94d62ae8ce68": 2,
   "a3dbfc975378": 2,
   "918731b7e06f": 2,
-  "9172a764b23a": 2,
   "44c159416d1c": 2,
   "ef3ffd1f11f1": 2,
   "55e4086e8750": 2,
   "85249078b046": 2
  },
  "posted": {
-  "vt:93ba0dbe00de": {
-   "at": 1797264287.605355,
-   "toks": [
-    "commandment",
-    "court",
-    "display",
-    "public",
-    "requiring",
-    "school",
-    "stop",
-    "supreme",
-    "ten",
-    "texa",
-    "won"
-   ],
-   "score": 6.03
-  },
-  "vt:6e583a1bf365": {
-   "at": 1797264287.605355,
-   "toks": [
-    "belözoğlu",
-    "emre",
-    "fenerbahçe'ye",
-    "leverkusen'den",
-    "milyonluk",
-    "orta",
-    "ortaya",
-    "planı",
-    "saha",
-    "sonrası",
-    "sürpriz",
-    "talep",
-    "transferde",
-    "çıktı"
-   ],
-   "score": 5.62
-  },
   "vt:087b41256f53": {
    "at": 1797264586.9390101,
    "toks": [
@@ -12466,6 +12437,22 @@
     "في"
    ],
    "score": 7.21
+  },
+  "vt:85d928c12cb7": {
+   "at": 1797437210.6440156,
+   "toks": [
+    "announce",
+    "bergen",
+    "departure",
+    "forever",
+    "husker",
+    "lovb",
+    "nebraska",
+    "reilly",
+    "season",
+    "volleyball"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -12495,23 +12482,6 @@
   ]
  },
  "us_posted": {
-  "us:93ba0dbe00de": {
-   "at": 1797264287.605355,
-   "toks": [
-    "commandment",
-    "court",
-    "display",
-    "public",
-    "requiring",
-    "school",
-    "stop",
-    "supreme",
-    "ten",
-    "texa",
-    "won"
-   ],
-   "score": 6.03
-  },
   "us:8ede27637842": {
    "at": 1797264886.9209456,
    "toks": [
@@ -14349,6 +14319,22 @@
     "win"
    ],
    "score": 6.32
+  },
+  "us:85d928c12cb7": {
+   "at": 1797437210.6440156,
+   "toks": [
+    "announce",
+    "bergen",
+    "departure",
+    "forever",
+    "husker",
+    "lovb",
+    "nebraska",
+    "reilly",
+    "season",
+    "volleyball"
+   ],
+   "score": 6.03
   }
  }
 }
