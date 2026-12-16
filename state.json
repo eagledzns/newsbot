@@ -117,9 +117,8 @@
   }
  },
  "coverage": {
-  "124d3b9ad243": 6,
   "037ec4e85c09": 7,
-  "5ef01407d953": 7,
+  "124d3b9ad243": 4,
   "03eed4d66535": 3,
   "ba0cd17f0ea4": 2,
   "fc136143baac": 3,
@@ -130,29 +129,31 @@
   "3814d6d606bd": 2,
   "7e6a1120ea70": 3,
   "2e6ceefa0347": 4,
+  "b60e6f6172e2": 3,
+  "0dff7a39a8e6": 4,
   "ab639932bb96": 2,
+  "d8726e9d0188": 4,
   "3ccd4cfb1c1e": 2,
-  "af0ef799cb1b": 2,
   "88fc09f4f34d": 2,
   "9fc63a3b97fb": 2,
   "9ec0b36cf260": 2,
   "8ff3093bb9a4": 2,
+  "c4fd9474b24e": 5,
   "71f8ce057cf4": 2,
   "bf827f77eb92": 4,
   "6a6343d646c5": 6,
-  "0dff7a39a8e6": 3,
+  "b13cb61a9bca": 5,
   "7514707a8654": 5,
   "bfc850028f3c": 3,
   "e2572c9776f8": 3,
+  "8c5ca964f6fa": 4,
   "007eba44b5e1": 2,
   "5a83d38fa007": 2,
-  "b60e6f6172e2": 2,
   "88248795c623": 3,
   "ef7c314a840b": 2,
   "953a42791153": 2,
   "a62d9933c30a": 3,
   "717fa42290cf": 3,
-  "1a322fea06f1": 3,
   "3e83b8e67216": 4,
   "9d982c2659ce": 2,
   "ab62822a9180": 4,
@@ -160,70 +161,55 @@
   "0f80ee77fae1": 2,
   "64943fb51f69": 2,
   "bf6ffb6c6d14": 2,
+  "8abf9dd11b93": 3,
+  "f63204294192": 2,
   "d3463e21f68e": 2,
   "55c794359ac1": 3,
   "fcf374fb5cac": 2,
   "83f39c5df559": 2,
-  "bb4a0e0c9f5e": 3,
   "9a7829ea80bf": 2,
+  "af0ef799cb1b": 2,
   "a13fd7c6270c": 2,
   "51080dd42c20": 2,
   "7b4225c20566": 2,
-  "1e54cbdafce5": 2,
   "184b069c3d59": 2,
   "61ffc344779e": 2,
   "eed1a974a954": 2,
-  "5d45bdca6be6": 2,
   "1878818080fb": 2,
   "4b3cdea469d9": 2,
   "96a422f69407": 2,
   "b47492f5ff71": 2,
+  "bd5bed7e7be4": 2,
+  "1a322fea06f1": 2,
+  "ac27edddc190": 2,
   "011cb547139f": 2,
   "91a3dd8eaaa7": 2,
-  "ac27edddc190": 2,
   "55e898696e3e": 2,
-  "3d9967a1fe7f": 2,
+  "deb05d539b29": 2,
   "82c9a1989c47": 2,
   "1f0a9434bc45": 2,
   "8b9d22a54291": 2,
   "b0eed9929b82": 2,
-  "a5755add090b": 2,
+  "ceda12f2ef57": 2,
   "b0d5fada8b8f": 2,
   "4af18e231abd": 2,
   "98180198f20b": 2,
   "8d11e33f53e0": 2,
   "cc39774ad64c": 2,
-  "a6e586de3597": 2,
   "73fe65b611b2": 2,
   "d344b488d894": 3,
+  "5ef01407d953": 4,
   "272d1ac32c74": 3,
-  "ddf98964d2d6": 2,
   "032993f9f4e8": 2,
-  "4ebc3a1bb8b4": 2,
   "fe11e89a699f": 2,
+  "66cf7dd567d3": 2,
   "8095f3117fc7": 2,
   "970bfc69e3d1": 2,
-  "b4326bed8e46": 2
+  "b4326bed8e46": 2,
+  "4f85ae8a4b2a": 2,
+  "773c19324eea": 2
  },
  "posted": {
-  "vt:379948084254": {
-   "at": 1797290100.857408,
-   "toks": [
-    "about",
-    "football",
-    "jacksonville",
-    "jaguar",
-    "know",
-    "monday",
-    "nfl",
-    "night",
-    "schedule",
-    "there",
-    "tonight",
-    "what"
-   ],
-   "score": 6.03
-  },
   "vt:f175e09ccd29": {
    "at": 1797290700.7086604,
    "toks": [
@@ -12264,6 +12250,16 @@
     "unwanted"
    ],
    "score": 5.62
+  },
+  "vt:1b508138a6bc": {
+   "at": 1797463034.3250768,
+   "toks": [
+    "announced",
+    "football",
+    "schedule",
+    "texa"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12293,24 +12289,6 @@
   ]
  },
  "us_posted": {
-  "us:379948084254": {
-   "at": 1797290100.857408,
-   "toks": [
-    "about",
-    "football",
-    "jacksonville",
-    "jaguar",
-    "know",
-    "monday",
-    "nfl",
-    "night",
-    "schedule",
-    "there",
-    "tonight",
-    "what"
-   ],
-   "score": 6.03
-  },
   "us:bfbd1a0f0e81": {
    "at": 1797292201.2588875,
    "toks": [
@@ -14082,6 +14060,19 @@
     "show"
    ],
    "score": 8.26
+  },
+  "us:aa84f32a7970": {
+   "at": 1797463034.3250768,
+   "toks": [
+    "announce",
+    "attack",
+    "charge",
+    "fed",
+    "subway",
+    "two",
+    "york"
+   ],
+   "score": 7.24
   }
  }
 }
