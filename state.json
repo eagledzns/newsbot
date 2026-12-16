@@ -168,49 +168,63 @@
  },
  "coverage": {
   "37d2acd48026": 3,
-  "97ba410eb634": 3,
-  "5ef01407d953": 4,
+  "97ba410eb634": 4,
+  "a42ead0e915c": 2,
+  "64943fb51f69": 4,
+  "a503ba67e7f3": 4,
   "48685abbf8fc": 2,
-  "a503ba67e7f3": 3,
-  "64943fb51f69": 3,
-  "8806414d406e": 6,
-  "208afc897881": 2,
+  "a3c06bc10821": 3,
+  "208afc897881": 3,
+  "8806414d406e": 7,
+  "5ef01407d953": 4,
   "ad7a1608e1af": 2,
   "3432824f8e58": 4,
   "ab62822a9180": 2,
   "7ddcd67094e3": 2,
-  "a3c06bc10821": 2,
+  "ef3797a938d4": 2,
   "4706b5b45d1e": 2,
+  "f896dc6f6663": 2,
+  "7eb26e77f09a": 3,
   "596001c94c31": 2,
+  "db69af2ac0ae": 2,
+  "9dc40ea41d4d": 2,
   "107f72f1d831": 2,
   "b578581d3e98": 3,
+  "98300389b681": 4,
   "fca598e3386e": 2,
   "b47797a7c9b5": 2,
-  "f62e8c569053": 2,
-  "7eb8f00d142a": 2,
-  "868df9481719": 2,
-  "4b18c6093479": 6,
+  "24799bb5b5df": 2,
   "43224128e080": 2,
   "94d62ae8ce68": 3,
-  "9d09fafe6bcf": 5,
+  "0dced3ab5024": 5,
+  "9d09fafe6bcf": 4,
   "f4bee1224a15": 4,
+  "9ed2bdc81f33": 4,
   "1bc997837130": 3,
+  "0f497e02ad14": 2,
   "b8fbf0ce1ab9": 2,
   "3909898f940e": 2,
   "32fd2fd04b91": 3,
   "a985e8e75fad": 2,
+  "30f9e95c1e2e": 2,
+  "fb3d0c538d3a": 2,
   "951d0a8e4420": 3,
   "d4d3ee922274": 2,
-  "98300389b681": 3,
-  "9ed2bdc81f33": 3,
+  "3d369912b3af": 2,
   "904a39a1d21c": 3,
   "ce5210415fb0": 2,
   "0fe9d58e8896": 2,
+  "1f9c40e2f000": 2,
+  "9172a764b23a": 2,
   "d1a1899b3c0f": 2,
   "1a52804fd62f": 2,
+  "629d039357b5": 2,
   "68dc0d6eeb9c": 2,
+  "5414a8c7a2ac": 2,
   "43f4b623791c": 2,
+  "d5aebed15912": 2,
   "85249078b046": 2,
+  "821573ae22ab": 2,
   "5221706d40be": 2,
   "50926dd13673": 2,
   "ac768c59cdb3": 3,
@@ -219,64 +233,27 @@
   "f8facb7c7b4f": 2,
   "46fd39735951": 2,
   "5aabbc02cfad": 2,
-  "2769be923f42": 2,
-  "46b13f41acb0": 2,
+  "ced8c0745398": 2,
+  "f0f1c2308621": 3,
+  "af0697e2ce57": 2,
+  "77c60ce9f2d2": 2,
+  "02678402e294": 2,
+  "84c5ae81fe83": 2,
   "4882ebc8878a": 2,
   "341c6b8ccbd3": 2,
-  "bb5e6823c973": 2,
   "71cf29160396": 3,
-  "d76ef7b8ce44": 2,
+  "bb5e6823c973": 2,
   "f7ad08a20610": 2,
   "013bf50541cc": 2,
   "99e21ce681f5": 2,
-  "d63e06b924c6": 3,
+  "e4ddd3d10c66": 2,
   "0ca4eb64572e": 2,
+  "c19d4fbcbd77": 3,
   "e278f1d72ade": 2,
-  "f9735354f11d": 2,
-  "e55d11fb9cbd": 2
+  "ad9cdaec995a": 3,
+  "f9735354f11d": 2
  },
  "posted": {
-  "c1e2832b959f": {
-   "at": 1797226446.989057,
-   "toks": [
-    "air",
-    "al",
-    "ali",
-    "base",
-    "center",
-    "centre",
-    "claim",
-    "communication",
-    "destroyed",
-    "drone",
-    "hub",
-    "iran",
-    "it",
-    "kuwait",
-    "kuwaiti",
-    "military",
-    "salem",
-    "strike",
-    "targeted",
-    "us"
-   ],
-   "score": 6.44
-  },
-  "vt:911f38c2f407": {
-   "at": 1797226446.989057,
-   "toks": [
-    "bu",
-    "da",
-    "durumu",
-    "hafta",
-    "hava",
-    "rize",
-    "soğuk",
-    "ve",
-    "yağış"
-   ],
-   "score": 5.62
-  },
   "ea1a3ea96ef4": {
    "at": 1797226747.1966252,
    "toks": [
@@ -12162,6 +12139,65 @@
     "স্মৃতিসৌধ"
    ],
    "score": 5.85
+  },
+  "64943fb51f69": {
+   "at": 1797399372.8481617,
+   "toks": [
+    "acknowledged",
+    "admitted",
+    "affair",
+    "ceo",
+    "congressional",
+    "during",
+    "foreign",
+    "foreigner",
+    "hearing",
+    "huang",
+    "more",
+    "nvidia",
+    "report",
+    "ridden",
+    "say",
+    "scandal",
+    "source",
+    "women"
+   ],
+   "score": 5.87
+  },
+  "vt:f0625f8fb5bf": {
+   "at": 1797399372.8481617,
+   "toks": [
+    "dec",
+    "football",
+    "live",
+    "maryland",
+    "morgan",
+    "score",
+    "state",
+    "unt",
+    "vs"
+   ],
+   "score": 6.32
+  },
+  "vt:4a81ccb79e74": {
+   "at": 1797399372.8481617,
+   "toks": [
+    "dhanush",
+    "jiohotstar",
+    "malayalam",
+    "mammootty",
+    "melcow",
+    "mole",
+    "operation",
+    "ott",
+    "pondicherry",
+    "release",
+    "tamil",
+    "thi",
+    "watch",
+    "week"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -12191,20 +12227,6 @@
   ]
  },
  "us_posted": {
-  "us:fd50dfb2191d": {
-   "at": 1797226446.989057,
-   "toks": [
-    "doe",
-    "los",
-    "mean",
-    "nfl",
-    "packer",
-    "standing",
-    "thi",
-    "what"
-   ],
-   "score": 6.59
-  },
   "us:d8871208a979": {
    "at": 1797229447.1520057,
    "toks": [
@@ -14054,6 +14076,52 @@
     "will"
    ],
    "score": 8.44
+  },
+  "us:da56bf38f79f": {
+   "at": 1797399372.8481617,
+   "toks": [
+    "downey",
+    "ended",
+    "happened",
+    "jr",
+    "my",
+    "robert",
+    "stream",
+    "what"
+   ],
+   "score": 6.82
+  },
+  "us:f0625f8fb5bf": {
+   "at": 1797399372.8481617,
+   "toks": [
+    "dec",
+    "football",
+    "live",
+    "maryland",
+    "morgan",
+    "score",
+    "state",
+    "unt",
+    "vs"
+   ],
+   "score": 6.32
+  },
+  "us:5d419cb1345b": {
+   "at": 1797399372.8481617,
+   "toks": [
+    "huang",
+    "it",
+    "jensen",
+    "keep",
+    "man",
+    "nvidia",
+    "pant",
+    "political",
+    "revelation",
+    "strategist",
+    "your"
+   ],
+   "score": 6.03
   }
  }
 }
