@@ -129,16 +129,15 @@
  "coverage": {
   "b7715b2df588": 2,
   "64c529eb4590": 2,
-  "909fe1830899": 3,
   "52baf86c6869": 2,
   "208afc897881": 4,
   "a503ba67e7f3": 4,
-  "be5f6634154a": 3,
-  "d54b4b2b1cae": 4,
+  "909fe1830899": 3,
   "97ba410eb634": 7,
   "bf827f77eb92": 4,
-  "a182fb1172c0": 3,
+  "68b5dd1ab28e": 3,
   "07e0957e35d8": 2,
+  "a182fb1172c0": 3,
   "af9566a54bf4": 3,
   "7e6a1120ea70": 2,
   "2a39f9267f31": 3,
@@ -147,12 +146,14 @@
   "ee62a0f2231e": 2,
   "821573ae22ab": 2,
   "e70746991661": 2,
+  "d8e8795249f7": 3,
   "93f72ef99376": 2,
   "1b3beb0362ed": 4,
-  "58797a3daa5b": 2,
+  "55c794359ac1": 3,
   "ab62822a9180": 4,
   "272d1ac32c74": 3,
   "a80d6090bd3d": 2,
+  "5a7fa673369b": 2,
   "8f740be77978": 2,
   "a3c06bc10821": 2,
   "390af0add762": 2,
@@ -165,26 +166,26 @@
   "6ce4d20a4b09": 2,
   "2e6ceefa0347": 2,
   "032993f9f4e8": 2,
-  "68b5dd1ab28e": 3,
   "55a6b18de76b": 2,
   "8095f3117fc7": 3,
   "3eaf5e350f0b": 2,
   "c5fdc8078d8e": 3,
   "4ebc3a1bb8b4": 2,
+  "ddbdace8ade8": 2,
   "9485b592f007": 2,
   "5a83d38fa007": 2,
-  "bb45857660c3": 3,
   "af3173172f9f": 2,
   "6f19429db0f9": 2,
   "b53700db0716": 2,
-  "66cf7dd567d3": 2,
   "614bb904ec7f": 2,
+  "66cf7dd567d3": 2,
   "2cfbd26f66b6": 2,
   "3432824f8e58": 3,
   "07087f613301": 2,
+  "bb45857660c3": 3,
   "5787884cecc4": 2,
   "3457238daa69": 2,
-  "d1e5679ed12c": 2,
+  "db69af2ac0ae": 2,
   "1a7ede219042": 2,
   "108ef9b9e3f3": 2,
   "f896dc6f6663": 2,
@@ -192,7 +193,6 @@
   "ff1bc1d913a4": 3,
   "88cdf8b5db59": 2,
   "94d62ae8ce68": 3,
-  "9172a764b23a": 3,
   "0f18a5f79bbb": 2,
   "01b457622938": 3,
   "d4d3ee922274": 2,
@@ -200,6 +200,7 @@
   "a75ffc8b631b": 2,
   "1f9c40e2f000": 2,
   "918731b7e06f": 2,
+  "9172a764b23a": 2,
   "d1a1899b3c0f": 2,
   "951d0a8e4420": 2,
   "4260d95193e5": 2,
@@ -208,8 +209,8 @@
   "55e4086e8750": 2,
   "85249078b046": 2,
   "5221706d40be": 2,
+  "ffb9342cea80": 2,
   "50926dd13673": 2,
-  "daecfb1a398c": 2,
   "46fd39735951": 2,
   "5aabbc02cfad": 2,
   "2769be923f42": 2,
@@ -219,44 +220,6 @@
   "28b3e156cb8d": 2
  },
  "posted": {
-  "vt:091bdc9e09a0": {
-   "at": 1797248673.4064884,
-   "toks": [
-    "clima",
-    "de",
-    "del",
-    "diciembre",
-    "en",
-    "este",
-    "lune",
-    "nueva",
-    "para",
-    "pronóstico",
-    "tiempo",
-    "york"
-   ],
-   "score": 6.59
-  },
-  "vt:fe306f4c3de6": {
-   "at": 1797248673.4064884,
-   "toks": [
-    "alberto",
-    "ao",
-    "assim",
-    "até",
-    "boa",
-    "costa",
-    "demo",
-    "fc",
-    "fim",
-    "porto",
-    "resposta",
-    "ser",
-    "uma",
-    "vai"
-   ],
-   "score": 6.03
-  },
   "vt:064b3410c4b5": {
    "at": 1797248973.5134273,
    "toks": [
@@ -12331,6 +12294,37 @@
     "হাসনাত"
    ],
    "score": 6.13
+  },
+  "vt:c74d97b01eae": {
+   "at": 1797421595.111796,
+   "toks": [
+    "day",
+    "gloriou",
+    "independence",
+    "today",
+    "victory",
+    "year"
+   ],
+   "score": 5.62
+  },
+  "vt:210cb3936477": {
+   "at": 1797421595.111796,
+   "toks": [
+    "charging",
+    "cost",
+    "driver",
+    "ev",
+    "excessive",
+    "grid",
+    "increase",
+    "ofgem",
+    "osprey",
+    "rate",
+    "rise",
+    "set",
+    "upgrade"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12360,44 +12354,6 @@
   ]
  },
  "us_posted": {
-  "us:091bdc9e09a0": {
-   "at": 1797248673.4064884,
-   "toks": [
-    "clima",
-    "de",
-    "del",
-    "diciembre",
-    "en",
-    "este",
-    "lune",
-    "nueva",
-    "para",
-    "pronóstico",
-    "tiempo",
-    "york"
-   ],
-   "score": 6.59
-  },
-  "us:fe306f4c3de6": {
-   "at": 1797248673.4064884,
-   "toks": [
-    "alberto",
-    "ao",
-    "assim",
-    "até",
-    "boa",
-    "costa",
-    "demo",
-    "fc",
-    "fim",
-    "porto",
-    "resposta",
-    "ser",
-    "uma",
-    "vai"
-   ],
-   "score": 6.03
-  },
   "us:a565172efde6": {
    "at": 1797249873.0147445,
    "toks": [
@@ -14280,6 +14236,21 @@
     "school",
     "weather",
     "winter"
+   ],
+   "score": 6.03
+  },
+  "us:7d793037a076": {
+   "at": 1797421595.111796,
+   "toks": [
+    "'some",
+    "do",
+    "g20",
+    "leader",
+    "like'",
+    "not",
+    "them",
+    "trump",
+    "world"
    ],
    "score": 6.03
   }
