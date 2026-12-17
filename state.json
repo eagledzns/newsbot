@@ -144,27 +144,27 @@
  "coverage": {
   "b1126e25ea23": 6,
   "fbfbaa3ffd80": 8,
-  "59b0200ee3b1": 5,
   "34233dd9cea4": 5,
   "a5639c6cb42a": 4,
-  "9bde1e386cc9": 3,
+  "59b0200ee3b1": 5,
   "f299ef76bcd6": 3,
   "548a35f0c9c3": 3,
   "648290dd247e": 2,
-  "d978ae0ba9a2": 2,
+  "8feb70138f57": 4,
   "a328e69ea11a": 3,
+  "eade260e953f": 2,
   "8e82a6acc116": 6,
   "3bbf24e216ca": 2,
-  "4caf26dfa584": 2,
+  "cd43f62ca500": 3,
   "dfc7f4c3f9d1": 2,
+  "9bde1e386cc9": 3,
   "25f79c1c6dd4": 3,
+  "a143aa17bf93": 2,
   "0f9ed2fcf309": 3,
   "f0c66aebc924": 2,
   "22318ea11bad": 2,
   "35404eca2e77": 2,
-  "b05c43500067": 2,
-  "cd43f62ca500": 2,
-  "8feb70138f57": 3,
+  "2e744f62349f": 2,
   "30dde0ed70d1": 2,
   "03ff9ee8d431": 6,
   "a6ecde9ddcfd": 2,
@@ -177,8 +177,6 @@
   "f13cbdedfde9": 2,
   "8389cf56c7e9": 2,
   "1e368fce0b56": 2,
-  "dc4dcc664f5d": 2,
-  "c4c224bb0921": 2,
   "84ad02a07519": 2,
   "6392c3d7d0a6": 5,
   "361617e3eb6c": 2,
@@ -207,69 +205,29 @@
   "cac56f49ab52": 2,
   "77528ccbf4be": 2,
   "2462844255d9": 2,
-  "e2969fa294d6": 2,
+  "7e3039d936db": 2,
   "bcdd3d968c62": 2,
   "215a7527572f": 3,
-  "3e83b8e67216": 3,
   "e2572c9776f8": 3,
+  "3e83b8e67216": 3,
   "0dff7a39a8e6": 2,
   "80322d31f525": 2,
   "351c8d16602d": 2,
   "63fc21f95a38": 2,
-  "46608d05a8d0": 2,
   "93e180cdaf17": 2,
   "93103bc677a0": 2,
-  "5d45bdca6be6": 2,
+  "46608d05a8d0": 2,
   "7056634e151a": 2,
-  "91a3dd8eaaa7": 2,
-  "19c6aa4da9c1": 2,
   "22b0dfa65d3a": 2,
+  "91a3dd8eaaa7": 2,
   "79e1062f1ca4": 2,
+  "b538ebf7d334": 2,
+  "19c6aa4da9c1": 2,
   "8b9d22a54291": 2,
   "b0d5fada8b8f": 2,
-  "6576ea398390": 2,
-  "8d11e33f53e0": 2,
-  "ac27edddc190": 2,
-  "2d293d234309": 2
+  "8d11e33f53e0": 2
  },
  "posted": {
-  "vt:263195a4c29f": {
-   "at": 1797335736.1574461,
-   "toks": [
-    "'it",
-    "addresse",
-    "donald",
-    "end",
-    "g20",
-    "putin",
-    "summit",
-    "take",
-    "tango'",
-    "trump",
-    "two",
-    "ukraine",
-    "war"
-   ],
-   "score": 6.03
-  },
-  "vt:fdbdde6ce283": {
-   "at": 1797335736.1574461,
-   "toks": [
-    "attack",
-    "guilty",
-    "jacky",
-    "liang",
-    "murder",
-    "not",
-    "nyc",
-    "old",
-    "plead",
-    "subway",
-    "suspect",
-    "year"
-   ],
-   "score": 5.62
-  },
   "vt:3a7dabf65866": {
    "at": 1797336035.8355901,
    "toks": [
@@ -11948,6 +11906,38 @@
     "স্বরাষ্ট্রমন্ত্রী"
    ],
    "score": 5.53
+  },
+  "vt:112978e8bce1": {
+   "at": 1797508658.2068703,
+   "toks": [
+    "إنزاجي",
+    "الهلال",
+    "بوابري",
+    "حسابات",
+    "خارج",
+    "وابها"
+   ],
+   "score": 6.32
+  },
+  "vt:bce8301ceb1d": {
+   "at": 1797508658.2068703,
+   "toks": [
+    "breaking",
+    "closed",
+    "december",
+    "line",
+    "new",
+    "penmaenmawr",
+    "plu",
+    "station",
+    "thursday",
+    "traffic",
+    "train",
+    "update",
+    "wale",
+    "weather"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -11970,25 +11960,6 @@
   ]
  },
  "us_posted": {
-  "us:263195a4c29f": {
-   "at": 1797335736.1574461,
-   "toks": [
-    "'it",
-    "addresse",
-    "donald",
-    "end",
-    "g20",
-    "putin",
-    "summit",
-    "take",
-    "tango'",
-    "trump",
-    "two",
-    "ukraine",
-    "war"
-   ],
-   "score": 6.03
-  },
   "us:f1f2288034b6": {
    "at": 1797339035.8613067,
    "toks": [
