@@ -117,23 +117,24 @@
   }
  },
  "coverage": {
-  "fbfbaa3ffd80": 6,
   "b1126e25ea23": 5,
-  "548a35f0c9c3": 3,
+  "fbfbaa3ffd80": 6,
+  "34233dd9cea4": 6,
   "250e8c6ac421": 6,
-  "8d181bd8cf87": 5,
   "c367fac7fe40": 3,
+  "548a35f0c9c3": 3,
   "ed5c9998bcd4": 7,
   "3bbf24e216ca": 2,
-  "089951334530": 4,
   "a2c6df92d019": 2,
+  "089951334530": 4,
+  "cd43f62ca500": 3,
+  "dfc7f4c3f9d1": 2,
   "f32c1a01546d": 2,
   "f0c66aebc924": 2,
   "22318ea11bad": 2,
-  "cd43f62ca500": 2,
   "9bde1e386cc9": 2,
-  "03ff9ee8d431": 6,
   "e954ac1eecbf": 2,
+  "d650ae74638f": 2,
   "cc39774ad64c": 4,
   "2b7ee6e76a4b": 2,
   "a5639c6cb42a": 2,
@@ -146,9 +147,12 @@
   "d7137a40279b": 3,
   "dc4dcc664f5d": 2,
   "bff815807275": 2,
+  "c4c224bb0921": 2,
+  "7514707a8654": 6,
   "84ad02a07519": 2,
   "6392c3d7d0a6": 5,
   "d00c840eccfd": 2,
+  "bdfd4b3b792b": 2,
   "0b5051aa9bb6": 2,
   "361617e3eb6c": 2,
   "79b0393c6360": 2,
@@ -164,14 +168,11 @@
   "867b0c5a8535": 4,
   "35404eca2e77": 2,
   "79b9ac9a9b14": 2,
-  "bdfd4b3b792b": 2,
   "da4dfbf3b4bc": 2,
   "70c431d3c8c2": 2,
-  "d650ae74638f": 2,
   "7d72974904e3": 2,
   "9f6005dda2c1": 2,
   "2f29db25ae6c": 2,
-  "2e6ceefa0347": 3,
   "fb17b331ddf9": 2,
   "238ead5ce79b": 2,
   "ca1a53fe43f3": 2,
@@ -179,24 +180,25 @@
   "cac56f49ab52": 2,
   "89ff116a5298": 2,
   "77528ccbf4be": 2,
-  "b0965977bcdd": 5,
   "2462844255d9": 2,
   "7e6a1120ea70": 2,
-  "e2969fa294d6": 2,
+  "7e3039d936db": 2,
   "bcdd3d968c62": 2,
   "717fa42290cf": 3,
-  "58a1397b22ca": 2,
+  "b0965977bcdd": 3,
   "e2572c9776f8": 3,
+  "58a1397b22ca": 2,
   "0dff7a39a8e6": 2,
   "80322d31f525": 2,
   "351c8d16602d": 2,
   "63fc21f95a38": 2,
   "3e83b8e67216": 2,
+  "46608d05a8d0": 2,
   "93e180cdaf17": 2,
   "93103bc677a0": 2,
-  "46608d05a8d0": 2,
   "5d45bdca6be6": 2,
   "7056634e151a": 2,
+  "ac27edddc190": 2,
   "22b0dfa65d3a": 2,
   "91a3dd8eaaa7": 2,
   "79e1062f1ca4": 2,
@@ -206,49 +208,9 @@
   "b0d5fada8b8f": 2,
   "6576ea398390": 2,
   "8d11e33f53e0": 2,
-  "ac27edddc190": 2
+  "2d293d234309": 2
  },
  "posted": {
-  "vt:36d982d75c15": {
-   "at": 1797331836.0196407,
-   "toks": [
-    "bandarban",
-    "channel",
-    "আবারও",
-    "কেএনএফ",
-    "গু",
-    "গো",
-    "বাহিনী",
-    "যৌথ",
-    "লা",
-    "লি",
-    "সীমান্",
-    "হাতিছড়া"
-   ],
-   "score": 6.04
-  },
-  "vt:8302746f03db": {
-   "at": 1797331836.0196407,
-   "toks": [
-    "check",
-    "crore",
-    "december",
-    "detail",
-    "draw",
-    "jackpot",
-    "kerala",
-    "lottery",
-    "result",
-    "rs",
-    "sakthi",
-    "ss",
-    "ss550",
-    "sthree",
-    "time",
-    "today"
-   ],
-   "score": 5.62
-  },
   "vt:c7119998944c": {
    "at": 1797332136.8421052,
    "toks": [
@@ -11893,6 +11855,28 @@
     "tennessee"
    ],
    "score": 6.03
+  },
+  "vt:d0ff25555db6": {
+   "at": 1797504758.3270915,
+   "toks": [
+    "check",
+    "crore",
+    "december",
+    "detail",
+    "draw",
+    "jackpot",
+    "karunya",
+    "kerala",
+    "kn",
+    "kn654",
+    "lottery",
+    "plu",
+    "result",
+    "rs",
+    "time",
+    "today"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -11915,24 +11899,6 @@
   ]
  },
  "us_posted": {
-  "us:c63b0912498b": {
-   "at": 1797331836.0196407,
-   "toks": [
-    "alastair",
-    "arabella",
-    "dominic",
-    "fan",
-    "harry",
-    "if",
-    "mclaughlin",
-    "potter",
-    "reveal",
-    "stanton",
-    "stout",
-    "they"
-   ],
-   "score": 8.1
-  },
   "us:7ce8eeb979af": {
    "at": 1797333335.896631,
    "toks": [
@@ -13605,6 +13571,28 @@
     "list",
     "school",
     "tennessee"
+   ],
+   "score": 6.03
+  },
+  "us:975a3f5e7e78": {
+   "at": 1797504758.3270915,
+   "toks": [
+    "76er",
+    "anthony",
+    "davi",
+    "deal",
+    "destination",
+    "embiid",
+    "joel",
+    "likeliest",
+    "maverick",
+    "off",
+    "pull",
+    "star",
+    "team",
+    "trade",
+    "which",
+    "wizard"
    ],
    "score": 6.03
   }
