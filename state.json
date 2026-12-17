@@ -20,11 +20,6 @@
    "desc": "Assam’s Nellie evictions, ‘Miya’ remarks and CBI probe claims intensify concerns over alleged targeting of Bengali-speaking Muslims.",
    "ts": 1797251489
   },
-  "https://www.nutshelltoday.com/article/bangla-language-munier-keyboard-digitalisation": {
-   "title": "From Letters to the Grave",
-   "desc": "How Bangla survived political suppression and adapted from typewriters to digital keyboards through Munier Chowdhury’s pioneering work.",
-   "ts": 1797244205
-  },
   "https://www.nutshelltoday.com/article/india-canada-trade-deal-bangladesh-export-risk": {
    "title": "After 16 Years of Talks, India and Canada Seal Landmark Trade Deal",
    "desc": "India and Canada conclude a trade deal cutting tariffs on 95% of bilateral trade, raising competition concerns for Bangladesh’s garment exports.",
@@ -120,22 +115,23 @@
   "b1126e25ea23": 4,
   "250e8c6ac421": 8,
   "34233dd9cea4": 6,
-  "548a35f0c9c3": 4,
   "c367fac7fe40": 3,
   "fbfbaa3ffd80": 3,
   "6254fb53910d": 2,
   "8e82a6acc116": 6,
   "3bbf24e216ca": 2,
-  "a2c6df92d019": 2,
+  "548a35f0c9c3": 2,
   "089951334530": 4,
+  "a2c6df92d019": 2,
   "f32c1a01546d": 2,
   "6b526da62686": 2,
   "f0c66aebc924": 2,
+  "9f0d619eb5c5": 2,
   "9468357d364c": 2,
   "03ff9ee8d431": 6,
+  "22318ea11bad": 2,
   "e954ac1eecbf": 2,
   "6bdb6cf25b63": 2,
-  "22318ea11bad": 2,
   "cc39774ad64c": 4,
   "2b7ee6e76a4b": 2,
   "9bde1e386cc9": 2,
@@ -143,7 +139,6 @@
   "196c32d3855e": 2,
   "f13cbdedfde9": 2,
   "8389cf56c7e9": 2,
-  "83ef3d8bad62": 2,
   "d7137a40279b": 3,
   "dc4dcc664f5d": 2,
   "bff815807275": 2,
@@ -160,6 +155,7 @@
   "3a2d4c698bbb": 2,
   "0bfa5370dd51": 3,
   "d9ccceb0cd52": 2,
+  "f896dc6f6663": 3,
   "f74646366d3a": 2,
   "3e07cf2f9b8a": 2,
   "867b0c5a8535": 4,
@@ -171,6 +167,7 @@
   "9f6005dda2c1": 2,
   "2f29db25ae6c": 2,
   "2e6ceefa0347": 3,
+  "da5dd4612135": 2,
   "43575024c90a": 2,
   "238ead5ce79b": 2,
   "71515aa81715": 2,
@@ -178,10 +175,8 @@
   "cac56f49ab52": 2,
   "89ff116a5298": 2,
   "77528ccbf4be": 2,
-  "b37462ec1c59": 2,
   "b0965977bcdd": 5,
   "2462844255d9": 2,
-  "695d6f08a797": 2,
   "7e6a1120ea70": 2,
   "e2969fa294d6": 2,
   "bcdd3d968c62": 2,
@@ -190,7 +185,6 @@
   "e2572c9776f8": 3,
   "0dff7a39a8e6": 2,
   "80322d31f525": 2,
-  "ac27edddc190": 3,
   "351c8d16602d": 2,
   "63fc21f95a38": 2,
   "3e83b8e67216": 2,
@@ -198,35 +192,18 @@
   "93103bc677a0": 2,
   "5d45bdca6be6": 2,
   "7056634e151a": 2,
-  "22b0dfa65d3a": 2,
   "91a3dd8eaaa7": 2,
-  "79e1062f1ca4": 2,
   "19c6aa4da9c1": 2,
+  "22b0dfa65d3a": 2,
+  "79e1062f1ca4": 2,
   "1f0a9434bc45": 2,
   "8b9d22a54291": 2,
   "b0d5fada8b8f": 2,
   "6576ea398390": 2,
-  "8d11e33f53e0": 2
+  "8d11e33f53e0": 2,
+  "ac27edddc190": 2
  },
  "posted": {
-  "vt:671e2285044d": {
-   "at": 1797330636.004323,
-   "toks": [
-    "alam",
-    "panchagarh",
-    "sarji",
-    "somoy",
-    "tv",
-    "অগ্নিসংযোগ",
-    "অস্থিতিশীল",
-    "করছ",
-    "চেষ্",
-    "পরিবেশ",
-    "সারজিস",
-    "সৃষ্টি"
-   ],
-   "score": 6.12
-  },
   "vt:76d8e3eee853": {
    "at": 1797330935.8214197,
    "toks": [
@@ -11968,6 +11945,20 @@
     "york"
    ],
    "score": 5.62
+  },
+  "vt:74003442b9fd": {
+   "at": 1797503557.673773,
+   "toks": [
+    "closing",
+    "delay",
+    "east",
+    "kentucky",
+    "ky",
+    "list",
+    "school",
+    "tennessee"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -13668,6 +13659,20 @@
     "wild"
    ],
    "score": 8.61
+  },
+  "us:74003442b9fd": {
+   "at": 1797503557.673773,
+   "toks": [
+    "closing",
+    "delay",
+    "east",
+    "kentucky",
+    "ky",
+    "list",
+    "school",
+    "tennessee"
+   ],
+   "score": 6.03
   }
  }
 }
