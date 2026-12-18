@@ -77,8 +77,8 @@
   }
  },
  "coverage": {
-  "0785eb74ce33": 4,
   "f3262428f7a0": 2,
+  "0785eb74ce33": 4,
   "8d1c90802f8f": 2,
   "7ea6532b7114": 2,
   "0e6d909c43ae": 3,
@@ -99,18 +99,18 @@
   "5547b2725014": 2,
   "c71829ed224d": 6,
   "938f28f56d3d": 2,
-  "79dfaba0f03e": 3,
   "9c71cd5e0e32": 2,
   "f2d6f31814e7": 2,
+  "79dfaba0f03e": 3,
   "7d60257dcff9": 2,
   "81e3e62b959c": 2,
   "87e4e37ce56a": 2,
   "e75bbc2a7af4": 2,
-  "0a5a48b58ad0": 2,
   "020ff454a2e6": 3,
   "4803634f0cdf": 2,
   "981b7395ef05": 3,
   "141ca51861ae": 2,
+  "f672ad6a5698": 2,
   "f172ae4befdb": 2,
   "b84777dd4456": 2,
   "a6b0f3b7eb72": 2,
@@ -118,14 +118,14 @@
   "7a454c5b4af7": 3,
   "a52b97745354": 2,
   "5fcfc9f00f47": 2,
-  "870ff8c981e7": 4,
   "053743c423b0": 3,
+  "870ff8c981e7": 4,
   "e89d772b8ae2": 2,
   "4792f546d5fa": 2,
-  "f1af6102879e": 2,
   "4401332323aa": 3,
-  "6ab11b93dcce": 2,
+  "f1af6102879e": 2,
   "df210199269d": 2,
+  "6ab11b93dcce": 2,
   "ef08970e3474": 2,
   "bef3017c108a": 2,
   "868fecc78c5e": 2,
@@ -137,6 +137,7 @@
   "d2ac9a662a3a": 2,
   "3df7094d9dd8": 2,
   "ba0ac18311c7": 2,
+  "499c64393c0f": 2,
   "ba0dade27794": 2,
   "a7db7791c403": 5,
   "fc1ba4409f54": 2,
@@ -147,20 +148,20 @@
   "4d1570e2ca9b": 2,
   "3ba184916126": 2,
   "ee9579932851": 2,
-  "7a7dda44c24b": 2,
   "76f25d3e836c": 2,
+  "7a7dda44c24b": 2,
   "ac6ac8a5f6f1": 2,
   "759e7349d686": 2,
   "baa54e9dc0a7": 3,
-  "3b38a6cae4e7": 4,
   "f67dc35b8b7a": 2,
   "7253abe302e5": 4,
   "f3bdfbaa2fb6": 3,
+  "3b38a6cae4e7": 3,
   "a1600e521eb2": 5,
   "5bce231cab90": 2,
+  "ba3b08c622b0": 2,
   "f3295bf0a043": 2,
   "4e6c49410507": 2,
-  "ba3b08c622b0": 2,
   "a8a819eb8d14": 3,
   "d1dd9641a627": 2,
   "4c410546a0d0": 2,
@@ -170,25 +171,6 @@
   "139e50bfb987": 2
  },
  "posted": {
-  "vt:cfbfce114f0b": {
-   "at": 1797442924.1854775,
-   "toks": [
-    "al",
-    "away",
-    "cristiano",
-    "goal",
-    "goe",
-    "hi",
-    "nassr",
-    "reaction",
-    "ronaldo",
-    "take",
-    "viral",
-    "watch",
-    "youngster"
-   ],
-   "score": 5.73
-  },
   "vt:8c88622a9a5d": {
    "at": 1797443224.5292058,
    "toks": [
@@ -10367,6 +10349,44 @@
     "sold"
    ],
    "score": 6.91
+  },
+  "vt:330a6c7aa394": {
+   "at": 1797615860.9210606,
+   "toks": [
+    "big",
+    "da",
+    "di",
+    "josh",
+    "ndtv",
+    "play",
+    "political",
+    "power",
+    "punjab",
+    "showdown",
+    "soch"
+   ],
+   "score": 6.37
+  },
+  "vt:661f79cd2e12": {
+   "at": 1797615860.9210606,
+   "toks": [
+    "archie",
+    "away",
+    "bring",
+    "end",
+    "gather",
+    "harry",
+    "lilibet",
+    "markle",
+    "meghan",
+    "mile",
+    "prince",
+    "royal",
+    "show",
+    "west",
+    "william"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -11776,6 +11796,27 @@
     "sold"
    ],
    "score": 6.91
+  },
+  "us:661f79cd2e12": {
+   "at": 1797615860.9210606,
+   "toks": [
+    "archie",
+    "away",
+    "bring",
+    "end",
+    "gather",
+    "harry",
+    "lilibet",
+    "markle",
+    "meghan",
+    "mile",
+    "prince",
+    "royal",
+    "show",
+    "west",
+    "william"
+   ],
+   "score": 6.03
   }
  }
 }
