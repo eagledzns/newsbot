@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/iran-pakistan-china-russia-afghanistan-talks-tehran": {
-   "title": "4 Nations, No Taliban: Iran, Pakistan, China and Russia Hold Afghanistan Talks in Tehran",
-   "desc": "Iran, Pakistan, China and Russia discuss Afghanistan in Tehran without Taliban representatives as regional tensions and uncertainty persist.",
-   "ts": 1797322830
-  },
   "https://www.nutshelltoday.com/article/eisenkot-first-strikes-lebanon-hezbollah": {
    "title": "New Israeli PM Eisenkot Authorises First Strikes in Lebanon",
    "desc": "Israel launches its first strikes in Lebanon approved by Prime Minister Gadi Eisenkot, targeting Hezbollah-linked infrastructure amid a fragile US-backed agreement.",
@@ -115,19 +110,19 @@
   "56bd512cc73c": 6,
   "bdaf5ebf6176": 6,
   "e9d01aab1aa1": 3,
-  "68d803950052": 4,
   "a3c5fd466819": 2,
   "b3829eeb7264": 5,
   "f013bdf1bdd1": 2,
   "0075ea654eaf": 4,
+  "68d803950052": 4,
   "a5882ec55718": 3,
-  "c5e6cceb7dee": 2,
   "b274b842f9fe": 2,
+  "ac18ac4bad2a": 2,
   "06e0033e54ac": 2,
+  "981b7395ef05": 3,
   "9770fd46810d": 3,
   "001d296d06f9": 2,
   "3ba184916126": 2,
-  "1d4f04d11bcf": 2,
   "4dcbd7923080": 2,
   "923193411f69": 2,
   "ee9579932851": 2,
@@ -136,6 +131,7 @@
   "f3bdfbaa2fb6": 3,
   "fd1e28de79ad": 2,
   "fab70b60de16": 2,
+  "c5e6cceb7dee": 2,
   "7613080e8acf": 2,
   "d0334b5c01a6": 2,
   "86cfb36460e1": 2,
@@ -154,8 +150,10 @@
   "ac8abe11a0be": 2,
   "d04c7795b27a": 3,
   "a1f728e0e929": 2,
+  "d1dd9641a627": 2,
   "a1600e521eb2": 4,
   "a6ad63369512": 2,
+  "7b23664b21d0": 2,
   "baa54e9dc0a7": 2,
   "308d0ea31e64": 2,
   "7252adb75f94": 3,
@@ -170,79 +168,49 @@
   "d415c1d9c81a": 2,
   "a8a819eb8d14": 2,
   "6d8f08b2ba13": 2,
-  "a234e9cc49da": 4,
+  "a7db7791c403": 5,
   "6b6a77739059": 2,
   "feb96bf5ca30": 2,
   "d24c147450e5": 2,
+  "a81fdff0490a": 3,
   "4d46ab60de8e": 3,
-  "a7db7791c403": 4,
   "7ce190f065e6": 5,
   "f5fe619a9600": 2,
-  "53ad5fbc3891": 4,
   "4528873fdc55": 3,
   "6dc36b457883": 2,
-  "08396ab7e057": 2,
   "eeb5fa98ffd0": 2,
+  "6a74022e2ace": 3,
   "6506dba77587": 2,
   "3b8152b6d050": 2,
   "fa069bf4401a": 2,
-  "e8a1c1a0549f": 2,
   "0bbbcabe1124": 2,
+  "e8a1c1a0549f": 2,
   "65e89803b868": 2,
   "ab185366e515": 2,
-  "4f7ef29d1c7a": 3,
   "7ff5861b93f1": 2,
+  "4f7ef29d1c7a": 3,
   "e9af14893437": 2,
-  "981b7395ef05": 2,
   "dda26b447ea8": 2,
   "4e1dddd7cbe7": 2,
   "16e3ea27551b": 2,
   "43c71e996700": 3,
   "d377907a2aaa": 2,
   "9fabcf830cf2": 3,
-  "bce114d1e655": 2,
   "c5cfc5d9c78b": 2,
+  "bce114d1e655": 2,
+  "53ad5fbc3891": 3,
   "ad64841fe0c6": 2,
   "0196bfa89710": 2,
   "41be460bebec": 2,
-  "ce5af1ce2944": 3,
   "b27f75e4c8b2": 2,
   "228f0b99fb25": 2,
+  "ce5af1ce2944": 2,
   "6378d5e57975": 2,
   "3a5d61608e50": 2,
   "2614bbfcf0c6": 2,
   "d00c840eccfd": 2
  },
  "posted": {
-  "vt:fc6f3cc28b8f": {
-   "at": 1797409294.5870144,
-   "toks": [
-    "khan",
-    "king",
-    "maker",
-    "play",
-    "shahrukh"
-   ],
-   "score": 6.03
-  },
-  "vt:7244d29a02f7": {
-   "at": 1797409294.5870144,
-   "toks": [
-    "crore",
-    "csk",
-    "goe",
-    "he",
-    "inr",
-    "ipl",
-    "join",
-    "nathan",
-    "nitish",
-    "rana",
-    "smith",
-    "tata"
-   ],
-   "score": 5.62
-  },
   "vt:7c13da5ba135": {
    "at": 1797409595.4907293,
    "toks": [
@@ -10777,6 +10745,23 @@
     "ভারতীয়"
    ],
    "score": 6.06
+  },
+  "vt:a3a4e0f44ef5": {
+   "at": 1797582242.2197397,
+   "toks": [
+    "christma",
+    "city",
+    "ding",
+    "dong",
+    "edict",
+    "high",
+    "merrily",
+    "music",
+    "not",
+    "so",
+    "spanish"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -10813,23 +10798,6 @@
   ]
  },
  "us_posted": {
-  "us:0c77d2789819": {
-   "at": 1797409294.5870144,
-   "toks": [
-    "abducted",
-    "abduction",
-    "alert",
-    "amber",
-    "boy",
-    "car",
-    "child",
-    "doordash",
-    "philadelphia",
-    "stolen",
-    "west"
-   ],
-   "score": 6.32
-  },
   "us:ae508ea6a111": {
    "at": 1797416195.5481803,
    "toks": [
