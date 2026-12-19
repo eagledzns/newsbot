@@ -77,41 +77,41 @@
   }
  },
  "coverage": {
+  "27a76fd551c5": 4,
+  "dcf2e9ada69e": 7,
   "1ec4f5a78bf9": 5,
-  "05a3004a9f09": 6,
-  "27a76fd551c5": 3,
+  "79dfaba0f03e": 4,
+  "08cd08cda9b4": 2,
   "6cd4f9bc3a6d": 5,
   "a96718e9284d": 2,
+  "03995823c1eb": 3,
   "181c4a61cc8e": 2,
   "5e0621b1bed4": 3,
   "76590e38b9fe": 3,
   "37bc4f4e4475": 2,
-  "79dfaba0f03e": 3,
+  "e97455d8c148": 2,
   "90036e4dbebf": 2,
   "a3164b2e9a67": 2,
   "a779a0e02fe6": 2,
   "3b38a6cae4e7": 2,
+  "766c0300542f": 2,
   "36b29cb2b440": 5,
   "7ac7438af752": 3,
   "5a3ec2728f4b": 3,
-  "38efbb5e9200": 3,
   "f3e74965f38e": 2,
-  "03995823c1eb": 2,
-  "0e6d909c43ae": 3,
   "73eb58ac1b06": 2,
   "67e4d0e15a70": 3,
   "c71829ed224d": 7,
   "c1f6d72d8822": 2,
   "a399dac2b6ac": 2,
-  "213daa00478a": 2,
   "f4bcb4e76ef4": 2,
+  "75043e4f4db2": 2,
   "05d3690d2949": 3,
-  "b31406b71b47": 5,
   "621eef38066c": 2,
   "8dcd78ae8bd8": 5,
+  "045eb3ec8360": 6,
   "b84777dd4456": 2,
   "ef08970e3474": 4,
-  "045eb3ec8360": 6,
   "3c7d6c41b228": 2,
   "fc1ba4409f54": 4,
   "078fd19d426e": 2,
@@ -122,16 +122,16 @@
   "714ac7ba1aba": 3,
   "df210199269d": 3,
   "648f13ead1d2": 2,
-  "49c93d3c32c7": 3,
+  "b31406b71b47": 4,
   "233bf064320d": 4,
+  "49c93d3c32c7": 3,
   "cb0831f4ddce": 5,
   "c1f76a5386b5": 2,
   "68d803950052": 3,
-  "3b01aae8781a": 2,
   "f2cf88e41669": 3,
-  "1493a65efc04": 2,
+  "3b01aae8781a": 2,
   "469655d2e42d": 2,
-  "ca40af42cf8b": 2,
+  "1493a65efc04": 2,
   "70c65f1f10c4": 2,
   "4a188450f751": 2,
   "dc63ab50fb85": 2,
@@ -143,55 +143,37 @@
   "dde3d40120a2": 2,
   "7c4bcf1aa3f6": 2,
   "8530c1c84be4": 2,
-  "4e6c49410507": 3,
   "81df02b702c4": 2,
-  "84c5ae81fe83": 2,
   "ba0ac18311c7": 2,
   "48b980cfc919": 2,
   "36d36b7ef10b": 2,
   "6072c3aac05f": 2,
+  "938f28f56d3d": 2,
   "b59e446fcfd7": 2,
-  "8dc0c4d0cd42": 2,
   "4246f85a379c": 2,
   "a8eb0d273789": 2,
   "ccc5685bcf47": 2,
   "d04c7795b27a": 2,
   "4803634f0cdf": 2,
+  "0e6d909c43ae": 2,
   "80b0b1e4d3b7": 2,
   "354723010efe": 3,
   "bef3017c108a": 2,
   "a3ea5a82a5a9": 2,
   "3df7094d9dd8": 2,
   "4401332323aa": 2,
-  "6f0dcbdccbcd": 2,
   "9ff1294dda12": 2,
+  "6f0dcbdccbcd": 2,
   "ba0dade27794": 2,
   "2f747015c791": 2,
-  "9345092ed512": 2,
+  "4c3d1661a202": 2,
   "4dcbd7923080": 2,
-  "dc721b4caf9f": 2,
   "72176be725fa": 2,
   "ac6ac8a5f6f1": 2,
-  "42715844f0db": 2,
   "ba3b08c622b0": 2,
   "a7e76330e8bf": 2
  },
  "posted": {
-  "vt:b413d1de7bf1": {
-   "at": 1797477733.7567039,
-   "toks": [
-    "aaron",
-    "actively",
-    "engaged",
-    "gordon",
-    "nugget",
-    "source",
-    "surrounding",
-    "talk",
-    "trade"
-   ],
-   "score": 5.62
-  },
   "vt:92e0416d7b5c": {
    "at": 1797478034.0161846,
    "toks": [
@@ -10003,6 +9985,38 @@
     "সহযোগিতা"
    ],
    "score": 6.03
+  },
+  "vt:825693fcc6e1": {
+   "at": 1797650775.8447504,
+   "toks": [
+    "'avengers'",
+    "'dune'",
+    "brand",
+    "day",
+    "dunesday",
+    "guide",
+    "movie",
+    "primer",
+    "spiderman",
+    "your"
+   ],
+   "score": 6.32
+  },
+  "vt:ad12038ed50a": {
+   "at": 1797650775.8447504,
+   "toks": [
+    "dickert",
+    "entz",
+    "forest",
+    "hunt",
+    "jake",
+    "matt",
+    "replacement",
+    "stand",
+    "wake",
+    "where"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -10032,25 +10046,6 @@
   ]
  },
  "us_posted": {
-  "us:5e0127a13694": {
-   "at": 1797477733.7567039,
-   "toks": [
-    "as",
-    "avenger",
-    "g20",
-    "get",
-    "kissing",
-    "leader",
-    "mcu",
-    "recap",
-    "sleep",
-    "summit",
-    "through",
-    "trump",
-    "world"
-   ],
-   "score": 7.83
-  },
   "us:9f4427ad5d46": {
    "at": 1797478034.0161846,
    "toks": [
@@ -11467,6 +11462,22 @@
     "veto"
    ],
    "score": 8.33
+  },
+  "us:825693fcc6e1": {
+   "at": 1797650775.8447504,
+   "toks": [
+    "'avengers'",
+    "'dune'",
+    "brand",
+    "day",
+    "dunesday",
+    "guide",
+    "movie",
+    "primer",
+    "spiderman",
+    "your"
+   ],
+   "score": 6.32
   }
  }
 }
