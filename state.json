@@ -67,20 +67,19 @@
   }
  },
  "coverage": {
-  "559bb6b0fb5c": 6,
-  "c82686db9eb3": 5,
-  "43de2cebe309": 8,
-  "ce1366be338a": 3,
+  "43de2cebe309": 9,
+  "9d7b289fe444": 5,
+  "559bb6b0fb5c": 2,
   "a779a0e02fe6": 3,
   "ff81cb8ca7b3": 3,
-  "3398dfb24e7c": 3,
+  "c82686db9eb3": 5,
   "2c9a37f38df7": 5,
   "65e44cd16268": 2,
   "563dd7091ceb": 3,
   "48244e2cf7df": 5,
   "6188b0c0fe72": 2,
   "05a3004a9f09": 3,
-  "5c5a7868b3b0": 3,
+  "03b560f01fdd": 3,
   "4717b4c2c9f4": 5,
   "e3e5b3302233": 2,
   "05535622722e": 3,
@@ -88,13 +87,18 @@
   "8619b636b308": 2,
   "e1333e5d271c": 2,
   "d2a992a6db5a": 3,
-  "037ff8d232f6": 2,
+  "161526f5b57f": 3,
   "f8650a7699ba": 3,
+  "037ff8d232f6": 2,
   "68ac3b15874b": 3,
   "6df5f12db08f": 2,
+  "ce1366be338a": 2,
+  "11b61a8fc281": 2,
   "702913477084": 2,
+  "5c5a7868b3b0": 2,
   "16c6d990c204": 2,
   "721295f74b3b": 3,
+  "3398dfb24e7c": 3,
   "de155be15415": 2,
   "a7f5d48ad965": 3,
   "f29696d0b5a3": 2,
@@ -102,10 +106,10 @@
   "9546ee93fea5": 4,
   "6691a0f98b2f": 2,
   "81929598c6b0": 2,
+  "f2dca565d634": 2,
   "f758e992c850": 2,
   "47d4621cc41b": 2,
   "8a1ed242ccde": 2,
-  "008cd029a8b1": 2,
   "55f7068b5174": 2,
   "6cbc363d2032": 2,
   "717de8f16060": 6,
@@ -121,11 +125,11 @@
   "35428a1840c6": 2,
   "b9eec9aaba67": 2,
   "817247180fe4": 2,
-  "161526f5b57f": 2,
   "327179d24e47": 2,
   "a17185b935ae": 2,
   "2d62fe55daf7": 2,
   "9896e4d2033c": 2,
+  "c154d0fcc20d": 2,
   "63c4b195a3ff": 2,
   "e3c69c832ca5": 2,
   "9fcc337d0f9a": 2,
@@ -135,22 +139,21 @@
   "a62b1f125938": 2,
   "c88129230de7": 2,
   "610dd5d56593": 2,
-  "784a11495107": 2,
-  "acc3f3af4381": 4,
+  "b26689f7fcbd": 2,
   "409aef76b018": 2,
   "b0ec9d0380d3": 3,
-  "7154592ba7d1": 3,
   "0c2cdc7f7f89": 2,
-  "1ec4f5a78bf9": 3,
   "d3c8d8ff8fa0": 2,
   "53775edfb5ee": 2,
+  "acc3f3af4381": 3,
   "72f605ba17d5": 2,
-  "cb4536131031": 2,
   "f2e687f8a9cf": 2,
+  "75e71e202620": 2,
   "04b57c875c8c": 2,
   "f994d14dfdaf": 3,
   "c088d6a714bc": 2,
   "beb4a008b5fd": 2,
+  "1ec4f5a78bf9": 2,
   "58fe7e01ea94": 2,
   "9bd69894b447": 2,
   "81f58e391a00": 2,
@@ -161,61 +164,24 @@
   "04f62eed42e4": 2,
   "abccd9043070": 2,
   "d3a9681f0012": 2,
-  "95df953d4e41": 2,
   "76f25d3e836c": 2,
   "18ed2468bb34": 2,
   "21597f07306f": 2,
-  "dc4dcc664f5d": 2,
   "4eabbc876046": 2,
-  "e38130d146d9": 2,
+  "dc4dcc664f5d": 2,
+  "a8f2670549a4": 2,
   "7948971fbd84": 2,
   "04427d4989d6": 2,
-  "d0bd293ea943": 2,
-  "37742ee4badc": 2,
   "f2cb98a81a7f": 2,
   "5a22b8eca909": 2,
   "a5fc28703272": 2,
   "5e787b334dda": 2,
   "d8ba0d328523": 2,
+  "f62122b6a329": 2,
   "b84777dd4456": 2,
   "bdffd0afb4ab": 2
  },
  "posted": {
-  "vt:1e0467009cad": {
-   "at": 1797535382.0534842,
-   "toks": [
-    "avila",
-    "lineup",
-    "madrid",
-    "new",
-    "prediction",
-    "preview",
-    "real",
-    "team",
-    "vs",
-    "ávila"
-   ],
-   "score": 5.62
-  },
-  "vt:623a5ebc6bd9": {
-   "at": 1797535382.0534842,
-   "toks": [
-    "'dunesday'",
-    "against",
-    "amc",
-    "anticipated",
-    "bro",
-    "disney",
-    "highly",
-    "hollywood",
-    "opening",
-    "pit",
-    "theatre",
-    "warner",
-    "weekend"
-   ],
-   "score": 5.62
-  },
   "ffb193c1de79": {
    "at": 1797535677.276276,
    "toks": [
@@ -10450,6 +10416,47 @@
     "çekiliyor"
    ],
    "score": 5.62
+  },
+  "vt:a6019ed8a54b": {
+   "at": 1797708437.5333416,
+   "toks": [
+    "barcelona",
+    "cómo",
+    "el",
+    "en",
+    "es",
+    "hora",
+    "online",
+    "partido",
+    "qué",
+    "real",
+    "sociedad",
+    "streaming",
+    "tv",
+    "verlo",
+    "vs"
+   ],
+   "score": 6.32
+  },
+  "vt:aa5632746c60": {
+   "at": 1797708437.5333416,
+   "toks": [
+    "circu",
+    "come",
+    "dancing",
+    "family",
+    "finalist",
+    "life",
+    "los",
+    "off",
+    "screen",
+    "stoecker",
+    "strictly",
+    "tabby",
+    "tragic",
+    "training"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -10479,24 +10486,6 @@
   ]
  },
  "us_posted": {
-  "us:a200593ba8ef": {
-   "at": 1797535382.0534842,
-   "toks": [
-    "all",
-    "britt",
-    "done",
-    "honor",
-    "katie",
-    "senate",
-    "thank",
-    "time",
-    "tommy",
-    "tuberville",
-    "ve",
-    "you"
-   ],
-   "score": 6.03
-  },
   "us:1e0467009cad": {
    "at": 1797535977.1738622,
    "toks": [
@@ -11897,6 +11886,27 @@
     "verde"
    ],
    "score": 6.59
+  },
+  "us:a6019ed8a54b": {
+   "at": 1797708437.5333416,
+   "toks": [
+    "barcelona",
+    "cómo",
+    "el",
+    "en",
+    "es",
+    "hora",
+    "online",
+    "partido",
+    "qué",
+    "real",
+    "sociedad",
+    "streaming",
+    "tv",
+    "verlo",
+    "vs"
+   ],
+   "score": 6.32
   }
  }
 }
