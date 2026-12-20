@@ -78,9 +78,10 @@
   "aa407161f4a2": 3,
   "c82686db9eb3": 5,
   "f985c56aae39": 2,
-  "9d7b289fe444": 6,
+  "766c0300542f": 2,
   "adbceffe1826": 2,
   "0ea7782badeb": 2,
+  "9d7b289fe444": 5,
   "948d6b8c90e8": 2,
   "8fa0d5fd5c29": 3,
   "48244e2cf7df": 3,
@@ -95,44 +96,43 @@
   "81929598c6b0": 2,
   "7460ff9c2bf9": 2,
   "01bf813ab6ed": 2,
-  "1709690e0908": 2,
   "110e2ae2109e": 2,
   "3dddd49aa65d": 2,
   "c088d6a714bc": 2,
   "7e92e9ed5c2b": 2,
   "caacac3d309e": 2,
-  "4717b4c2c9f4": 5,
   "51e73cae5d7f": 2,
   "7ccb7d0962fd": 4,
   "51a82e01c175": 2,
-  "161526f5b57f": 3,
   "f7bc5d10f1b8": 2,
   "05535622722e": 3,
-  "120759264cc1": 2,
   "409aef76b018": 3,
+  "4717b4c2c9f4": 4,
+  "161526f5b57f": 3,
   "0ed50e7d9a74": 3,
-  "8292ab7c4bd7": 3,
   "ec480050cffe": 2,
+  "8292ab7c4bd7": 3,
   "9f8e833d5543": 2,
   "16c6d990c204": 2,
   "bc3668b94091": 2,
   "784a11495107": 2,
   "4fce073071ce": 2,
-  "2762109c5cdc": 2,
   "1ceb9c896bdc": 2,
+  "2762109c5cdc": 2,
+  "d2a992a6db5a": 2,
   "04427d4989d6": 2,
   "8a1ed242ccde": 2,
-  "d2a992a6db5a": 2,
-  "6cbc363d2032": 2,
   "238d5398d913": 2,
+  "6cbc363d2032": 2,
   "007020489d76": 3,
-  "9896e4d2033c": 3,
   "0ce25ae0bb6d": 2,
+  "9896e4d2033c": 3,
   "57fd97e3804d": 2,
-  "9a9118e756e8": 2,
   "04f62eed42e4": 2,
+  "9a9118e756e8": 2,
   "14a6051bc9b0": 2,
   "2f2527fd1875": 2,
+  "d3a9681f0012": 2,
   "fca6e29d6dc9": 2,
   "15c18a24edf6": 2,
   "cbd71f9f79d0": 2,
@@ -156,42 +156,6 @@
   "02c78a52733f": 2
  },
  "posted": {
-  "923193411f69": {
-   "at": 1797566925.4828787,
-   "toks": [
-    "ahead",
-    "besieged",
-    "christian",
-    "christma",
-    "crisi",
-    "during",
-    "gaza",
-    "highlight",
-    "humanitarian",
-    "jerusalem",
-    "latin",
-    "patriarch",
-    "visit"
-   ],
-   "score": 5.6
-  },
-  "vt:f8091a70948c": {
-   "at": 1797566925.4828787,
-   "toks": [
-    "audience",
-    "dar",
-    "drama",
-    "echoe",
-    "international",
-    "making",
-    "nijaat",
-    "or",
-    "pakistani",
-    "validation",
-    "we"
-   ],
-   "score": 5.62
-  },
   "vt:1e86fda74cc8": {
    "at": 1797567225.19443,
    "toks": [
@@ -10884,6 +10848,27 @@
     "মুক্তি"
    ],
    "score": 6.05
+  },
+  "vt:cf45dd625f86": {
+   "at": 1797739953.48116,
+   "toks": [
+    "be",
+    "bear",
+    "clinched",
+    "could",
+    "division",
+    "four",
+    "happen",
+    "if",
+    "left",
+    "lose",
+    "three",
+    "title",
+    "today",
+    "week",
+    "what"
+   ],
+   "score": 6.59
   }
  },
  "wiki": {
@@ -12383,6 +12368,27 @@
     "summary"
    ],
    "score": 6.03
+  },
+  "us:cf45dd625f86": {
+   "at": 1797739953.48116,
+   "toks": [
+    "be",
+    "bear",
+    "clinched",
+    "could",
+    "division",
+    "four",
+    "happen",
+    "if",
+    "left",
+    "lose",
+    "three",
+    "title",
+    "today",
+    "week",
+    "what"
+   ],
+   "score": 6.59
   }
  }
 }
