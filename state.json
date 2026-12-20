@@ -52,19 +52,20 @@
   }
  },
  "coverage": {
-  "3055603c586e": 5,
+  "3055603c586e": 6,
+  "f2be0c132af9": 4,
   "bf72e04620de": 8,
   "a9fe7014f1bb": 3,
   "caf7edde6f8d": 3,
   "d9fe8cef57b8": 2,
   "41dddf37c827": 2,
   "389d95e03789": 3,
-  "3f6db2f79138": 6,
-  "f2be0c132af9": 3,
   "5cbc327a323b": 2,
+  "3f6db2f79138": 6,
   "bdd330edad3a": 6,
   "fb5cda9e2a81": 4,
   "964c6ea7af3b": 3,
+  "ba4c9a5cbdde": 5,
   "28e60b168b68": 3,
   "318a9ac0dd6b": 3,
   "5f23736aca0d": 3,
@@ -78,11 +79,10 @@
   "9117cade65ba": 3,
   "f54f654ce1fa": 3,
   "4f7ef29d1c7a": 2,
+  "e316667d023a": 4,
   "cfab9104628e": 3,
   "0ce25ae0bb6d": 3,
-  "e316667d023a": 4,
   "6d026f180c51": 3,
-  "ba4c9a5cbdde": 4,
   "99a8b2a48a28": 2,
   "3da232018052": 2,
   "1553a1d3c244": 2,
@@ -96,7 +96,6 @@
   "fef311d55cab": 3,
   "7cef8fdd0186": 4,
   "9a355a3fe332": 2,
-  "4fe659f7e7b0": 4,
   "75e404547cd9": 2,
   "04cd26ead4fd": 2,
   "95f9dcdeaa7e": 2,
@@ -104,7 +103,7 @@
   "71b295e46bba": 2,
   "d327c6772fa5": 2,
   "b6e450226e13": 3,
-  "8b7bf1276457": 2,
+  "4fe659f7e7b0": 3,
   "4409f0fbc85b": 2,
   "538f82f6fcb5": 2,
   "ef5a0f2b6bf7": 2,
@@ -124,6 +123,7 @@
   "67446e4f26a0": 2,
   "3fbd24dcad80": 2,
   "932379a03e39": 2,
+  "b6714c5e9b5b": 2,
   "3a4db926cc6c": 2,
   "baa54e9dc0a7": 2,
   "cb8d88df7bed": 3,
@@ -163,50 +163,12 @@
   "264f3c7c8e1d": 2,
   "110e2ae2109e": 2,
   "63b1a6198305": 2,
-  "91d1e38547cc": 2,
   "ec480050cffe": 2,
+  "91d1e38547cc": 2,
   "2762109c5cdc": 2,
   "ab3cc17be11d": 2
  },
  "posted": {
-  "vt:330a6c7aa394": {
-   "at": 1797615860.9210606,
-   "toks": [
-    "big",
-    "da",
-    "di",
-    "josh",
-    "ndtv",
-    "play",
-    "political",
-    "power",
-    "punjab",
-    "showdown",
-    "soch"
-   ],
-   "score": 6.37
-  },
-  "vt:661f79cd2e12": {
-   "at": 1797615860.9210606,
-   "toks": [
-    "archie",
-    "away",
-    "bring",
-    "end",
-    "gather",
-    "harry",
-    "lilibet",
-    "markle",
-    "meghan",
-    "mile",
-    "prince",
-    "royal",
-    "show",
-    "west",
-    "william"
-   ],
-   "score": 6.03
-  },
   "vt:5f434f1695f8": {
    "at": 1797616461.710746,
    "toks": [
@@ -11814,27 +11776,6 @@
   ]
  },
  "us_posted": {
-  "us:661f79cd2e12": {
-   "at": 1797615860.9210606,
-   "toks": [
-    "archie",
-    "away",
-    "bring",
-    "end",
-    "gather",
-    "harry",
-    "lilibet",
-    "markle",
-    "meghan",
-    "mile",
-    "prince",
-    "royal",
-    "show",
-    "west",
-    "william"
-   ],
-   "score": 6.03
-  },
   "us:03b6f44444cc": {
    "at": 1797616461.710746,
    "toks": [
