@@ -54,26 +54,25 @@
  "coverage": {
   "a9fe7014f1bb": 4,
   "3055603c586e": 5,
+  "6e6eaec83d75": 2,
   "bf72e04620de": 7,
   "5c74f08aa2d3": 7,
+  "3f6db2f79138": 6,
   "b3829eeb7264": 7,
-  "6e6eaec83d75": 2,
   "f2be0c132af9": 3,
   "d9fe8cef57b8": 2,
   "41dddf37c827": 2,
-  "5cbc327a323b": 2,
   "389d95e03789": 3,
-  "3f6db2f79138": 6,
+  "5cbc327a323b": 2,
   "287b0c2e75e2": 2,
+  "0fe98d0b4888": 5,
   "bdd330edad3a": 6,
   "fb5cda9e2a81": 4,
-  "964c6ea7af3b": 3,
   "ed9b63ed6ee3": 2,
   "50145375c538": 2,
   "3f5c2efe9599": 3,
   "318a9ac0dd6b": 3,
   "e56eff7db607": 2,
-  "0fe98d0b4888": 4,
   "1f589d962233": 2,
   "2a7daad8107a": 5,
   "4224a014f26b": 3,
@@ -87,17 +86,17 @@
   "cfab9104628e": 3,
   "6d026f180c51": 3,
   "99a8b2a48a28": 2,
-  "c071c5a87a59": 2,
   "3da232018052": 2,
   "1553a1d3c244": 2,
   "cff1c11be3c6": 2,
   "ced5a1fc55c4": 3,
+  "d7b05cfa0af3": 2,
   "95787af739a9": 4,
   "70fa29feb075": 2,
+  "afc448ab228b": 2,
   "9b609648301c": 2,
   "907182d6a289": 2,
   "64cb9d47e7d5": 2,
-  "6aaf5d9db80e": 2,
   "4409f0fbc85b": 3,
   "9a68ed54b082": 3,
   "acc3f3af4381": 2,
@@ -115,7 +114,7 @@
   "71b295e46bba": 2,
   "32942fae3c15": 4,
   "9e7cc2afa392": 2,
-  "d327c6772fa5": 2,
+  "c071c5a87a59": 2,
   "7fa54f3b0a54": 2,
   "2b1d818e56be": 5,
   "f9fa218058a3": 2,
@@ -131,9 +130,9 @@
   "cb8d88df7bed": 4,
   "0a393983461f": 2,
   "89ca133b4399": 2,
-  "67446e4f26a0": 2,
   "c364f0680301": 2,
   "3fbd24dcad80": 2,
+  "67446e4f26a0": 2,
   "b6714c5e9b5b": 2,
   "3a4db926cc6c": 2,
   "baa54e9dc0a7": 2,
@@ -146,7 +145,6 @@
   "2dd8876161ef": 2,
   "4b3aa8342357": 2,
   "4025d981142d": 2,
-  "6ca1d12109d8": 2,
   "31a89a37b7d3": 2,
   "d319895ef9b5": 2,
   "e24c5f68a913": 2,
@@ -157,7 +155,6 @@
   "0c58620f9648": 2,
   "c4c89830abd3": 3,
   "55bb2d0b6275": 2,
-  "037ff8d232f6": 2,
   "309142297e21": 2,
   "e6fbca544b97": 2,
   "e3c9ba0730e1": 2,
@@ -171,39 +168,6 @@
   "8c1a37a0678a": 2
  },
  "posted": {
-  "vt:14bbef7cce4f": {
-   "at": 1797620061.0773041,
-   "toks": [
-    "castellano",
-    "cleared",
-    "college",
-    "football",
-    "grant",
-    "judge",
-    "play",
-    "playoff",
-    "qb",
-    "tech",
-    "texa",
-    "thoma",
-    "through",
-    "tro"
-   ],
-   "score": 6.03
-  },
-  "vt:9cd4d9b04e95": {
-   "at": 1797620061.0773041,
-   "toks": [
-    "fener",
-    "fenerbahçe",
-    "kasımpaşa'yı",
-    "maçı",
-    "vefat",
-    "yıkan",
-    "öncesi"
-   ],
-   "score": 5.62
-  },
   "b6572622883f": {
    "at": 1797620677.79442,
    "toks": [
@@ -11892,6 +11856,45 @@
     "touch"
    ],
    "score": 6.03
+  },
+  "vt:5669a09210e6": {
+   "at": 1797793098.1080368,
+   "toks": [
+    "20th",
+    "34th",
+    "abu",
+    "allen",
+    "december",
+    "dhabi",
+    "final",
+    "finn",
+    "giant",
+    "gulf",
+    "international",
+    "knight",
+    "league",
+    "match",
+    "prediction",
+    "rider",
+    "t20",
+    "vs"
+   ],
+   "score": 6.5
+  },
+  "vt:780a9eb3509a": {
+   "at": 1797793098.1080368,
+   "toks": [
+    "bodrum",
+    "fatih",
+    "fk'yı",
+    "hedef",
+    "karagümrük",
+    "lig'e",
+    "süper",
+    "yılmaz",
+    "çıkarmak"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -11907,40 +11910,6 @@
   ]
  },
  "us_posted": {
-  "us:308aed4a80d9": {
-   "at": 1797620061.0773041,
-   "toks": [
-    "americafest",
-    "annual",
-    "erika",
-    "kirk",
-    "point",
-    "speak",
-    "turning",
-    "usa"
-   ],
-   "score": 7.66
-  },
-  "us:14bbef7cce4f": {
-   "at": 1797620061.0773041,
-   "toks": [
-    "castellano",
-    "cleared",
-    "college",
-    "football",
-    "grant",
-    "judge",
-    "play",
-    "playoff",
-    "qb",
-    "tech",
-    "texa",
-    "thoma",
-    "through",
-    "tro"
-   ],
-   "score": 6.03
-  },
   "us:f497106093e2": {
    "at": 1797622778.3940172,
    "toks": [
@@ -13597,6 +13566,22 @@
     "week"
    ],
    "score": 6.91
+  },
+  "us:7e3cab6f3a9c": {
+   "at": 1797793098.1080368,
+   "toks": [
+    "americafest",
+    "attendee",
+    "during",
+    "heckled",
+    "jd",
+    "point",
+    "speech",
+    "turning",
+    "usa",
+    "vance"
+   ],
+   "score": 7.88
   }
  }
 }
