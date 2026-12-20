@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/knf-hostage-crisis-border-dispute": {
-   "title": "Here’s What We Need to Know About the KNF and Border Dispute",
-   "desc": "KNF hostage crisis in Bandarban: an unverified video says three hostages are safe as talks stall and joint forces continue rescue operations.",
-   "ts": 1797498316
-  },
   "https://www.nutshelltoday.com/article/bihar-deputy-cm-ganga-water-bangladesh-treaty": {
    "title": "“It is not India's responsibility to provide water to Bangladesh”: Bihar’s Deputy Chief Minister",
    "desc": "Bihar Deputy CM Vijay Kumar Choudhary says India is not obliged to supply Ganga water to Bangladesh after the 1996 treaty’s expiry.",
@@ -59,17 +54,23 @@
    "title": "Us human savages",
    "desc": "An opinion on chaotic public conduct and why systems that promote discipline, as in Japan, remain lacking in our society.",
    "ts": 1797754562
+  },
+  "https://www.nutshelltoday.com/article/awami-league-lockdown-south-bangladesh-highway-clashes": {
+   "title": "2 Lockdowns in 3 Weeks: Banned Awami League Blocks, Burns and Cuts Off the South",
+   "desc": "Awami League supporters block the Dhaka-Barishal highway, leaving eight dead, over 100 injured and prompting a 135-platoon BGB deployment.",
+   "ts": 1797757524
   }
  },
  "coverage": {
   "43de2cebe309": 9,
-  "fe652e174645": 3,
   "3c45e8ec6c96": 6,
   "309142297e21": 3,
   "d2a992a6db5a": 3,
   "21558d8e4fa6": 4,
   "e3e5b3302233": 3,
+  "fe652e174645": 3,
   "972d78c2248e": 6,
+  "ced9ade56ddb": 2,
   "6eb7401af1a7": 2,
   "adf86fc2fad0": 3,
   "8c50bd18b1ee": 2,
@@ -85,13 +86,10 @@
   "7cef8fdd0186": 2,
   "3157967c10cc": 2,
   "5c74f08aa2d3": 2,
-  "edde29ccc8e1": 2,
   "d21ca4d74648": 2,
   "d62757222b4d": 2,
   "31f3bc87e125": 2,
-  "8dd7df5852bc": 2,
   "0ef1032abe47": 2,
-  "48dfd899adaf": 2,
   "e56eff7db607": 2,
   "7543269e13d1": 2,
   "b2a44183618e": 2,
@@ -99,13 +97,12 @@
   "de44d5e0a7ce": 3,
   "c088d6a714bc": 4,
   "766c0300542f": 2,
-  "9fecc1e14b40": 2,
-  "e7c0dcb1c845": 2,
   "67e7963d4bc0": 2,
+  "e7c0dcb1c845": 2,
+  "9fecc1e14b40": 2,
   "13d0737a2311": 3,
   "55bb2d0b6275": 2,
   "e4e9e3ddf16a": 2,
-  "3e9f796bff9e": 2,
   "140a7fd872a1": 3,
   "037ff8d232f6": 2,
   "e6fbca544b97": 2,
@@ -113,7 +110,6 @@
   "e3c9ba0730e1": 2,
   "9922ef44d709": 2,
   "ac8dde0be76b": 2,
-  "2006628d3470": 2,
   "adbceffe1826": 2,
   "ff35c7092554": 3,
   "948d6b8c90e8": 2,
@@ -123,30 +119,29 @@
   "7e92e9ed5c2b": 2,
   "f8650a7699ba": 3,
   "4578a9dc924a": 2,
-  "ec5ba09ad4bf": 4,
   "3398dfb24e7c": 2,
-  "6fbc8cd868af": 2,
+  "ec5ba09ad4bf": 4,
   "95a19f540b7e": 2,
+  "6fbc8cd868af": 2,
   "7460ff9c2bf9": 2,
-  "01bf813ab6ed": 2,
   "4717b4c2c9f4": 2,
+  "01bf813ab6ed": 2,
   "264f3c7c8e1d": 2,
-  "d8d2adcfa682": 2,
   "110e2ae2109e": 2,
   "784a11495107": 2,
   "f7bc5d10f1b8": 2,
   "e4b32dccbdc0": 3,
-  "6245d3523aac": 2,
   "ec480050cffe": 2,
   "9f8e833d5543": 2,
   "16c6d990c204": 2,
   "bc3668b94091": 2,
   "1ceb9c896bdc": 2,
   "4fce073071ce": 2,
+  "2762109c5cdc": 2,
   "8a1ed242ccde": 2,
   "6cbc363d2032": 2,
+  "a62b1f125938": 3,
   "4eef823d7684": 2,
-  "e33ccbc5c128": 2,
   "9896e4d2033c": 2,
   "9cec74c0db82": 3,
   "51a82e01c175": 2,
@@ -163,45 +158,6 @@
   "400b4cdf636c": 2
  },
  "posted": {
-  "vt:1f10fec49e18": {
-   "at": 1797584642.309564,
-   "toks": [
-    "'russia",
-    "he",
-    "peace",
-    "president",
-    "side'",
-    "taking",
-    "that",
-    "trump",
-    "ukraine",
-    "us",
-    "volodymyr",
-    "want",
-    "zelenskyy"
-   ],
-   "score": 6.32
-  },
-  "vt:284db1c2cfe2": {
-   "at": 1797584642.309564,
-   "toks": [
-    "aimed",
-    "children",
-    "convicted",
-    "could",
-    "despite",
-    "get",
-    "jade",
-    "kid",
-    "law",
-    "live",
-    "protecting",
-    "rapist",
-    "say",
-    "their"
-   ],
-   "score": 5.62
-  },
   "vt:7dc58a269524": {
    "at": 1797585241.8840723,
    "toks": [
@@ -11367,6 +11323,61 @@
     "স্বরাষ্ট্রমন্ত্রী"
    ],
    "score": 6.1
+  },
+  "c3dbd163fc68": {
+   "at": 1797757666.310278,
+   "toks": [
+    "bank",
+    "closure",
+    "jamuna",
+    "new",
+    "padma",
+    "somoy",
+    "tv",
+    "অবশেষ",
+    "গ্রাহক",
+    "টাকা",
+    "পদ্মা",
+    "বন্ধ",
+    "ব্যাংক",
+    "যাচ্ছ",
+    "হত"
+   ],
+   "score": 5.75
+  },
+  "vt:e2709fabea3b": {
+   "at": 1797757666.310278,
+   "toks": [
+    "home",
+    "minister",
+    "উস্কানিতেই",
+    "গোপালগঞ্জ",
+    "পলাতক",
+    "মাদারীপুর",
+    "সহিংসতা",
+    "স্বরাষ্ট্রমন্ত্রী",
+    "হাসিনা"
+   ],
+   "score": 6.09
+  },
+  "vt:7bb955d53322": {
+   "at": 1797757666.310278,
+   "toks": [
+    "التحالف",
+    "السعودية",
+    "بطائرة",
+    "تتعرض",
+    "جدة",
+    "حوثية",
+    "خزين",
+    "شركة",
+    "غاز",
+    "في",
+    "للغاز",
+    "لهجوم",
+    "مسيرة"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
