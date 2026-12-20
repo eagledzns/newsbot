@@ -53,17 +53,18 @@
  },
  "coverage": {
   "3055603c586e": 4,
-  "f0db885023b1": 5,
   "a9fe7014f1bb": 4,
   "3607d62ec0ad": 8,
+  "f0db885023b1": 4,
   "f37643ecb69b": 3,
+  "d9fe8cef57b8": 3,
   "670a3401b61c": 5,
   "4e47b8baa63c": 6,
-  "d9fe8cef57b8": 3,
+  "5c74f08aa2d3": 6,
   "83ec0dfd94c9": 2,
   "e5677f660f18": 2,
-  "964c6ea7af3b": 3,
   "7cef8fdd0186": 4,
+  "ed9b63ed6ee3": 3,
   "4c0e32f120c8": 4,
   "8031ba6c4012": 4,
   "468f5261249e": 2,
@@ -72,10 +73,12 @@
   "64cb9d47e7d5": 3,
   "fb5cda9e2a81": 4,
   "f2cf88e41669": 3,
-  "caf7edde6f8d": 3,
   "5f23736aca0d": 3,
+  "caf7edde6f8d": 3,
   "389d95e03789": 3,
+  "5f9f06d73e6c": 3,
   "41dddf37c827": 2,
+  "2b058436d98d": 2,
   "f936189ec956": 2,
   "f0f57add02a1": 2,
   "be497d102b79": 2,
@@ -83,26 +86,26 @@
   "ad5e13e76bfe": 2,
   "f464f301d5ba": 2,
   "f82743194ed9": 2,
+  "ccd9649ba60c": 2,
   "46ccd0036067": 2,
-  "e6fbca544b97": 2,
-  "cb8d88df7bed": 4,
+  "964c6ea7af3b": 2,
   "ced5a1fc55c4": 3,
-  "5c74f08aa2d3": 7,
   "4fe659f7e7b0": 2,
   "bdd330edad3a": 5,
   "7ce190f065e6": 2,
   "4f7ef29d1c7a": 2,
-  "ed9b63ed6ee3": 2,
   "e3c9ba0730e1": 3,
   "eb2e568c248d": 3,
   "50145375c538": 2,
   "b2880b59a783": 3,
+  "f90b3e6ce798": 3,
   "025712d105ac": 3,
+  "bd4cc796ad98": 3,
   "05a3004a9f09": 2,
   "e56eff7db607": 2,
-  "1144ddb141a3": 3,
-  "081f31077464": 2,
+  "cb8d88df7bed": 4,
   "1a93b840c21c": 2,
+  "081f31077464": 2,
   "b3829eeb7264": 3,
   "02f8b62d3725": 2,
   "95787af739a9": 3,
@@ -113,7 +116,6 @@
   "1314ffea8788": 2,
   "f54f654ce1fa": 3,
   "ab43d8670134": 2,
-  "5f9f06d73e6c": 2,
   "adfc98513144": 2,
   "afdc9218542b": 2,
   "0c58620f9648": 3,
@@ -122,10 +124,10 @@
   "ba4c9a5cbdde": 3,
   "d7b05cfa0af3": 2,
   "70fa29feb075": 2,
-  "ad8f208e59b5": 2,
-  "3bed71dd57fd": 2,
   "6d026f180c51": 2,
+  "3bed71dd57fd": 2,
   "9a355a3fe332": 2,
+  "fef311d55cab": 4,
   "7e298e0cd896": 2,
   "acc3f3af4381": 2,
   "99b3c18f2d13": 2,
@@ -136,8 +138,6 @@
   "b6e450226e13": 3,
   "4409f0fbc85b": 2,
   "f2447319ab28": 3,
-  "fef311d55cab": 3,
-  "05d463e7955e": 2,
   "c68f74b15fec": 2,
   "338c18188b76": 2,
   "67446e4f26a0": 2,
@@ -161,24 +161,6 @@
   "d8d2adcfa682": 2
  },
  "posted": {
-  "vt:11452ebe57e1": {
-   "at": 1797634557.350992,
-   "toks": [
-    "11th",
-    "biggest",
-    "foe",
-    "give",
-    "hi",
-    "hour",
-    "last",
-    "laugh",
-    "lawsuit",
-    "republican",
-    "trump",
-    "veto"
-   ],
-   "score": 6.03
-  },
   "vt:16509b3d14b3": {
    "at": 1797635757.2035494,
    "toks": [
@@ -12390,6 +12372,26 @@
     "yard"
    ],
    "score": 5.62
+  },
+  "vt:b35340b44614": {
+   "at": 1797807512.9186769,
+   "toks": [
+    "caída",
+    "de",
+    "durante",
+    "en",
+    "fuerte",
+    "granizo",
+    "la",
+    "madrugada",
+    "norte",
+    "reportan",
+    "temporal",
+    "tormenta",
+    "zona",
+    "árbole"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12405,42 +12407,6 @@
   ]
  },
  "us_posted": {
-  "us:de19568d56e9": {
-   "at": 1797634557.350992,
-   "toks": [
-    "11th",
-    "biggest",
-    "epstein",
-    "foe",
-    "give",
-    "hi",
-    "hour",
-    "last",
-    "laugh",
-    "lawsuit",
-    "react",
-    "republican",
-    "trump",
-    "veto",
-    "young"
-   ],
-   "score": 8.66
-  },
-  "us:5cc8beda4486": {
-   "at": 1797634557.350992,
-   "toks": [
-    "actor",
-    "cause",
-    "chi",
-    "death",
-    "five",
-    "hawaii",
-    "mcbride",
-    "revealed",
-    "star"
-   ],
-   "score": 6.03
-  },
   "us:36c523dc633a": {
    "at": 1797636657.2752478,
    "toks": [
