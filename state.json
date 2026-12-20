@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/rahul-gandhi-modi-trump-trade-deal-row": {
-   "title": "Rahul Gandhi Questions Modi-Trump’s Trade Deal, BJP Calls Him a \"Perpetual Rudali\"",
-   "desc": "Rahul Gandhi questions India-US trade deal over farmers and $500bn purchases as BJP calls him a “perpetual Rudali” spreading misinformation.",
-   "ts": 1797504310
-  },
   "https://www.nutshelltoday.com/article/trump-g20-doral-golf-club-conflict": {
    "title": "Why Trump Chose his own Golf Club as the Venue for the G20 Summit",
    "desc": "Trump’s decision to host the G20 summit at his private Doral golf resort sparked ethics concerns over foreign delegations’ spending and conflicts of interest.",
@@ -63,33 +58,35 @@
  },
  "coverage": {
   "8927060f3edd": 9,
-  "e5c5e63cbf71": 6,
+  "fe175ab73e74": 5,
   "c9f482eecd64": 3,
   "80e95f337b77": 4,
   "3fbd24dcad80": 2,
   "ced9ade56ddb": 2,
+  "309142297e21": 3,
   "037ff8d232f6": 4,
   "d2a992a6db5a": 3,
+  "da46c5b24bca": 2,
   "70fa29feb075": 4,
-  "972d78c2248e": 6,
-  "309142297e21": 3,
+  "69273eb75f6f": 2,
   "2d1e1595cddf": 2,
   "7cef8fdd0186": 3,
   "b5241ed13ab9": 4,
-  "fe652e174645": 3,
   "13d0737a2311": 4,
   "c088d6a714bc": 4,
+  "fe652e174645": 3,
   "48dfd899adaf": 3,
   "225d6740e704": 6,
+  "b645ae29cd4e": 2,
   "3e9f796bff9e": 2,
+  "972d78c2248e": 6,
+  "6188b0c0fe72": 2,
   "736a738d1679": 3,
-  "e56eff7db607": 3,
   "2fb7f80954ad": 2,
   "dd39587488ab": 2,
   "aead43fb67bc": 2,
   "8c50bd18b1ee": 2,
-  "ec5ba09ad4bf": 5,
-  "d6476b14d8f6": 2,
+  "e56eff7db607": 3,
   "318a9ac0dd6b": 2,
   "2a7daad8107a": 3,
   "4f463c5e1b40": 2,
@@ -110,7 +107,9 @@
   "d62757222b4d": 2,
   "e52b4cc4148d": 2,
   "0ef1032abe47": 2,
+  "b2a44183618e": 2,
   "9fecc1e14b40": 2,
+  "fef311d55cab": 2,
   "766c0300542f": 2,
   "e7c0dcb1c845": 2,
   "67e7963d4bc0": 2,
@@ -118,8 +117,10 @@
   "e4e9e3ddf16a": 2,
   "140a7fd872a1": 3,
   "e6fbca544b97": 2,
+  "ac8dde0be76b": 2,
   "baeb39f3ac15": 2,
   "9922ef44d709": 2,
+  "b83dc762a72c": 2,
   "8451a8ea69f2": 2,
   "948d6b8c90e8": 2,
   "c071c5a87a59": 2,
@@ -131,14 +132,15 @@
   "161ac4166f18": 2,
   "4a1a2d66ab7e": 2,
   "3398dfb24e7c": 2,
-  "c569251171c3": 2,
   "95a19f540b7e": 2,
+  "c569251171c3": 2,
   "0632b41fa32e": 2,
   "01bf813ab6ed": 2,
   "adbceffe1826": 2,
+  "ec5ba09ad4bf": 4,
   "264f3c7c8e1d": 2,
   "110e2ae2109e": 2,
-  "3dddd49aa65d": 2,
+  "fb25ddd7a54f": 2,
   "784a11495107": 2,
   "f7bc5d10f1b8": 2,
   "c82686db9eb3": 3,
@@ -158,49 +160,11 @@
   "2d62fe55daf7": 2,
   "409aef76b018": 2,
   "83661cd0c599": 2,
-  "53775edfb5ee": 2,
   "238d5398d913": 2,
   "f2e687f8a9cf": 2,
   "7a5ae990f3ff": 2
  },
  "posted": {
-  "vt:a6c2d93f0635": {
-   "at": 1797590641.8869236,
-   "toks": [
-    "'don't",
-    "blunder",
-    "licence",
-    "me",
-    "plea",
-    "pleaded",
-    "prison'",
-    "prosecution",
-    "send",
-    "tv",
-    "woman"
-   ],
-   "score": 5.62
-  },
-  "vt:5f00708ad522": {
-   "at": 1797590641.8869236,
-   "toks": [
-    "anti",
-    "banking",
-    "bill",
-    "centre",
-    "doping",
-    "gst",
-    "law",
-    "line",
-    "overhaul",
-    "reform",
-    "session",
-    "six",
-    "up",
-    "winter"
-   ],
-   "score": 5.62
-  },
   "a27c0c38386d": {
    "at": 1797590942.1046917,
    "toks": [
@@ -11403,6 +11367,37 @@
     "पह",
     "मह",
     "रत"
+   ],
+   "score": 5.62
+  },
+  "vt:e966902e78df": {
+   "at": 1797763678.8449867,
+   "toks": [
+    "ahmed",
+    "jamunatv",
+    "salahuddin",
+    "কা",
+    "গুলি",
+    "জানা",
+    "নিহত",
+    "ময়নাতদন্ত",
+    "যাব",
+    "স্বরাষ্ট্রমন্ত্রী"
+   ],
+   "score": 6.16
+  },
+  "vt:06e623997932": {
+   "at": 1797763678.8449867,
+   "toks": [
+    "called",
+    "cried",
+    "her",
+    "month",
+    "sigourney",
+    "talentles",
+    "teacher",
+    "two",
+    "weaver"
    ],
    "score": 5.62
   }
