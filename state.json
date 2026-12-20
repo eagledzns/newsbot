@@ -68,66 +68,68 @@
  },
  "coverage": {
   "31164013b295": 8,
+  "19d695ec700d": 3,
   "57d762ebfc55": 2,
-  "3398dfb24e7c": 3,
   "adbceffe1826": 2,
   "161ac4166f18": 3,
   "9d7b289fe444": 6,
-  "19d695ec700d": 2,
+  "3398dfb24e7c": 3,
   "a779a0e02fe6": 3,
   "b5241ed13ab9": 2,
+  "81929598c6b0": 2,
   "7460ff9c2bf9": 2,
+  "b6aebcaec644": 3,
   "705fa505369f": 2,
   "3dddd49aa65d": 2,
-  "48244e2cf7df": 4,
   "e1000d1da590": 2,
   "c088d6a714bc": 2,
   "fd2a4125b9c9": 2,
   "aa407161f4a2": 2,
   "8aa848cfbdb1": 2,
-  "51e73cae5d7f": 3,
+  "c82686db9eb3": 5,
+  "48244e2cf7df": 4,
   "7e92e9ed5c2b": 2,
-  "7ccb7d0962fd": 4,
+  "caacac3d309e": 2,
   "2c9a37f38df7": 5,
   "a698918eee87": 2,
   "1f259c424521": 2,
-  "c82686db9eb3": 4,
-  "84679e572734": 3,
+  "51e73cae5d7f": 2,
+  "7ccb7d0962fd": 4,
   "4717b4c2c9f4": 5,
   "05535622722e": 3,
   "de155be15415": 3,
   "409aef76b018": 3,
   "e1333e5d271c": 2,
   "5307722fa1eb": 2,
-  "b6aebcaec644": 2,
   "161526f5b57f": 3,
+  "0ed50e7d9a74": 3,
   "ec480050cffe": 2,
   "9f8e833d5543": 2,
   "6df5f12db08f": 2,
-  "03b560f01fdd": 2,
-  "ef35b89fb6b0": 2,
   "16c6d990c204": 2,
+  "861ebe07d4cd": 2,
   "bc3668b94091": 2,
   "4fce073071ce": 2,
   "1ceb9c896bdc": 2,
-  "d2a992a6db5a": 2,
-  "81929598c6b0": 2,
   "f2dca565d634": 2,
   "04427d4989d6": 2,
   "8a1ed242ccde": 2,
-  "238d5398d913": 2,
+  "d2a992a6db5a": 2,
   "6cbc363d2032": 2,
+  "238d5398d913": 2,
+  "007020489d76": 3,
   "0ce25ae0bb6d": 2,
   "57fd97e3804d": 2,
-  "04f62eed42e4": 2,
   "9a9118e756e8": 2,
+  "04f62eed42e4": 2,
   "02c78a52733f": 3,
   "14a6051bc9b0": 2,
   "2f2527fd1875": 2,
   "f8650a7699ba": 2,
-  "d3a9681f0012": 2,
-  "15c18a24edf6": 2,
+  "717de8f16060": 4,
   "fca6e29d6dc9": 2,
+  "15c18a24edf6": 2,
+  "72f605ba17d5": 2,
   "cbd71f9f79d0": 2,
   "cb59e0cfd9c8": 2,
   "3da2072b904f": 2,
@@ -141,39 +143,19 @@
   "a62b1f125938": 2,
   "e3c69c832ca5": 2,
   "9fcc337d0f9a": 2,
-  "717de8f16060": 3,
   "c88129230de7": 2,
   "610dd5d56593": 2,
   "b0ec9d0380d3": 3,
   "53775edfb5ee": 2,
-  "72f605ba17d5": 2,
   "f2e687f8a9cf": 2,
   "c569251171c3": 2,
   "04b57c875c8c": 2,
-  "400b4cdf636c": 2,
   "9bd69894b447": 2,
   "8fa0d5fd5c29": 2,
-  "007020489d76": 3,
   "e38130d146d9": 2,
   "f2cb98a81a7f": 2
  },
  "posted": {
-  "vt:86f270a79a06": {
-   "at": 1797559395.246823,
-   "toks": [
-    "49er",
-    "against",
-    "allen",
-    "charger",
-    "expected",
-    "former",
-    "keenan",
-    "shine",
-    "team",
-    "vs"
-   ],
-   "score": 5.62
-  },
   "vt:d643f981d08b": {
    "at": 1797561225.7951307,
    "toks": [
@@ -10787,6 +10769,38 @@
     "vs"
    ],
    "score": 5.62
+  },
+  "vt:dc37d460f3a3": {
+   "at": 1797732452.7542763,
+   "toks": [
+    "ekattor",
+    "gopalganj",
+    "life",
+    "public",
+    "tv",
+    "গোপালগঞ্জ",
+    "জনজীবন",
+    "থমথম",
+    "পরিবেশ",
+    "স্বাভাবিক",
+    "হয়নি"
+   ],
+   "score": 6.1
+  },
+  "vt:1cad52e6beea": {
+   "at": 1797732452.7542763,
+   "toks": [
+    "bears'",
+    "ben",
+    "dj",
+    "johnson",
+    "leadership",
+    "moore",
+    "receiver",
+    "room",
+    "trade"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -10816,27 +10830,6 @@
   ]
  },
  "us_posted": {
-  "us:d34ea729da6b": {
-   "at": 1797559395.246823,
-   "toks": [
-    "acusan",
-    "aduana",
-    "agente",
-    "agresión",
-    "control",
-    "dalla",
-    "de",
-    "del",
-    "en",
-    "ice",
-    "inmigración",
-    "migrante",
-    "por",
-    "salvadoreño",
-    "servicio"
-   ],
-   "score": 6.03
-  },
   "us:e9eca4d1440b": {
    "at": 1797559995.7462564,
    "toks": [
@@ -12324,6 +12317,21 @@
     "world"
    ],
    "score": 6.65
+  },
+  "us:1cad52e6beea": {
+   "at": 1797732452.7542763,
+   "toks": [
+    "bears'",
+    "ben",
+    "dj",
+    "johnson",
+    "leadership",
+    "moore",
+    "receiver",
+    "room",
+    "trade"
+   ],
+   "score": 6.03
   }
  }
 }
