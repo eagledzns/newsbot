@@ -60,18 +60,17 @@
   "41dddf37c827": 2,
   "389d95e03789": 3,
   "3f6db2f79138": 6,
-  "5cbc327a323b": 2,
   "f2be0c132af9": 3,
+  "5cbc327a323b": 2,
   "bdd330edad3a": 6,
   "fb5cda9e2a81": 4,
-  "ba4c9a5cbdde": 5,
-  "2a7daad8107a": 5,
+  "964c6ea7af3b": 3,
   "28e60b168b68": 3,
   "318a9ac0dd6b": 3,
-  "0ce25ae0bb6d": 3,
   "5f23736aca0d": 3,
   "b3829eeb7264": 3,
   "5c74f08aa2d3": 7,
+  "2a7daad8107a": 5,
   "f37643ecb69b": 2,
   "6eb7401af1a7": 2,
   "8e82bf0641c3": 2,
@@ -79,12 +78,15 @@
   "9117cade65ba": 3,
   "f54f654ce1fa": 3,
   "4f7ef29d1c7a": 2,
-  "e316667d023a": 4,
   "cfab9104628e": 3,
+  "0ce25ae0bb6d": 3,
+  "e316667d023a": 4,
   "6d026f180c51": 3,
+  "ba4c9a5cbdde": 4,
   "99a8b2a48a28": 2,
   "3da232018052": 2,
   "1553a1d3c244": 2,
+  "cff1c11be3c6": 2,
   "ced5a1fc55c4": 3,
   "70fa29feb075": 2,
   "4d563566e65f": 5,
@@ -95,11 +97,10 @@
   "7cef8fdd0186": 4,
   "9a355a3fe332": 2,
   "4fe659f7e7b0": 4,
-  "336ec21edf28": 2,
   "75e404547cd9": 2,
   "04cd26ead4fd": 2,
-  "a8b211b9c60e": 2,
   "95f9dcdeaa7e": 2,
+  "a8b211b9c60e": 2,
   "71b295e46bba": 2,
   "d327c6772fa5": 2,
   "b6e450226e13": 3,
@@ -162,30 +163,12 @@
   "264f3c7c8e1d": 2,
   "110e2ae2109e": 2,
   "63b1a6198305": 2,
-  "ec480050cffe": 2,
   "91d1e38547cc": 2,
+  "ec480050cffe": 2,
   "2762109c5cdc": 2,
   "ab3cc17be11d": 2
  },
  "posted": {
-  "vt:755381dc7bf4": {
-   "at": 1797615561.3269603,
-   "toks": [
-    "acces",
-    "allege",
-    "clearance",
-    "fed",
-    "government",
-    "massive",
-    "pay",
-    "play",
-    "scheme",
-    "secret",
-    "security",
-    "sold"
-   ],
-   "score": 6.91
-  },
   "vt:330a6c7aa394": {
    "at": 1797615860.9210606,
    "toks": [
@@ -11780,6 +11763,42 @@
     "üzeri"
    ],
    "score": 5.62
+  },
+  "vt:4e8eb9beff10": {
+   "at": 1797788598.3335547,
+   "toks": [
+    "adam",
+    "amid",
+    "buccaneer",
+    "bucky",
+    "facilitie",
+    "irving",
+    "retirement",
+    "returned",
+    "schefter",
+    "speculation"
+   ],
+   "score": 6.03
+  },
+  "vt:8d7ad72a30ea": {
+   "at": 1797788598.3335547,
+   "toks": [
+    "commitment",
+    "figure",
+    "first",
+    "gen",
+    "marriage",
+    "not",
+    "out",
+    "shetty",
+    "shilpa",
+    "stay",
+    "they",
+    "toge",
+    "want",
+    "whether"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -11795,24 +11814,6 @@
   ]
  },
  "us_posted": {
-  "us:755381dc7bf4": {
-   "at": 1797615561.3269603,
-   "toks": [
-    "acces",
-    "allege",
-    "clearance",
-    "fed",
-    "government",
-    "massive",
-    "pay",
-    "play",
-    "scheme",
-    "secret",
-    "security",
-    "sold"
-   ],
-   "score": 6.91
-  },
   "us:661f79cd2e12": {
    "at": 1797615860.9210606,
    "toks": [
@@ -13428,6 +13429,22 @@
     "what"
    ],
    "score": 6.32
+  },
+  "us:4e8eb9beff10": {
+   "at": 1797788598.3335547,
+   "toks": [
+    "adam",
+    "amid",
+    "buccaneer",
+    "bucky",
+    "facilitie",
+    "irving",
+    "retirement",
+    "returned",
+    "schefter",
+    "speculation"
+   ],
+   "score": 6.03
   }
  }
 }
