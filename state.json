@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/eisenkot-government-west-welcome-arab-caution": {
-   "title": "Eisenkot Replaces Netanyahu: Warm Welcome From the West, Wary Eyes in the Arab World",
-   "desc": "Israel’s parliament approves Gadi Eisenkot’s government as Western leaders welcome change and Arab states urge action on Gaza and Palestinian rights.",
-   "ts": 1797492077
-  },
   "https://www.nutshelltoday.com/article/knf-hostage-crisis-border-dispute": {
    "title": "Here’s What We Need to Know About the KNF and Border Dispute",
    "desc": "KNF hostage crisis in Bandarban: an unverified video says three hostages are safe as talks stall and joint forces continue rescue operations.",
@@ -67,8 +62,8 @@
   }
  },
  "coverage": {
-  "43de2cebe309": 9,
   "2b1d818e56be": 7,
+  "43de2cebe309": 8,
   "19d695ec700d": 3,
   "21558d8e4fa6": 2,
   "8451a8ea69f2": 3,
@@ -84,6 +79,7 @@
   "80e95f337b77": 4,
   "2e52a1f2c86c": 2,
   "0ea7782badeb": 2,
+  "31f3bc87e125": 2,
   "e56eff7db607": 2,
   "7543269e13d1": 2,
   "b2a44183618e": 2,
@@ -92,8 +88,9 @@
   "766c0300542f": 2,
   "13d0737a2311": 3,
   "e4e9e3ddf16a": 2,
-  "dd13ccbabc73": 2,
-  "e4b32dccbdc0": 4,
+  "f0bef457e5ef": 2,
+  "5c74f08aa2d3": 2,
+  "c82686db9eb3": 4,
   "9922ef44d709": 2,
   "5f4e2812e65d": 2,
   "7460ff9c2bf9": 2,
@@ -123,6 +120,7 @@
   "01bf813ab6ed": 2,
   "ec5ba09ad4bf": 4,
   "110e2ae2109e": 2,
+  "8257982b9e6b": 2,
   "02c78a52733f": 3,
   "c088d6a714bc": 2,
   "bc3668b94091": 2,
@@ -131,12 +129,13 @@
   "e3e5b3302233": 2,
   "4717b4c2c9f4": 4,
   "3b478b4bae51": 2,
+  "69b4692a2b14": 2,
+  "6245d3523aac": 2,
   "ec480050cffe": 2,
   "7ccb7d0962fd": 2,
   "16c6d990c204": 2,
   "784a11495107": 2,
   "4fce073071ce": 2,
-  "2762109c5cdc": 2,
   "1ceb9c896bdc": 2,
   "8a1ed242ccde": 2,
   "6cbc363d2032": 2,
@@ -144,10 +143,9 @@
   "9896e4d2033c": 3,
   "84188b844a74": 2,
   "409aef76b018": 3,
-  "9a9118e756e8": 2,
+  "d3a9681f0012": 2,
   "2f2527fd1875": 2,
   "4eef823d7684": 2,
-  "d3a9681f0012": 2,
   "15c18a24edf6": 2,
   "87c8f5c552a0": 2,
   "9cec74c0db82": 3,
@@ -155,13 +153,13 @@
   "290ecc9a4f84": 2,
   "2d62fe55daf7": 2,
   "9fcc337d0f9a": 2,
-  "65f4daf37ba2": 2,
   "b0ec9d0380d3": 3,
+  "65f4daf37ba2": 2,
   "3f909cfce6c2": 2,
   "53775edfb5ee": 2,
   "238d5398d913": 2,
   "f2e687f8a9cf": 2,
-  "04b57c875c8c": 2,
+  "7a5ae990f3ff": 2,
   "400b4cdf636c": 2,
   "9bd69894b447": 2,
   "8292ab7c4bd7": 2
@@ -11162,6 +11160,18 @@
     "tuberville",
     "what",
     "you"
+   ],
+   "score": 5.62
+  },
+  "vt:b4628fe4f5f3": {
+   "at": 1797751366.1320941,
+   "toks": [
+    "age",
+    "car",
+    "change",
+    "how",
+    "insurance",
+    "rate"
    ],
    "score": 5.62
   }
