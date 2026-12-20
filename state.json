@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/bihar-deputy-cm-ganga-water-bangladesh-treaty": {
-   "title": "“It is not India's responsibility to provide water to Bangladesh”: Bihar’s Deputy Chief Minister",
-   "desc": "Bihar Deputy CM Vijay Kumar Choudhary says India is not obliged to supply Ganga water to Bangladesh after the 1996 treaty’s expiry.",
-   "ts": 1797499205
-  },
   "https://www.nutshelltoday.com/article/rahul-gandhi-modi-trump-trade-deal-row": {
    "title": "Rahul Gandhi Questions Modi-Trump’s Trade Deal, BJP Calls Him a \"Perpetual Rudali\"",
    "desc": "Rahul Gandhi questions India-US trade deal over farmers and $500bn purchases as BJP calls him a “perpetual Rudali” spreading misinformation.",
@@ -62,10 +57,10 @@
   }
  },
  "coverage": {
+  "b70541c432b1": 6,
   "43de2cebe309": 9,
   "309142297e21": 3,
-  "b70541c432b1": 4,
-  "3c45e8ec6c96": 7,
+  "3c45e8ec6c96": 6,
   "80e95f337b77": 4,
   "d2a992a6db5a": 3,
   "e3e5b3302233": 3,
@@ -74,13 +69,14 @@
   "972d78c2248e": 6,
   "225d6740e704": 6,
   "8451a8ea69f2": 3,
-  "ced9ade56ddb": 2,
+  "fdc1b2705cf6": 2,
   "6eb7401af1a7": 2,
   "adf86fc2fad0": 3,
   "736a738d1679": 3,
   "aead43fb67bc": 2,
   "8c50bd18b1ee": 2,
   "13d0737a2311": 4,
+  "d6476b14d8f6": 2,
   "70fa29feb075": 3,
   "a779a0e02fe6": 4,
   "21a09c0fd206": 2,
@@ -89,30 +85,29 @@
   "3157967c10cc": 2,
   "5c74f08aa2d3": 2,
   "c088d6a714bc": 5,
+  "edde29ccc8e1": 2,
   "d21ca4d74648": 2,
   "d62757222b4d": 2,
   "31f3bc87e125": 2,
-  "5a49d046b93b": 2,
   "0ef1032abe47": 2,
+  "48dfd899adaf": 2,
   "e56eff7db607": 2,
   "7543269e13d1": 2,
-  "b2a44183618e": 2,
   "eefdd30de56c": 2,
   "e0161a080be1": 2,
-  "766c0300542f": 2,
   "9fecc1e14b40": 2,
-  "67e7963d4bc0": 2,
+  "766c0300542f": 2,
   "e7c0dcb1c845": 2,
+  "67e7963d4bc0": 2,
   "55bb2d0b6275": 2,
-  "43d337110328": 2,
   "e4e9e3ddf16a": 2,
-  "037ff8d232f6": 2,
   "140a7fd872a1": 3,
+  "037ff8d232f6": 2,
   "e6fbca544b97": 2,
   "e3c9ba0730e1": 2,
   "9922ef44d709": 2,
   "5f4e2812e65d": 2,
-  "45003cc7c6b3": 2,
+  "2006628d3470": 2,
   "948d6b8c90e8": 2,
   "2a7daad8107a": 2,
   "0ea7782badeb": 2,
@@ -126,8 +121,8 @@
   "6fbc8cd868af": 2,
   "95a19f540b7e": 2,
   "7460ff9c2bf9": 2,
-  "4717b4c2c9f4": 2,
   "01bf813ab6ed": 2,
+  "4717b4c2c9f4": 2,
   "264f3c7c8e1d": 2,
   "110e2ae2109e": 2,
   "e4b32dccbdc0": 4,
@@ -150,7 +145,6 @@
   "290ecc9a4f84": 2,
   "2d62fe55daf7": 2,
   "409aef76b018": 2,
-  "9fcc337d0f9a": 2,
   "83661cd0c599": 2,
   "65f4daf37ba2": 2,
   "53775edfb5ee": 2,
@@ -11414,6 +11408,38 @@
     "yer"
    ],
    "score": 5.62
+  },
+  "vt:529c6d5d7f3b": {
+   "at": 1797758565.988097,
+   "toks": [
+    "gopalganj",
+    "independent",
+    "tv",
+    "আত্মরক্ষা",
+    "গোপালগঞ্জ",
+    "দাবি",
+    "নি",
+    "প্রতিহত",
+    "মাদারীপুর",
+    "হত"
+   ],
+   "score": 6.06
+  },
+  "vt:e61960751012": {
+   "at": 1797758565.988097,
+   "toks": [
+    "breaking",
+    "channel",
+    "new",
+    "অবরোধ",
+    "গোপালগঞ্জ",
+    "চলাচল",
+    "মাদারীপুর",
+    "যান",
+    "সড়ক",
+    "সীমিত"
+   ],
+   "score": 6.06
   }
  },
  "wiki": {
