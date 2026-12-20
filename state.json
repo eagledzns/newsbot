@@ -55,17 +55,18 @@
   "3055603c586e": 5,
   "bf72e04620de": 8,
   "a9fe7014f1bb": 3,
+  "6eb7401af1a7": 3,
+  "f2be0c132af9": 3,
   "caf7edde6f8d": 3,
   "d9fe8cef57b8": 2,
   "41dddf37c827": 2,
   "5cbc327a323b": 2,
   "389d95e03789": 3,
   "3f6db2f79138": 6,
-  "f2be0c132af9": 3,
   "bdd330edad3a": 6,
   "fb5cda9e2a81": 4,
   "964c6ea7af3b": 3,
-  "28e60b168b68": 3,
+  "ed9b63ed6ee3": 2,
   "318a9ac0dd6b": 3,
   "ba4c9a5cbdde": 5,
   "5f23736aca0d": 3,
@@ -73,15 +74,14 @@
   "5c74f08aa2d3": 7,
   "2a7daad8107a": 5,
   "f37643ecb69b": 2,
-  "6eb7401af1a7": 2,
   "8e82bf0641c3": 2,
   "338c18188b76": 3,
   "9117cade65ba": 3,
   "f54f654ce1fa": 3,
   "4f7ef29d1c7a": 2,
+  "e316667d023a": 4,
   "cfab9104628e": 3,
   "0ce25ae0bb6d": 3,
-  "e316667d023a": 4,
   "6d026f180c51": 3,
   "99a8b2a48a28": 2,
   "3da232018052": 2,
@@ -89,7 +89,6 @@
   "cff1c11be3c6": 2,
   "ced5a1fc55c4": 3,
   "70fa29feb075": 2,
-  "4fe659f7e7b0": 4,
   "4d563566e65f": 5,
   "9b609648301c": 2,
   "64cb9d47e7d5": 2,
@@ -97,6 +96,8 @@
   "fef311d55cab": 3,
   "7cef8fdd0186": 4,
   "9a355a3fe332": 2,
+  "336ec21edf28": 2,
+  "28e60b168b68": 2,
   "75e404547cd9": 2,
   "04cd26ead4fd": 2,
   "95f9dcdeaa7e": 2,
@@ -105,6 +106,7 @@
   "d327c6772fa5": 2,
   "b6e450226e13": 3,
   "8b7bf1276457": 2,
+  "4fe659f7e7b0": 3,
   "4409f0fbc85b": 2,
   "538f82f6fcb5": 2,
   "ef5a0f2b6bf7": 2,
@@ -121,10 +123,9 @@
   "95787af739a9": 3,
   "0a393983461f": 2,
   "5d990c87e55a": 2,
-  "67446e4f26a0": 2,
   "3fbd24dcad80": 2,
+  "67446e4f26a0": 2,
   "932379a03e39": 2,
-  "b6714c5e9b5b": 2,
   "3a4db926cc6c": 2,
   "baa54e9dc0a7": 2,
   "cb8d88df7bed": 3,
@@ -170,23 +171,6 @@
   "ab3cc17be11d": 2
  },
  "posted": {
-  "vt:5f434f1695f8": {
-   "at": 1797616461.710746,
-   "toks": [
-    "amed",
-    "cezalı",
-    "duruma",
-    "düştü",
-    "fenerbahçe'de",
-    "futbolcu",
-    "greenwood",
-    "mason",
-    "maçında",
-    "sf",
-    "yıldız"
-   ],
-   "score": 5.62
-  },
   "vt:7e2a72f4f092": {
    "at": 1797617061.7764359,
    "toks": [
@@ -11799,6 +11783,32 @@
     "will"
    ],
    "score": 5.62
+  },
+  "6eb7401af1a7": {
+   "at": 1797789498.6219034,
+   "toks": [
+    "annexed",
+    "attack",
+    "bridge",
+    "crimea",
+    "crimean",
+    "fresh",
+    "halt",
+    "halting",
+    "key",
+    "launche",
+    "linking",
+    "moscow",
+    "putin",
+    "rail",
+    "russia",
+    "strike",
+    "suspended",
+    "temporarily",
+    "traffic",
+    "ukraine"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -11814,25 +11824,6 @@
   ]
  },
  "us_posted": {
-  "us:03b6f44444cc": {
-   "at": 1797616461.710746,
-   "toks": [
-    "anya",
-    "baby",
-    "be",
-    "begged",
-    "character",
-    "dune",
-    "her",
-    "joy",
-    "off",
-    "prosthetic",
-    "show",
-    "taylor",
-    "version"
-   ],
-   "score": 8.02
-  },
   "us:308aed4a80d9": {
    "at": 1797620061.0773041,
    "toks": [
