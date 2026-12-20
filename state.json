@@ -68,30 +68,32 @@
  },
  "coverage": {
   "43de2cebe309": 10,
-  "9fecc1e14b40": 2,
   "a779a0e02fe6": 4,
+  "9fecc1e14b40": 2,
+  "8aa848cfbdb1": 3,
+  "ee1312acedbc": 3,
+  "aa407161f4a2": 4,
+  "037ff8d232f6": 2,
   "95a19f540b7e": 2,
-  "19d695ec700d": 2,
+  "8451a8ea69f2": 2,
+  "0ea7782badeb": 2,
   "2b1d818e56be": 3,
-  "aa407161f4a2": 3,
+  "338199209720": 3,
+  "de44d5e0a7ce": 3,
   "2e52a1f2c86c": 2,
   "c82686db9eb3": 5,
   "48244e2cf7df": 4,
-  "ee1312acedbc": 3,
   "947f79816096": 2,
-  "9f50cff30b23": 2,
-  "f3ec02f1a952": 2,
   "5f4e2812e65d": 2,
+  "19d695ec700d": 2,
   "766c0300542f": 2,
-  "8451a8ea69f2": 2,
-  "037ff8d232f6": 2,
   "f985c56aae39": 2,
+  "b5241ed13ab9": 2,
   "c569251171c3": 3,
   "adbceffe1826": 2,
   "c18a156ef4af": 2,
-  "0ea7782badeb": 2,
   "f03a66660a7a": 2,
-  "de44d5e0a7ce": 3,
+  "7460ff9c2bf9": 2,
   "c39f97beac9f": 2,
   "948d6b8c90e8": 2,
   "8fa0d5fd5c29": 3,
@@ -104,18 +106,18 @@
   "3398dfb24e7c": 2,
   "6fbc8cd868af": 2,
   "817247180fe4": 2,
-  "b5241ed13ab9": 2,
   "81929598c6b0": 2,
-  "ec5ba09ad4bf": 6,
-  "7460ff9c2bf9": 2,
+  "f3ec02f1a952": 2,
+  "ec5ba09ad4bf": 5,
   "01bf813ab6ed": 2,
   "1709690e0908": 2,
   "110e2ae2109e": 2,
-  "3dddd49aa65d": 2,
   "c088d6a714bc": 2,
   "7e92e9ed5c2b": 2,
   "caacac3d309e": 2,
+  "bc3668b94091": 2,
   "400b4cdf636c": 3,
+  "d2a992a6db5a": 2,
   "7ccb7d0962fd": 4,
   "f7bc5d10f1b8": 2,
   "05535622722e": 3,
@@ -123,17 +125,16 @@
   "3b478b4bae51": 2,
   "8292ab7c4bd7": 3,
   "ec480050cffe": 2,
+  "e3e5b3302233": 2,
   "16c6d990c204": 2,
-  "bc3668b94091": 2,
   "784a11495107": 2,
-  "4fce073071ce": 2,
   "1ceb9c896bdc": 2,
+  "4fce073071ce": 2,
   "2762109c5cdc": 2,
-  "04427d4989d6": 2,
   "8a1ed242ccde": 2,
-  "d2a992a6db5a": 2,
-  "6cbc363d2032": 2,
+  "04427d4989d6": 2,
   "238d5398d913": 2,
+  "6cbc363d2032": 2,
   "007020489d76": 3,
   "9896e4d2033c": 3,
   "0ce25ae0bb6d": 2,
@@ -148,7 +149,6 @@
   "cbd71f9f79d0": 2,
   "3da2072b904f": 2,
   "a1a437c0a5e6": 2,
-  "e3e5b3302233": 2,
   "b73d73c76cc2": 3,
   "9cec74c0db82": 3,
   "51a82e01c175": 2,
@@ -165,22 +165,6 @@
   "02c78a52733f": 2
  },
  "posted": {
-  "vt:ccf924da8465": {
-   "at": 1797569625.058136,
-   "toks": [
-    "am",
-    "bulletin",
-    "december",
-    "headline",
-    "jamuna",
-    "latest",
-    "new",
-    "tv",
-    "নিউজ",
-    "যমুনা"
-   ],
-   "score": 6.08
-  },
   "d0dc8785c599": {
    "at": 1797570225.493346,
    "toks": [
@@ -10846,26 +10830,6 @@
   ]
  },
  "us_posted": {
-  "us:6ea4adc22382": {
-   "at": 1797569625.058136,
-   "toks": [
-    "3rd",
-    "apart",
-    "charger",
-    "defense",
-    "down",
-    "herbert",
-    "how",
-    "justin",
-    "leonard",
-    "nfl",
-    "picked",
-    "raider",
-    "rob",
-    "standing"
-   ],
-   "score": 6.59
-  },
   "us:37e1b91a0907": {
    "at": 1797569924.600331,
    "toks": [
@@ -12366,6 +12330,42 @@
     "schedule"
    ],
    "score": 6.32
+  },
+  "us:088495f30901": {
+   "at": 1797742653.357693,
+   "toks": [
+    "atmosphere",
+    "college",
+    "football",
+    "home",
+    "imaginable",
+    "playoff",
+    "ranking",
+    "sport",
+    "team",
+    "toughest"
+   ],
+   "score": 6.03
+  },
+  "us:4abee1ec9078": {
+   "at": 1797742653.357693,
+   "toks": [
+    "bear",
+    "can",
+    "chicago",
+    "clinch",
+    "how",
+    "nfc",
+    "north",
+    "playoff",
+    "possible",
+    "scenario",
+    "spot",
+    "standing",
+    "thi",
+    "weekend"
+   ],
+   "score": 6.03
   }
  }
 }
