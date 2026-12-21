@@ -55,14 +55,13 @@
   "3055603c586e": 5,
   "a687d2a270d3": 3,
   "f0db885023b1": 4,
-  "670a3401b61c": 5,
+  "670a3401b61c": 6,
   "4e47b8baa63c": 6,
   "964c6ea7af3b": 2,
   "5c74f08aa2d3": 6,
   "46ccd0036067": 2,
   "6eb7401af1a7": 2,
   "ec2275fd4d7e": 4,
-  "ccd9649ba60c": 2,
   "a3486a2a4ac3": 2,
   "aa00a000ebf8": 2,
   "e5677f660f18": 2,
@@ -85,13 +84,13 @@
   "389d95e03789": 3,
   "2b058436d98d": 2,
   "41dddf37c827": 2,
-  "f936189ec956": 2,
   "f0f57add02a1": 2,
   "3bed71dd57fd": 2,
   "03b560f01fdd": 2,
   "ad5e13e76bfe": 2,
   "f464f301d5ba": 2,
   "f82743194ed9": 2,
+  "ccd9649ba60c": 2,
   "4224a014f26b": 3,
   "ced5a1fc55c4": 3,
   "4fe659f7e7b0": 2,
@@ -110,7 +109,6 @@
   "b3829eeb7264": 3,
   "02f8b62d3725": 2,
   "95787af739a9": 3,
-  "e7c0dcb1c845": 2,
   "ef0776f4dfcb": 2,
   "1314ffea8788": 2,
   "f54f654ce1fa": 3,
@@ -119,14 +117,13 @@
   "adfc98513144": 2,
   "afdc9218542b": 2,
   "0c58620f9648": 3,
+  "05d463e7955e": 2,
   "ba4c9a5cbdde": 3,
   "d7b05cfa0af3": 2,
-  "70fa29feb075": 2,
   "ad8f208e59b5": 2,
-  "89897ec81961": 2,
   "6d026f180c51": 2,
+  "89897ec81961": 2,
   "0ced625724be": 2,
-  "21bda9b1ebd4": 2,
   "9a355a3fe332": 2,
   "f9ccd45bcb79": 2,
   "7e298e0cd896": 2,
@@ -12552,6 +12549,27 @@
     "vs"
    ],
    "score": 5.62
+  },
+  "vt:e778fdd3b7a9": {
+   "at": 1797815012.67274,
+   "toks": [
+    "bench",
+    "cowboy",
+    "discipline",
+    "drive",
+    "dwindle",
+    "george",
+    "hope",
+    "issue",
+    "nfl",
+    "opening",
+    "picken",
+    "playoff",
+    "ram",
+    "standing",
+    "vs"
+   ],
+   "score": 6.59
   }
  },
  "wiki": {
@@ -14471,6 +14489,27 @@
     "young"
    ],
    "score": 6.91
+  },
+  "us:e778fdd3b7a9": {
+   "at": 1797815012.67274,
+   "toks": [
+    "bench",
+    "cowboy",
+    "discipline",
+    "drive",
+    "dwindle",
+    "george",
+    "hope",
+    "issue",
+    "nfl",
+    "opening",
+    "picken",
+    "playoff",
+    "ram",
+    "standing",
+    "vs"
+   ],
+   "score": 6.59
   }
  }
 }
