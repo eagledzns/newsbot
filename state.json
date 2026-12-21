@@ -103,35 +103,32 @@
  },
  "coverage": {
   "8dc8c84bc222": 6,
+  "71327d020c67": 8,
   "274cfdb58261": 6,
   "5732d49ea618": 3,
-  "ce91ea1a7330": 7,
   "b9049c12b2ac": 4,
   "f23800960f6f": 6,
+  "b69fa06410c5": 3,
   "e02e2831ce8d": 3,
+  "9eec41e3abce": 5,
   "567f67a1bc79": 5,
   "7e308d49981d": 2,
   "42f2b3e85a93": 6,
-  "d69747b4bae5": 3,
   "674370ed085a": 4,
   "6eb24e1d4447": 3,
   "5561f4de8b62": 2,
-  "42b6d15da42f": 2,
   "e3fe0154af43": 2,
+  "e9936cd46d99": 3,
   "99756f727d8f": 3,
   "9a6519a8c9b4": 3,
-  "e9936cd46d99": 3,
   "f691ab8e9004": 3,
-  "9eec41e3abce": 4,
-  "225282a7e0f7": 2,
+  "cef605442d57": 2,
   "1f65ab77a79c": 6,
   "475e0e574e9d": 3,
   "d61b7d1b5e76": 2,
-  "8345b1fbd51e": 2,
   "d06a9b1a7a83": 3,
   "0792fce70eaa": 2,
   "9d5c54864ec8": 2,
-  "653600fa547f": 2,
   "eaf57f171b55": 2,
   "974fdeed736e": 2,
   "2ceb60b1ac77": 2,
@@ -140,11 +137,11 @@
   "ef456ab8c66e": 2,
   "662d7ec0eaaa": 2,
   "3328c3e2b061": 3,
-  "5d9271ca46d4": 2,
   "c5bfbfa7767e": 2,
   "ae62d633caea": 2,
   "a02071a7e72f": 2,
   "2b26e6cb6590": 2,
+  "76e05090eea3": 2,
   "1830b306b6b9": 2,
   "275fa088331c": 2,
   "8bbe1c32e3df": 2,
@@ -158,15 +155,15 @@
   "6fc2a05e8ea3": 2,
   "04cf1ac15709": 2,
   "59c24374cb46": 2,
-  "7d0c2d4e87d0": 2,
   "36c8181bac3b": 3,
-  "cac56f49ab52": 2,
+  "d69747b4bae5": 2,
+  "7d0c2d4e87d0": 2,
   "ff5bc55248dc": 2,
+  "cac56f49ab52": 2,
   "adb453337eb8": 2,
   "b6c1bfd0755f": 3,
   "f3e4aae09559": 2,
   "12b705960f97": 2,
-  "b69fa06410c5": 2,
   "9b4773516515": 4,
   "d3f967c57010": 2,
   "d20706acfdd5": 2,
@@ -198,8 +195,8 @@
   "3d67d168b94e": 2,
   "3508ee07e99a": 2,
   "7e4c5e3125c5": 2,
-  "83ef3d8bad62": 3,
   "d6d95a308015": 2,
+  "83ef3d8bad62": 3,
   "f9e78555dd1d": 3,
   "415c0850daf1": 2,
   "f93dda3b9744": 2,
@@ -210,38 +207,6 @@
   "58618900a26e": 2
  },
  "posted": {
-  "vt:631883049908": {
-   "at": 1797708137.7676995,
-   "toks": [
-    "برشلونة",
-    "بيدري",
-    "ريال",
-    "سوسيداد",
-    "صفوف",
-    "ضد",
-    "وإسبارت",
-    "يدعمان"
-   ],
-   "score": 5.62
-  },
-  "vt:6020fac6e86d": {
-   "at": 1797708137.7676995,
-   "toks": [
-    "erdek'te",
-    "gerçek",
-    "görür",
-    "gözler",
-    "hangi",
-    "mi",
-    "nerede",
-    "sahneler",
-    "sonra",
-    "yenibelde",
-    "çekildi",
-    "çekiliyor"
-   ],
-   "score": 5.62
-  },
   "vt:a6019ed8a54b": {
    "at": 1797708437.5333416,
    "toks": [
@@ -13088,6 +13053,43 @@
     "rpsc"
    ],
    "score": 5.62
+  },
+  "vt:f1406523dbec": {
+   "at": 1797881063.2945065,
+   "toks": [
+    "into",
+    "issued",
+    "late",
+    "minnesota",
+    "storm",
+    "tuesday",
+    "warning",
+    "watch",
+    "weather",
+    "wednesday",
+    "winter"
+   ],
+   "score": 7.34
+  },
+  "vt:cca7faa9d8dd": {
+   "at": 1797881063.2945065,
+   "toks": [
+    "akşam",
+    "bu",
+    "buluşma",
+    "da",
+    "durumu",
+    "gecesi",
+    "geleceği",
+    "için",
+    "puan",
+    "un",
+    "van",
+    "vanspor",
+    "vefa",
+    "önemli"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -15082,6 +15084,23 @@
     "trump"
    ],
    "score": 7.23
+  },
+  "us:f1406523dbec": {
+   "at": 1797881063.2945065,
+   "toks": [
+    "into",
+    "issued",
+    "late",
+    "minnesota",
+    "storm",
+    "tuesday",
+    "warning",
+    "watch",
+    "weather",
+    "wednesday",
+    "winter"
+   ],
+   "score": 7.34
   }
  }
 }
