@@ -105,43 +105,45 @@
   "71327d020c67": 8,
   "8dc8c84bc222": 6,
   "274cfdb58261": 6,
+  "42f2b3e85a93": 6,
   "5732d49ea618": 3,
   "6e8fad7d63b0": 2,
   "8f97eee2421f": 2,
-  "1f65ab77a79c": 6,
   "974fdeed736e": 2,
   "b1aa06fa6906": 3,
   "b69fa06410c5": 4,
   "c7281c65974a": 3,
   "f23800960f6f": 5,
   "e9936cd46d99": 3,
+  "1f65ab77a79c": 6,
   "52b8ac92856c": 3,
   "136dc2a4434b": 2,
   "e02e2831ce8d": 2,
   "7e308d49981d": 2,
+  "d69747b4bae5": 3,
+  "99756f727d8f": 3,
   "0f5d05d2b2b9": 2,
+  "66a5c1a56ee5": 4,
   "95bd03bb982c": 2,
   "5561f4de8b62": 2,
   "e75774ac0d76": 2,
   "e3fe0154af43": 2,
-  "66a5c1a56ee5": 3,
-  "b3ad2f22203a": 3,
   "225282a7e0f7": 2,
-  "ff5bc55248dc": 2,
   "6935e7e5c7c1": 2,
   "674370ed085a": 3,
-  "42f2b3e85a93": 4,
+  "ff5bc55248dc": 2,
   "9eec41e3abce": 4,
   "7df3e2095a82": 2,
   "475e0e574e9d": 3,
   "d61b7d1b5e76": 2,
   "70177b77066f": 2,
   "b16cb73081a4": 2,
-  "99756f727d8f": 2,
   "2ceb60b1ac77": 2,
   "76cdf6f17bbb": 2,
+  "b3ad2f22203a": 2,
   "b8361c8f0396": 4,
   "a9c91603c4cd": 2,
+  "36db92d5bb55": 2,
   "9a6519a8c9b4": 2,
   "662d7ec0eaaa": 2,
   "7ab0bff09dc9": 2,
@@ -149,8 +151,7 @@
   "7c6989daefc3": 2,
   "73fe65b611b2": 3,
   "c5bfbfa7767e": 2,
-  "c179c3286b80": 2,
-  "d5be413faa76": 2,
+  "fe46cad5b209": 2,
   "f3bdfbaa2fb6": 2,
   "1830b306b6b9": 2,
   "275fa088331c": 2,
@@ -166,9 +167,7 @@
   "3328c3e2b061": 2,
   "caa634e8756e": 2,
   "c40c3e4cf493": 3,
-  "82f451472d1c": 2,
   "f3e4aae09559": 2,
-  "12b705960f97": 2,
   "9b4773516515": 4,
   "d3f967c57010": 2,
   "d20706acfdd5": 2,
@@ -182,7 +181,6 @@
   "72c7e91d63fd": 2,
   "65f14b288ce1": 2,
   "918fcb390bc9": 2,
-  "36db92d5bb55": 2,
   "8f56387b0fc2": 3,
   "1539aebeb01f": 2,
   "ab20544114de": 2,
@@ -194,78 +192,15 @@
   "3d67d168b94e": 2,
   "bb2861eb55a3": 2,
   "3508ee07e99a": 2,
+  "7e4c5e3125c5": 2,
   "d6d95a308015": 2,
+  "f9e78555dd1d": 3,
   "f93dda3b9744": 2,
   "a09a74dc7339": 2,
-  "4b638653ded8": 2,
   "1af1d344ac4b": 2,
-  "0e3d5fe8b40a": 2,
-  "b22d88097774": 2
+  "0e3d5fe8b40a": 2
  },
  "posted": {
-  "2ff6fcb5840c": {
-   "at": 1797713237.658409,
-   "toks": [
-    "acros",
-    "ahead",
-    "amid",
-    "anti",
-    "arrest",
-    "christma",
-    "citie",
-    "cost",
-    "country",
-    "deploy",
-    "erupt",
-    "france",
-    "french",
-    "fresh",
-    "government",
-    "hundred",
-    "living",
-    "police",
-    "protest",
-    "renewed",
-    "rush",
-    "see",
-    "sweep",
-    "wave"
-   ],
-   "score": 6.13
-  },
-  "vt:728c66f3e364": {
-   "at": 1797713237.658409,
-   "toks": [
-    "doncic",
-    "injury",
-    "laker",
-    "luka",
-    "playing",
-    "report",
-    "revealed",
-    "statu",
-    "timberwolve",
-    "tonight",
-    "vs"
-   ],
-   "score": 5.62
-  },
-  "vt:41615e0f691f": {
-   "at": 1797713237.658409,
-   "toks": [
-    "between",
-    "book",
-    "cast",
-    "difference",
-    "dune",
-    "it",
-    "major",
-    "messiah",
-    "part",
-    "three"
-   ],
-   "score": 5.62
-  },
   "vt:0c60d47dde8a": {
    "at": 1797713838.274796,
    "toks": [
@@ -13127,22 +13062,6 @@
   ]
  },
  "us_posted": {
-  "us:e6185335cc99": {
-   "at": 1797713237.658409,
-   "toks": [
-    "barcelona",
-    "goal",
-    "guaranteed",
-    "not",
-    "prediction",
-    "raphinha",
-    "real",
-    "sociedad",
-    "vs",
-    "why"
-   ],
-   "score": 6.03
-  },
   "us:9c65ed90979a": {
    "at": 1797713838.274796,
    "toks": [
@@ -15135,6 +15054,22 @@
     "underwood"
    ],
    "score": 6.03
+  },
+  "us:1c7e45f10105": {
+   "at": 1797886177.0181446,
+   "toks": [
+    "cuba",
+    "earth",
+    "hell",
+    "military",
+    "op",
+    "plan",
+    "possible",
+    "president",
+    "us",
+    "vow"
+   ],
+   "score": 7.8
   }
  }
 }
