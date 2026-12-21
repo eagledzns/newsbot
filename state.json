@@ -55,52 +55,45 @@
   "3055603c586e": 4,
   "a687d2a270d3": 3,
   "3607d62ec0ad": 8,
+  "eb59ed9ab129": 2,
   "f0db885023b1": 4,
   "f37643ecb69b": 3,
-  "eb59ed9ab129": 2,
+  "6e6eaec83d75": 4,
+  "05d3690d2949": 3,
   "670a3401b61c": 5,
   "4e47b8baa63c": 6,
-  "5c74f08aa2d3": 6,
-  "83ec0dfd94c9": 2,
+  "ee39f7ccd32b": 6,
   "aa00a000ebf8": 2,
   "e5677f660f18": 2,
   "7cef8fdd0186": 4,
   "46ccd0036067": 2,
-  "4c0e32f120c8": 4,
   "7dadf20bbe5d": 3,
   "8031ba6c4012": 4,
   "468f5261249e": 2,
   "ec2275fd4d7e": 4,
-  "1f798c8a0429": 2,
   "5cbc327a323b": 2,
-  "964c6ea7af3b": 3,
+  "4c0e32f120c8": 3,
   "64cb9d47e7d5": 3,
+  "907b5ec4a87f": 2,
   "e56eff7db607": 3,
   "fb5cda9e2a81": 4,
   "e316667d023a": 3,
   "5f23736aca0d": 3,
-  "caf7edde6f8d": 3,
   "389d95e03789": 3,
-  "2b058436d98d": 2,
-  "41dddf37c827": 2,
-  "f0f57add02a1": 2,
+  "caf7edde6f8d": 2,
   "be497d102b79": 2,
-  "ad5e13e76bfe": 2,
   "03b560f01fdd": 2,
+  "ad5e13e76bfe": 2,
   "f464f301d5ba": 2,
   "f82743194ed9": 2,
-  "ccd9649ba60c": 2,
   "4224a014f26b": 3,
   "f2cf88e41669": 2,
   "ced5a1fc55c4": 3,
   "4fe659f7e7b0": 2,
-  "bdd330edad3a": 5,
   "7ce190f065e6": 2,
   "4f7ef29d1c7a": 2,
   "e3c9ba0730e1": 3,
   "eb2e568c248d": 3,
-  "ed9b63ed6ee3": 2,
-  "50145375c538": 2,
   "b2880b59a783": 3,
   "05a3004a9f09": 2,
   "081f31077464": 2,
@@ -111,36 +104,28 @@
   "1bec0e9c928d": 2,
   "ef0776f4dfcb": 2,
   "1314ffea8788": 2,
-  "f54f654ce1fa": 3,
-  "ab43d8670134": 2,
   "5f9f06d73e6c": 2,
   "adfc98513144": 2,
-  "afdc9218542b": 2,
-  "cb8d88df7bed": 3,
-  "0c58620f9648": 3,
   "99a8b2a48a28": 2,
   "1553a1d3c244": 2,
   "95787af739a9": 2,
-  "ba4c9a5cbdde": 3,
-  "d7b05cfa0af3": 2,
   "70fa29feb075": 2,
-  "ad8f208e59b5": 2,
+  "720a42e7921a": 2,
+  "5b9cc68797e0": 2,
   "6d026f180c51": 2,
+  "0c58620f9648": 2,
   "0ced625724be": 2,
-  "3bed71dd57fd": 2,
+  "cb8d88df7bed": 2,
   "9a355a3fe332": 2,
-  "f9ccd45bcb79": 2,
+  "f2447319ab28": 3,
   "7e298e0cd896": 2,
-  "336ec21edf28": 2,
-  "acc3f3af4381": 2,
-  "99b3c18f2d13": 2,
   "04cd26ead4fd": 2,
   "96e5ac085669": 3,
   "71b295e46bba": 2,
   "b6e450226e13": 3,
   "4409f0fbc85b": 2,
   "f9fa218058a3": 2,
-  "f2447319ab28": 2,
+  "05d463e7955e": 2,
   "c68f74b15fec": 2,
   "338c18188b76": 2,
   "67446e4f26a0": 2,
@@ -148,37 +133,15 @@
   "baa54e9dc0a7": 2,
   "2a7daad8107a": 4,
   "b4f90d74c0be": 2,
-  "318a9ac0dd6b": 2,
   "2dd8876161ef": 2,
   "4025d981142d": 2,
-  "f0da4149508c": 2,
   "d319895ef9b5": 2,
   "13d0737a2311": 3,
   "55bb2d0b6275": 2,
-  "309142297e21": 2,
   "d21ca4d74648": 2,
-  "948d6b8c90e8": 2,
-  "6162893094fd": 2
+  "948d6b8c90e8": 2
  },
  "posted": {
-  "vt:b5cd019c0ede": {
-   "at": 1797638457.6139746,
-   "toks": [
-    "attack",
-    "bbc",
-    "iran",
-    "military",
-    "new",
-    "pressure",
-    "put",
-    "shipping",
-    "step",
-    "up",
-    "us",
-    "war"
-   ],
-   "score": 6.06
-  },
   "vt:46c48bec0d28": {
    "at": 1797638757.013347,
    "toks": [
@@ -12421,6 +12384,40 @@
     "serie"
    ],
    "score": 5.62
+  },
+  "vt:7698cf26bd6b": {
+   "at": 1797811413.0391638,
+   "toks": [
+    "bronco",
+    "divisional",
+    "game",
+    "matchup",
+    "preview",
+    "raider",
+    "road",
+    "set",
+    "vs"
+   ],
+   "score": 7.13
+  },
+  "vt:55d413099fe0": {
+   "at": 1797811413.0391638,
+   "toks": [
+    "breece",
+    "eighteen",
+    "fantasy",
+    "football",
+    "hall",
+    "highlight",
+    "key",
+    "matchup",
+    "receiver",
+    "recommendation",
+    "sit",
+    "start",
+    "week"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12436,24 +12433,6 @@
   ]
  },
  "us_posted": {
-  "us:fe3c2be899d2": {
-   "at": 1797638457.6139746,
-   "toks": [
-    "decrypt",
-    "harvest",
-    "later",
-    "now"
-   ],
-   "score": 7.92
-  },
-  "us:2f8911e4e2bc": {
-   "at": 1797638457.6139746,
-   "toks": [
-    "genesi",
-    "library"
-   ],
-   "score": 7.73
-  },
   "us:f48291aab533": {
    "at": 1797640857.1114419,
    "toks": [
@@ -14247,6 +14226,30 @@
     "without"
    ],
    "score": 7.07
+  },
+  "us:5b4b211dad83": {
+   "at": 1797811413.0391638,
+   "toks": [
+    "going",
+    "postal"
+   ],
+   "score": 8.05
+  },
+  "us:aa5632746c60": {
+   "at": 1797811413.0391638,
+   "toks": [
+    "stoecker",
+    "tabby"
+   ],
+   "score": 7.92
+  },
+  "us:1271e8f6aa7e": {
+   "at": 1797811413.0391638,
+   "toks": [
+    "delta",
+    "goodrem"
+   ],
+   "score": 7.91
   }
  }
 }
