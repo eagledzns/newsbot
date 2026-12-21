@@ -102,51 +102,48 @@
   }
  },
  "coverage": {
-  "f4af703ac67a": 8,
+  "f4af703ac67a": 9,
   "2d6dc5de4949": 6,
   "00e9acc7e13d": 6,
-  "f23800960f6f": 5,
   "f37643ecb69b": 4,
-  "53706c25e487": 2,
   "6c303ba5f42a": 2,
+  "53469117f945": 2,
+  "f23800960f6f": 5,
+  "d20706acfdd5": 2,
   "99756f727d8f": 3,
   "fda01f4744ee": 3,
   "e02e2831ce8d": 2,
   "2b26e6cb6590": 3,
-  "fc77c26f3279": 4,
   "7e308d49981d": 2,
   "e9936cd46d99": 4,
   "bdbd35eaef9d": 2,
-  "d20706acfdd5": 2,
   "3ed92cf1c8c4": 2,
-  "4af3d047f698": 2,
-  "9cae4bd95432": 2,
+  "fc77c26f3279": 3,
+  "ef456ab8c66e": 2,
   "6eb24e1d4447": 2,
   "c4703d158341": 2,
+  "36c8181bac3b": 3,
   "60ec35cd922a": 3,
   "0602c03535f8": 3,
   "facdc149bdbe": 5,
   "f691ab8e9004": 2,
-  "0792fce70eaa": 2,
   "c8c4b313bbad": 2,
   "824d5fc965ae": 3,
   "da03d33d49dd": 2,
   "b6c1bfd0755f": 3,
   "78cad63665f5": 2,
-  "f3e4aae09559": 2,
   "d06a9b1a7a83": 2,
   "8345b1fbd51e": 2,
   "12b705960f97": 2,
   "b69fa06410c5": 2,
-  "36c8181bac3b": 2,
   "1670faaef82a": 2,
   "6588b40b170b": 2,
   "182784ec21a7": 3,
   "83497b6582ef": 2,
-  "e4710b45026d": 2,
+  "c179c3286b80": 2,
+  "cb1be616eef3": 2,
   "8fa860654b2e": 2,
   "274cfdb58261": 3,
-  "f66b98c53293": 2,
   "2e7e979a6b3c": 2,
   "aec926f0ad91": 2,
   "0ced625724be": 2,
@@ -169,8 +166,8 @@
   "2a7a4bd6a708": 2,
   "2104b9b9b60d": 2,
   "6719d580be58": 2,
-  "ed31c51af62e": 2,
   "a0c48f4c628d": 2,
+  "ed31c51af62e": 2,
   "bb17f66a4ab6": 2,
   "2973c5d40461": 2,
   "b3829eeb7264": 2,
@@ -198,45 +195,9 @@
   "cac56f49ab52": 2,
   "d23283d63ea5": 2,
   "030e2a0ba9f5": 2,
-  "2c9a37f38df7": 2,
   "f68d5683b05f": 2
  },
  "posted": {
-  "vt:8dd905da7a7b": {
-   "at": 1797699702.7715263,
-   "toks": [
-    "ahead",
-    "ashton",
-    "children",
-    "game",
-    "hospital",
-    "iowa",
-    "kutcher",
-    "manning",
-    "morgan",
-    "peyton",
-    "playoff",
-    "pledge",
-    "tennessee",
-    "wallen"
-   ],
-   "score": 5.62
-  },
-  "vt:2effd17c2ded": {
-   "at": 1797699702.7715263,
-   "toks": [
-    "city",
-    "hull",
-    "league",
-    "manchester",
-    "odd",
-    "prediction",
-    "premier",
-    "tip",
-    "vs"
-   ],
-   "score": 5.62
-  },
   "vt:959c303d7e98": {
    "at": 1797700003.4535356,
    "toks": [
@@ -12996,6 +12957,36 @@
     "zle"
    ],
    "score": 5.62
+  },
+  "vt:c37a16f38de9": {
+   "at": 1797872663.1517398,
+   "toks": [
+    "football",
+    "key",
+    "manchester",
+    "matche",
+    "point",
+    "sunday",
+    "talking",
+    "united"
+   ],
+   "score": 6.59
+  },
+  "vt:1c3afd751a12": {
+   "at": 1797872663.1517398,
+   "toks": [
+    "ai",
+    "jamuna",
+    "looking",
+    "tv",
+    "where",
+    "you",
+    "কোথা",
+    "জানিয়",
+    "তাকাচ্ছেন",
+    "দেব"
+   ],
+   "score": 6.07
   }
  },
  "wiki": {
