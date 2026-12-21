@@ -52,31 +52,30 @@
   }
  },
  "coverage": {
+  "e9936cd46d99": 6,
   "e8a914d20a76": 3,
-  "3607d62ec0ad": 9,
-  "e9936cd46d99": 5,
+  "3607d62ec0ad": 8,
   "eb59ed9ab129": 2,
   "f0db885023b1": 4,
-  "e3c9ba0730e1": 3,
+  "5e3c99dcaa92": 3,
+  "f3bdfbaa2fb6": 3,
   "7dd20d43bd46": 3,
   "6523d56954c1": 3,
-  "5c74f08aa2d3": 6,
-  "6eb7401af1a7": 3,
+  "f37643ecb69b": 3,
   "2b26e6cb6590": 2,
-  "5e3c99dcaa92": 2,
   "e01eaf0a4be5": 2,
   "13d0737a2311": 3,
   "98b225443aeb": 2,
   "9b4773516515": 3,
   "ff6a0d8c22b7": 2,
   "baa54e9dc0a7": 4,
+  "d3f967c57010": 4,
   "b22d88097774": 2,
-  "1c98ad0214cf": 2,
   "313e9b5f29f1": 2,
   "c62c4da490e6": 2,
-  "ab662aabd852": 2,
   "46ccd0036067": 2,
   "0a2d94e92492": 2,
+  "7d6f22523e93": 2,
   "efb7fca53dee": 2,
   "53ee2215fdb9": 2,
   "afc448ab228b": 2,
@@ -85,7 +84,7 @@
   "f90b3e6ce798": 2,
   "ea4acbd8756f": 2,
   "eb2e568c248d": 3,
-  "a92d66646a6d": 2,
+  "5c74f08aa2d3": 6,
   "cac56f49ab52": 2,
   "3f6db2f79138": 5,
   "7cef8fdd0186": 4,
@@ -98,27 +97,25 @@
   "3a4db926cc6c": 3,
   "081f31077464": 2,
   "2b058436d98d": 2,
-  "f0f57add02a1": 2,
   "41dddf37c827": 2,
-  "03b560f01fdd": 2,
-  "ad5e13e76bfe": 2,
+  "7ce190f065e6": 3,
+  "f0f57add02a1": 2,
   "64cb9d47e7d5": 2,
   "f464f301d5ba": 2,
+  "ad5e13e76bfe": 2,
   "ccd9649ba60c": 2,
   "f2cf88e41669": 2,
   "4fe659f7e7b0": 2,
   "5f23736aca0d": 2,
   "e316667d023a": 4,
-  "52cdfbfc9bf2": 2,
   "ced5a1fc55c4": 2,
   "1a93b840c21c": 2,
   "02f8b62d3725": 2,
-  "c3fc3b5da683": 3,
   "1314ffea8788": 2,
   "c68f74b15fec": 3,
   "ab43d8670134": 2,
-  "adfc98513144": 2,
   "5f9f06d73e6c": 2,
+  "adfc98513144": 2,
   "cb8d88df7bed": 3,
   "0c58620f9648": 3,
   "da1d0e807849": 3,
@@ -129,13 +126,14 @@
   "e4fa62249cda": 2,
   "9a355a3fe332": 2,
   "99b3c18f2d13": 2,
+  "fc38b8c1bff9": 2,
   "964c6ea7af3b": 2,
   "04cd26ead4fd": 2,
   "96e5ac085669": 3,
   "f54f654ce1fa": 2,
   "b6e450226e13": 3,
-  "4409f0fbc85b": 2,
   "67446e4f26a0": 3,
+  "4409f0fbc85b": 2,
   "caf7edde6f8d": 3,
   "972d78c2248e": 3,
   "05d463e7955e": 2,
@@ -145,22 +143,10 @@
   "2dd8876161ef": 2,
   "4025d981142d": 2,
   "f0da4149508c": 2,
+  "03b560f01fdd": 2,
   "2a7daad8107a": 2
  },
  "posted": {
-  "vt:4f146d3dde5e": {
-   "at": 1797657076.1168623,
-   "toks": [
-    "africa",
-    "horn",
-    "perilou",
-    "play",
-    "power",
-    "somaliland",
-    "uae"
-   ],
-   "score": 5.73
-  },
   "717de8f16060": {
    "at": 1797657375.6247642,
    "toks": [
@@ -12934,6 +12920,40 @@
     "wedding"
    ],
    "score": 5.57
+  },
+  "vt:9ee0736b9b8a": {
+   "at": 1797830028.6292584,
+   "toks": [
+    "alliance",
+    "aroor",
+    "congres",
+    "election",
+    "india",
+    "live",
+    "matter",
+    "more",
+    "need",
+    "new",
+    "shiv",
+    "sp",
+    "up",
+    "who",
+    "whom"
+   ],
+   "score": 6.51
+  },
+  "vt:0c5377c6bc6a": {
+   "at": 1797830028.6292584,
+   "toks": [
+    "clinching",
+    "nfl",
+    "odd",
+    "playoff",
+    "scenario",
+    "season",
+    "week"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -12949,17 +12969,6 @@
   ]
  },
  "us_posted": {
-  "us:a53e5d78cebe": {
-   "at": 1797657076.1168623,
-   "toks": [
-    "absolutely",
-    "giddey",
-    "had",
-    "harper",
-    "lost"
-   ],
-   "score": 7.5
-  },
   "us:a8a0f6499243": {
    "at": 1797657975.6741996,
    "toks": [
@@ -14939,6 +14948,19 @@
     "playoff",
     "standing",
     "win"
+   ],
+   "score": 6.32
+  },
+  "us:0c5377c6bc6a": {
+   "at": 1797830028.6292584,
+   "toks": [
+    "clinching",
+    "nfl",
+    "odd",
+    "playoff",
+    "scenario",
+    "season",
+    "week"
    ],
    "score": 6.32
   }
