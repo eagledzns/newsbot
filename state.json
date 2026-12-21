@@ -103,15 +103,13 @@
  },
  "coverage": {
   "8dc8c84bc222": 6,
+  "76cdf6f17bbb": 3,
   "b69fa06410c5": 4,
   "c7281c65974a": 3,
   "274cfdb58261": 6,
   "ce91ea1a7330": 6,
   "8f97eee2421f": 2,
   "5732d49ea618": 3,
-  "233aaa61e2c9": 2,
-  "15b00dc2cb4d": 2,
-  "76cdf6f17bbb": 2,
   "b1aa06fa6906": 3,
   "136dc2a4434b": 3,
   "e9936cd46d99": 3,
@@ -126,8 +124,8 @@
   "5561f4de8b62": 2,
   "e75774ac0d76": 2,
   "e3fe0154af43": 2,
-  "99756f727d8f": 3,
   "ff5bc55248dc": 2,
+  "99756f727d8f": 3,
   "225282a7e0f7": 2,
   "6935e7e5c7c1": 2,
   "674370ed085a": 3,
@@ -149,6 +147,7 @@
   "9eec41e3abce": 2,
   "662d7ec0eaaa": 2,
   "7ab0bff09dc9": 2,
+  "aaf7c92a6acf": 2,
   "7c6989daefc3": 2,
   "73fe65b611b2": 3,
   "c5bfbfa7767e": 2,
@@ -180,11 +179,12 @@
   "182784ec21a7": 2,
   "8fa860654b2e": 2,
   "4a4ca745afc2": 2,
-  "2b26e6cb6590": 2,
+  "2b1cc449fc9d": 2,
   "ea4acbd8756f": 3,
   "72c7e91d63fd": 2,
-  "918fcb390bc9": 2,
+  "36dff33c8fb8": 2,
   "65f14b288ce1": 2,
+  "918fcb390bc9": 2,
   "8f56387b0fc2": 3,
   "1539aebeb01f": 2,
   "ab20544114de": 2,
@@ -13000,6 +13000,56 @@
     "porto"
    ],
    "score": 5.62
+  },
+  "cb95c8c4251d": {
+   "at": 1797887976.6424878,
+   "toks": [
+    "attack",
+    "drone",
+    "four",
+    "highway",
+    "iraq",
+    "killed",
+    "people"
+   ],
+   "score": 6.22
+  },
+  "76cdf6f17bbb": {
+   "at": 1797887976.6424878,
+   "toks": [
+    "die",
+    "egypt",
+    "egyptian",
+    "legend",
+    "los",
+    "mohamed",
+    "mounir",
+    "mourn",
+    "music",
+    "renowned",
+    "singer"
+   ],
+   "score": 5.69
+  },
+  "vt:e6266bc04dcb": {
+   "at": 1797887976.6424878,
+   "toks": [
+    "bbc",
+    "caught",
+    "finally",
+    "he",
+    "hid",
+    "horrifying",
+    "how",
+    "husband",
+    "joanne",
+    "new",
+    "secret",
+    "wa",
+    "year",
+    "young"
+   ],
+   "score": 6.08
   }
  },
  "wiki": {
@@ -15010,6 +15060,20 @@
     "extreme"
    ],
    "score": 6.66
+  },
+  "us:aaf8ccc17d13": {
+   "at": 1797887976.6424878,
+   "toks": [
+    "away",
+    "flight",
+    "launch",
+    "live",
+    "minute",
+    "spacex",
+    "starship",
+    "update"
+   ],
+   "score": 6.32
   }
  }
 }
