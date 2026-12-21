@@ -105,6 +105,7 @@
   "71327d020c67": 8,
   "8dc8c84bc222": 6,
   "274cfdb58261": 6,
+  "42f2b3e85a93": 6,
   "5732d49ea618": 3,
   "b1aa06fa6906": 3,
   "b69fa06410c5": 4,
@@ -116,7 +117,7 @@
   "136dc2a4434b": 2,
   "e02e2831ce8d": 2,
   "7e308d49981d": 2,
-  "8345b1fbd51e": 2,
+  "d69747b4bae5": 3,
   "0f5d05d2b2b9": 2,
   "95bd03bb982c": 2,
   "5561f4de8b62": 2,
@@ -127,8 +128,8 @@
   "6935e7e5c7c1": 2,
   "674370ed085a": 3,
   "ff5bc55248dc": 2,
-  "42f2b3e85a93": 4,
   "6719d580be58": 2,
+  "7df3e2095a82": 2,
   "475e0e574e9d": 3,
   "66a5c1a56ee5": 4,
   "70177b77066f": 2,
@@ -138,19 +139,19 @@
   "2ceb60b1ac77": 2,
   "76cdf6f17bbb": 2,
   "b3ad2f22203a": 2,
+  "294c08ac027f": 2,
   "b8361c8f0396": 4,
   "36db92d5bb55": 2,
   "a9c91603c4cd": 2,
-  "9eec41e3abce": 2,
   "9a6519a8c9b4": 2,
+  "9eec41e3abce": 2,
   "662d7ec0eaaa": 2,
   "7ab0bff09dc9": 2,
   "aaf7c92a6acf": 2,
   "7c6989daefc3": 2,
   "73fe65b611b2": 3,
   "c5bfbfa7767e": 2,
-  "c179c3286b80": 2,
-  "d5be413faa76": 2,
+  "fe46cad5b209": 2,
   "f3bdfbaa2fb6": 2,
   "1830b306b6b9": 2,
   "275fa088331c": 2,
@@ -164,8 +165,8 @@
   "bb0147e46b4a": 2,
   "04cf1ac15709": 2,
   "3328c3e2b061": 2,
-  "3d67d168b94e": 2,
   "caa634e8756e": 2,
+  "3d67d168b94e": 2,
   "c40c3e4cf493": 3,
   "f3e4aae09559": 2,
   "a360c82f84af": 2,
@@ -182,6 +183,7 @@
   "2b1cc449fc9d": 2,
   "ea4acbd8756f": 3,
   "72c7e91d63fd": 2,
+  "36dff33c8fb8": 2,
   "65f14b288ce1": 2,
   "918fcb390bc9": 2,
   "8f56387b0fc2": 3,
@@ -190,55 +192,18 @@
   "b6a0ef77889c": 2,
   "e99a53fde493": 2,
   "2a7a4bd6a708": 2,
-  "f005cbb78c06": 2,
   "ed31c51af62e": 2,
+  "f005cbb78c06": 2,
   "bb2861eb55a3": 2,
   "3508ee07e99a": 2,
   "d6d95a308015": 2,
+  "f9e78555dd1d": 3,
   "f93dda3b9744": 2,
   "a09a74dc7339": 2,
-  "4b638653ded8": 2,
   "1af1d344ac4b": 2,
   "0e3d5fe8b40a": 2
  },
  "posted": {
-  "vt:0c60d47dde8a": {
-   "at": 1797713838.274796,
-   "toks": [
-    "athletic",
-    "barca",
-    "barcelona",
-    "big",
-    "catalonia",
-    "deal",
-    "ex",
-    "inviting",
-    "president",
-    "separatist",
-    "spain",
-    "why"
-   ],
-   "score": 6.13
-  },
-  "vt:a1f73568850e": {
-   "at": 1797713838.274796,
-   "toks": [
-    "against",
-    "barcelona",
-    "bayern",
-    "champion",
-    "fcb",
-    "femení",
-    "finale",
-    "league",
-    "munich",
-    "phase",
-    "stake",
-    "what",
-    "women"
-   ],
-   "score": 6.13
-  },
   "vt:c22b6c558a9d": {
    "at": 1797714138.127508,
    "toks": [
@@ -13090,23 +13055,6 @@
   ]
  },
  "us_posted": {
-  "us:9c65ed90979a": {
-   "at": 1797713838.274796,
-   "toks": [
-    "bowl",
-    "cotton",
-    "dame",
-    "fan",
-    "ha",
-    "head",
-    "notre",
-    "scratching",
-    "situation",
-    "their",
-    "ticket"
-   ],
-   "score": 6.03
-  },
   "us:517ac179513d": {
    "at": 1797714437.5483427,
    "toks": [
@@ -15098,6 +15046,15 @@
     "vow"
    ],
    "score": 7.8
+  },
+  "us:d53171118351": {
+   "at": 1797886776.797927,
+   "toks": [
+    "challenge",
+    "doug",
+    "extreme"
+   ],
+   "score": 6.66
   }
  }
 }
