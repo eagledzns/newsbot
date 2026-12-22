@@ -103,29 +103,27 @@
  },
  "coverage": {
   "4aa0691ee09f": 4,
+  "8dc8c84bc222": 7,
+  "982ec6fbe378": 2,
   "5919ed982618": 2,
   "e9936cd46d99": 3,
   "9efb11e90ead": 2,
   "ce91ea1a7330": 7,
-  "8fa860654b2e": 2,
   "df44e19db533": 4,
+  "bdffd0afb4ab": 3,
   "6b64fccf523c": 5,
-  "982ec6fbe378": 2,
-  "08f9da17544e": 6,
+  "8f97eee2421f": 2,
   "a5bff2b831b5": 2,
-  "274cfdb58261": 6,
+  "274cfdb58261": 7,
   "14dab786fdab": 2,
   "76cdf6f17bbb": 3,
-  "8f97eee2421f": 2,
-  "8dd98abcce7a": 3,
   "aa146ba31af3": 2,
   "b7097cc7c4bb": 2,
-  "0657ff6874d5": 2,
-  "44855153a845": 2,
   "b1aa06fa6906": 3,
   "b69fa06410c5": 4,
   "cb58aa5b3f18": 2,
   "f23800960f6f": 5,
+  "e77d201c9957": 3,
   "2db45778b3df": 3,
   "0fb494da64e8": 2,
   "8c7295cfb606": 3,
@@ -144,6 +142,7 @@
   "e3fe0154af43": 2,
   "6935e7e5c7c1": 2,
   "674370ed085a": 3,
+  "f2cf88e41669": 2,
   "42f2b3e85a93": 4,
   "a8ee7ca308ce": 2,
   "99756f727d8f": 3,
@@ -156,9 +155,9 @@
   "974fdeed736e": 2,
   "2ceb60b1ac77": 2,
   "57b04e34bb89": 2,
-  "e5c6a9fd7c1c": 2,
   "b3ad2f22203a": 2,
-  "b8361c8f0396": 4,
+  "e5c6a9fd7c1c": 2,
+  "2af75f6a8afe": 2,
   "36db92d5bb55": 2,
   "8e91585166eb": 2,
   "662d7ec0eaaa": 2,
@@ -174,8 +173,8 @@
   "f3bdfbaa2fb6": 2,
   "1830b306b6b9": 2,
   "275fa088331c": 2,
-  "8b8ff73d16ce": 3,
   "8bbe1c32e3df": 2,
+  "8b8ff73d16ce": 3,
   "cb40e1631e2f": 2,
   "cb6056edf955": 2,
   "a0f3a52f91e8": 2,
@@ -183,26 +182,26 @@
   "e7707ba9541f": 2,
   "8f7776d7a979": 2,
   "04cf1ac15709": 2,
-  "bdffd0afb4ab": 2,
+  "36c8181bac3b": 3,
   "3328c3e2b061": 2,
   "3d67d168b94e": 2,
   "caa634e8756e": 2,
   "c40c3e4cf493": 3,
-  "82f451472d1c": 2,
-  "f3e4aae09559": 2,
   "a360c82f84af": 2,
+  "f3e4aae09559": 2,
   "5fff0edcfc9c": 2,
   "6cdc8716f51a": 2,
   "182784ec21a7": 2,
   "b6c1bfd0755f": 2,
   "72c7e91d63fd": 2,
+  "36dff33c8fb8": 2,
   "65f14b288ce1": 2,
   "918fcb390bc9": 2,
-  "e99a53fde493": 2,
+  "681b7c7a3bc2": 2,
   "1cf338db54d2": 2,
-  "2a7a4bd6a708": 2,
-  "f005cbb78c06": 2,
+  "e99a53fde493": 2,
   "ed31c51af62e": 2,
+  "f005cbb78c06": 2,
   "bb2861eb55a3": 2,
   "3508ee07e99a": 2,
   "d6d95a308015": 2,
@@ -12882,6 +12881,36 @@
     "un"
    ],
    "score": 5.64
+  },
+  "vt:fa82fe7571e0": {
+   "at": 1797902095.6381218,
+   "toks": [
+    "bbc",
+    "down",
+    "it",
+    "just",
+    "latest",
+    "model",
+    "new",
+    "openai",
+    "reason",
+    "shut"
+   ],
+   "score": 7.02
+  },
+  "vt:fd96695479b6": {
+   "at": 1797902095.6381218,
+   "toks": [
+    "devito",
+    "mnf",
+    "patriot",
+    "qb",
+    "questionable",
+    "rib",
+    "schedule",
+    "tommy"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -12911,19 +12940,6 @@
   ]
  },
  "us_posted": {
-  "us:9f869462f7e4": {
-   "at": 1797729153.1786294,
-   "toks": [
-    "downfield",
-    "drive",
-    "kupp",
-    "lead",
-    "seahawk",
-    "take",
-    "td"
-   ],
-   "score": 7.19
-  },
   "us:461801e2b7a4": {
    "at": 1797730953.5957022,
    "toks": [
@@ -14829,6 +14845,20 @@
     "robert",
     "shattered",
     "up"
+   ],
+   "score": 6.03
+  },
+  "us:fd96695479b6": {
+   "at": 1797902095.6381218,
+   "toks": [
+    "devito",
+    "mnf",
+    "patriot",
+    "qb",
+    "questionable",
+    "rib",
+    "schedule",
+    "tommy"
    ],
    "score": 6.03
   }
