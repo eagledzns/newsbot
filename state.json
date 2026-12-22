@@ -104,19 +104,19 @@
  "coverage": {
   "982ec6fbe378": 3,
   "61b4bb1665ff": 2,
-  "807a0d98fdc9": 2,
-  "1701a768aceb": 5,
   "7aefa0613e27": 2,
+  "807a0d98fdc9": 2,
   "ce91ea1a7330": 8,
   "5919ed982618": 2,
   "df44e19db533": 5,
-  "8dd98abcce7a": 4,
   "8f97eee2421f": 3,
   "4aa0691ee09f": 4,
   "f2e7d76b232e": 3,
   "8efb18441a96": 2,
+  "b500f2977c52": 2,
   "44e5f06ef454": 2,
   "6b64fccf523c": 5,
+  "f2cf88e41669": 3,
   "08f9da17544e": 7,
   "9959d8d11952": 2,
   "c40c3e4cf493": 4,
@@ -124,6 +124,8 @@
   "d6a9f9a8088c": 2,
   "42b6d15da42f": 2,
   "8a3195b2bffd": 2,
+  "a360c82f84af": 3,
+  "2f423f7d5105": 2,
   "4e2df286f14e": 2,
   "becb4e0a545b": 2,
   "a5bff2b831b5": 2,
@@ -132,7 +134,6 @@
   "2b39e54e6d84": 2,
   "14dab786fdab": 2,
   "274cfdb58261": 6,
-  "9efb11e90ead": 2,
   "acc3f3af4381": 2,
   "974fdeed736e": 3,
   "ff5bc55248dc": 2,
@@ -152,21 +153,22 @@
   "c7281c65974a": 2,
   "3328c3e2b061": 2,
   "f23800960f6f": 3,
-  "9dfec781d645": 2,
   "6935e7e5c7c1": 2,
   "674370ed085a": 3,
   "42f2b3e85a93": 4,
   "a8ee7ca308ce": 2,
   "99756f727d8f": 3,
+  "6719d580be58": 2,
   "66a5c1a56ee5": 4,
   "70177b77066f": 2,
   "b16cb73081a4": 2,
-  "2ceb60b1ac77": 2,
   "1f65ab77a79c": 5,
+  "2ceb60b1ac77": 2,
   "57b04e34bb89": 2,
-  "b3ad2f22203a": 2,
   "867ac8573375": 2,
+  "b3ad2f22203a": 2,
   "2af75f6a8afe": 2,
+  "294c08ac027f": 2,
   "36db92d5bb55": 2,
   "8e91585166eb": 2,
   "9a6519a8c9b4": 2,
@@ -201,18 +203,18 @@
   "65f14b288ce1": 2,
   "918fcb390bc9": 2,
   "f93dda3b9744": 2,
-  "1cf338db54d2": 2,
   "e99a53fde493": 2,
+  "1cf338db54d2": 2,
   "2a7a4bd6a708": 2,
-  "ed31c51af62e": 2,
   "f005cbb78c06": 2,
-  "bb2861eb55a3": 2,
+  "ed31c51af62e": 2,
   "3508ee07e99a": 2,
-  "9b4773516515": 4,
+  "bb2861eb55a3": 2,
   "7e4c5e3125c5": 2,
-  "0e3d5fe8b40a": 2,
+  "9b4773516515": 4,
   "4b638653ded8": 2,
-  "1af1d344ac4b": 2
+  "1af1d344ac4b": 2,
+  "0e3d5fe8b40a": 2
  },
  "posted": {
   "vt:eb31d63442ab": {
@@ -13149,31 +13151,64 @@
     "হামলা"
    ],
    "score": 5.88
+  },
+  "vt:bd2b799b45a1": {
+   "at": 1797909895.833314,
+   "toks": [
+    "barishal",
+    "jamunatv",
+    "journey",
+    "launch",
+    "উপচ",
+    "পদ্মা",
+    "পড়া",
+    "ব্যাহত",
+    "ভিড়",
+    "যাত্রী",
+    "যোগাযোগ",
+    "লঞ্চ",
+    "সেতু"
+   ],
+   "score": 6.09
+  },
+  "vt:9df08dd3773e": {
+   "at": 1797909895.833314,
+   "toks": [
+    "attı",
+    "bitti",
+    "fk'da",
+    "gol",
+    "hakan",
+    "karşısında",
+    "kutlu",
+    "lk",
+    "manisa",
+    "sarıyer",
+    "sylla",
+    "varga",
+    "ve",
+    "yarı",
+    "çifte"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
    {
-    "title": "Going postal",
-    "views": 249437,
+    "title": "Frankie Valli",
+    "views": 633832,
     "ratio": 10,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Going_postal"
+    "link": "https://en.wikipedia.org/wiki/Frankie_Valli"
    },
    {
-    "title": "Tabby Stoecker",
-    "views": 114911,
+    "title": "Lance Henriksen",
+    "views": 323468,
     "ratio": 10,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Tabby_Stoecker"
-   },
-   {
-    "title": "Delta Goodrem",
-    "views": 108393,
-    "ratio": 10,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+    "link": "https://en.wikipedia.org/wiki/Lance_Henriksen"
    }
   ]
  },
@@ -15147,6 +15182,39 @@
     "wife"
    ],
    "score": 8.47
+  },
+  "us:ab0c052c3ecd": {
+   "at": 1797909895.833314,
+   "toks": [
+    "christma",
+    "coast",
+    "snarl",
+    "storm",
+    "system",
+    "travel",
+    "week"
+   ],
+   "score": 8.47
+  },
+  "us:b492e869f76d": {
+   "at": 1797909895.833314,
+   "toks": [
+    "henriksen",
+    "lance"
+   ],
+   "score": 8.09
+  },
+  "us:812233dbbf1c": {
+   "at": 1797909895.833314,
+   "toks": [
+    "had",
+    "melo",
+    "mile",
+    "shifty",
+    "some",
+    "word"
+   ],
+   "score": 7.59
   }
  }
 }
