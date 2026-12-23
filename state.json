@@ -168,20 +168,20 @@
  },
  "coverage": {
   "a45a502be35a": 4,
-  "6527965c60ea": 7,
+  "6527965c60ea": 6,
   "b164474f6b20": 5,
   "bc711476feaa": 4,
+  "4ca88893a3ef": 5,
+  "46f877cb3d2b": 4,
   "c45c7a1e8a05": 4,
   "8b012d7bcb4c": 3,
-  "4ca88893a3ef": 5,
+  "fe75b529fff0": 3,
   "d881c5329816": 3,
   "8ca200d0ef5e": 3,
   "f1ae5f344682": 5,
   "6b6d5481c40d": 3,
   "916095b362c0": 6,
-  "2ac4498eb6d7": 4,
   "8c32c7c93efe": 7,
-  "fe75b529fff0": 2,
   "e4422ab7cafc": 4,
   "8e42f360e98d": 2,
   "d271a6565537": 2,
@@ -208,32 +208,32 @@
   "45969ac0de7c": 3,
   "0d18af44246b": 2,
   "3eca08120cbc": 4,
-  "2ddaa65fc6d8": 2,
   "b3c910ccd680": 2,
+  "2ddaa65fc6d8": 2,
   "c84bd6a6b5e0": 2,
   "323ad39b94a3": 2,
-  "747b8abd65b3": 4,
+  "78752d650a9d": 3,
   "b4113dbff9d7": 2,
   "7be529a39e2a": 3,
   "9fb9ed0f9a2d": 3,
   "8d71480781b0": 2,
-  "56a5538df3f5": 2,
   "7cc5fff0b051": 2,
+  "56a5538df3f5": 2,
   "ff6d4a6f41e5": 2,
   "da4c40960e82": 3,
   "9b88ae2815e3": 2,
+  "747b8abd65b3": 4,
   "223d5ae0a73b": 2,
   "b1884bee8048": 2,
   "878dfd48b330": 2,
   "cdd872420d3c": 2,
   "ae3b78ccce98": 2,
-  "78752d650a9d": 3,
   "90f78e0d07bf": 2,
   "02053e00a99c": 2,
   "befbce59f223": 2,
   "4c9017166f50": 2,
-  "15c414a6676b": 3,
   "05f439cd0c49": 2,
+  "15c414a6676b": 3,
   "3f6db2f79138": 2,
   "57bd6564eb1e": 3,
   "0ac652d97a4e": 2,
@@ -268,42 +268,6 @@
   "a705e3643369": 2
  },
  "posted": {
-  "vt:61af27663537": {
-   "at": 1797822828.5898232,
-   "toks": [
-    "age",
-    "gallagher",
-    "gilded",
-    "hbo",
-    "it",
-    "movie",
-    "not",
-    "peter",
-    "plan",
-    "soon",
-    "too"
-   ],
-   "score": 6.03
-  },
-  "vt:cae226cc3ecc": {
-   "at": 1797822828.5898232,
-   "toks": [
-    "aralık",
-    "ayşe",
-    "bahar",
-    "elendi",
-    "elenen",
-    "kim",
-    "masterchef",
-    "masterchef'te",
-    "mi",
-    "mı",
-    "nilay",
-    "si",
-    "tolgahan"
-   ],
-   "score": 5.62
-  },
   "vt:e0f9f203f618": {
    "at": 1797823128.0611455,
    "toks": [
@@ -12623,6 +12587,43 @@
     "সৃষ্"
    ],
    "score": 6.62
+  },
+  "vt:7a7e1c8a0d5c": {
+   "at": 1797995787.462301,
+   "toks": [
+    "bring",
+    "energize",
+    "islander",
+    "juice",
+    "nhl",
+    "ot",
+    "schaefer",
+    "that",
+    "win"
+   ],
+   "score": 6.03
+  },
+  "vt:4f34e2a11bc5": {
+   "at": 1797995787.462301,
+   "toks": [
+    "avenger",
+    "back",
+    "bring",
+    "cyclop",
+    "debuting",
+    "doomsday",
+    "first",
+    "jame",
+    "marsden",
+    "men",
+    "movie",
+    "photo",
+    "proud",
+    "set",
+    "share",
+    "year"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12645,23 +12646,6 @@
   ]
  },
  "us_posted": {
-  "us:61af27663537": {
-   "at": 1797822828.5898232,
-   "toks": [
-    "age",
-    "gallagher",
-    "gilded",
-    "hbo",
-    "it",
-    "movie",
-    "not",
-    "peter",
-    "plan",
-    "soon",
-    "too"
-   ],
-   "score": 6.03
-  },
   "us:f98cf325eb0c": {
    "at": 1797823428.0636675,
    "toks": [
@@ -14367,6 +14351,21 @@
     "pullback",
     "syria",
     "trump"
+   ],
+   "score": 6.03
+  },
+  "us:7a7e1c8a0d5c": {
+   "at": 1797995787.462301,
+   "toks": [
+    "bring",
+    "energize",
+    "islander",
+    "juice",
+    "nhl",
+    "ot",
+    "schaefer",
+    "that",
+    "win"
    ],
    "score": 6.03
   }
