@@ -168,19 +168,19 @@
  },
  "coverage": {
   "4ca88893a3ef": 5,
+  "d881c5329816": 3,
   "6527965c60ea": 3,
   "95b0c33d5b31": 3,
-  "8c32c7c93efe": 7,
+  "b164474f6b20": 2,
   "2ac4498eb6d7": 3,
+  "8c32c7c93efe": 7,
   "4239c9f30864": 4,
-  "916095b362c0": 8,
   "e4422ab7cafc": 4,
-  "c4fc072cfb43": 2,
   "c5aabc6793bf": 4,
   "b3c910ccd680": 2,
-  "45969ac0de7c": 4,
   "ab1a41774a09": 2,
   "e68719402c91": 4,
+  "916095b362c0": 6,
   "cdd90c80cd12": 4,
   "618ea5fba7c9": 4,
   "4e919d0ddd46": 2,
@@ -196,15 +196,17 @@
   "0a1a82f6b549": 2,
   "9fb9ed0f9a2d": 4,
   "288ab1c650ea": 2,
+  "45969ac0de7c": 3,
   "9e51f5d40b4c": 2,
   "f1ae5f344682": 4,
   "0d18af44246b": 2,
+  "fe7195bd672c": 2,
   "7e22e13ea6e8": 2,
   "3eca08120cbc": 4,
   "c84bd6a6b5e0": 2,
   "323ad39b94a3": 2,
   "d4b1c5912e49": 3,
-  "c238433b334c": 2,
+  "2ecb063a0a73": 3,
   "2cc89d3c66a1": 2,
   "8d71480781b0": 2,
   "328460d72553": 3,
@@ -241,10 +243,9 @@
   "c45c7a1e8a05": 3,
   "83cead3498d3": 2,
   "10591b0e7679": 2,
-  "747b8abd65b3": 2,
   "149bb0a8446e": 2,
-  "a9bc3a60d399": 2,
   "915b32d10808": 2,
+  "a9bc3a60d399": 2,
   "7cc5fff0b051": 2,
   "39621d244335": 2,
   "a5b035eb6f78": 2,
@@ -261,9 +262,9 @@
   "cea2891aed37": 2,
   "04a62027d107": 2,
   "8239e7e5aa03": 2,
+  "6b17b944cded": 3,
   "995e43426b9e": 4,
   "e6520f9fa59f": 2,
-  "6b17b944cded": 3,
   "0d16fd9db709": 2,
   "803f9d680ebc": 2,
   "78752d650a9d": 2,
@@ -271,43 +272,6 @@
   "9959d8d11952": 2
  },
  "posted": {
-  "vt:ee63fefb2740": {
-   "at": 1797814413.3503013,
-   "toks": [
-    "alive",
-    "before",
-    "bryce",
-    "coming",
-    "game",
-    "loser",
-    "nfl",
-    "panther",
-    "playoff",
-    "right",
-    "tonight",
-    "week",
-    "winner",
-    "young"
-   ],
-   "score": 6.91
-  },
-  "vt:0f782fad8d7b": {
-   "at": 1797814413.3503013,
-   "toks": [
-    "'people",
-    "aap",
-    "akali",
-    "alliance'",
-    "bjp",
-    "dal",
-    "interview",
-    "leader",
-    "manish",
-    "sisodia",
-    "upset"
-   ],
-   "score": 6.14
-  },
   "vt:552b197e258a": {
    "at": 1797814713.359964,
    "toks": [
@@ -12801,26 +12765,6 @@
   ]
  },
  "us_posted": {
-  "us:ee63fefb2740": {
-   "at": 1797814413.3503013,
-   "toks": [
-    "alive",
-    "before",
-    "bryce",
-    "coming",
-    "game",
-    "loser",
-    "nfl",
-    "panther",
-    "playoff",
-    "right",
-    "tonight",
-    "week",
-    "winner",
-    "young"
-   ],
-   "score": 6.91
-  },
   "us:e778fdd3b7a9": {
    "at": 1797815012.67274,
    "toks": [
@@ -14542,6 +14486,16 @@
     "world"
    ],
    "score": 6.03
+  },
+  "us:fd01b0b8fec1": {
+   "at": 1797987386.799488,
+   "toks": [
+    "ready",
+    "slim",
+    "they",
+    "weren't"
+   ],
+   "score": 7.23
   }
  }
 }
