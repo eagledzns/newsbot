@@ -167,22 +167,21 @@
   }
  },
  "coverage": {
+  "6527965c60ea": 6,
   "4ca88893a3ef": 5,
-  "6527965c60ea": 3,
-  "95b0c33d5b31": 3,
   "2ac4498eb6d7": 3,
   "8c32c7c93efe": 7,
+  "e4422ab7cafc": 4,
   "4239c9f30864": 4,
+  "74d834ce22d1": 2,
   "c4fc072cfb43": 2,
   "c5aabc6793bf": 4,
   "b3c910ccd680": 2,
   "916095b362c0": 7,
-  "e4422ab7cafc": 3,
   "ab1a41774a09": 2,
   "e68719402c91": 4,
   "cdd90c80cd12": 4,
   "618ea5fba7c9": 4,
-  "2cc89d3c66a1": 2,
   "4e919d0ddd46": 2,
   "6719d580be58": 2,
   "67d659a3abb0": 2,
@@ -193,12 +192,11 @@
   "c7cac81fb64d": 2,
   "a2c473755c6e": 3,
   "a8a9f01dd260": 4,
-  "168ff5c37242": 2,
+  "0a1a82f6b549": 2,
   "9fb9ed0f9a2d": 4,
   "288ab1c650ea": 2,
   "45969ac0de7c": 3,
   "9e51f5d40b4c": 2,
-  "7a4c2eec2edf": 2,
   "f1ae5f344682": 4,
   "0d18af44246b": 2,
   "7e22e13ea6e8": 2,
@@ -208,11 +206,11 @@
   "d4b1c5912e49": 3,
   "9dc1e59dd0d6": 2,
   "c238433b334c": 2,
+  "2cc89d3c66a1": 2,
   "8d71480781b0": 2,
   "328460d72553": 3,
   "ae3b78ccce98": 3,
   "ce3971c28f55": 2,
-  "fd3e93b5bd6a": 3,
   "96f4f875d6e8": 2,
   "35d2bf0b11d0": 2,
   "9b88ae2815e3": 2,
@@ -221,23 +219,27 @@
   "81a3e91b6d90": 2,
   "32fe3e814862": 2,
   "b1884bee8048": 2,
-  "2dbb3623bf3d": 2,
   "878dfd48b330": 2,
+  "446fdbbe41ba": 2,
+  "2dbb3623bf3d": 2,
+  "7a4c2eec2edf": 2,
   "cdd872420d3c": 2,
-  "c45c7a1e8a05": 3,
   "69837a3840f1": 3,
   "02053e00a99c": 2,
   "099e05902dea": 2,
   "befbce59f223": 2,
-  "05f439cd0c49": 2,
+  "fd3e93b5bd6a": 3,
   "15c414a6676b": 3,
+  "05f439cd0c49": 2,
   "3f6db2f79138": 2,
   "57bd6564eb1e": 3,
   "0ac652d97a4e": 2,
   "e391b4b6d888": 2,
   "e5a80e30ded9": 2,
+  "9c5bb11022ff": 2,
   "cfcf2e3bb541": 2,
   "b7118ffbb866": 2,
+  "c45c7a1e8a05": 3,
   "83cead3498d3": 2,
   "10591b0e7679": 2,
   "747b8abd65b3": 2,
@@ -253,8 +255,8 @@
   "8b012d7bcb4c": 2,
   "a79290049139": 2,
   "7fc6e986272a": 2,
-  "223d5ae0a73b": 2,
   "a58d317681a2": 2,
+  "223d5ae0a73b": 2,
   "8c38f3df67c0": 2,
   "e627b287f17a": 2,
   "cea2891aed37": 2,
@@ -270,22 +272,6 @@
   "9959d8d11952": 2
  },
  "posted": {
-  "vt:08ebb73b2325": {
-   "at": 1797813812.7466655,
-   "toks": [
-    "cardinal",
-    "game",
-    "learned",
-    "nfl",
-    "season",
-    "standing",
-    "sunday",
-    "we",
-    "week",
-    "what"
-   ],
-   "score": 7.34
-  },
   "vt:ee63fefb2740": {
    "at": 1797814413.3503013,
    "toks": [
@@ -12736,6 +12722,48 @@
     "will"
    ],
    "score": 5.62
+  },
+  "vt:daaf1dbc585d": {
+   "at": 1797986786.9738796,
+   "toks": [
+    "breakup",
+    "could",
+    "final",
+    "laker",
+    "lebron",
+    "meet",
+    "nba",
+    "offseason",
+    "tonight"
+   ],
+   "score": 6.32
+  },
+  "vt:c1d379c294cf": {
+   "at": 1797986786.9738796,
+   "toks": [
+    "'women",
+    "bjp",
+    "cash",
+    "check",
+    "cm",
+    "dimple",
+    "fall",
+    "gov",
+    "government",
+    "hit",
+    "kamal",
+    "online",
+    "out",
+    "poll",
+    "pre",
+    "rs",
+    "sops'",
+    "statu",
+    "up",
+    "won't",
+    "yadav"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -12758,41 +12786,6 @@
   ]
  },
  "us_posted": {
-  "us:08ebb73b2325": {
-   "at": 1797813812.7466655,
-   "toks": [
-    "cardinal",
-    "game",
-    "learned",
-    "nfl",
-    "season",
-    "standing",
-    "sunday",
-    "we",
-    "week",
-    "what"
-   ],
-   "score": 7.34
-  },
-  "us:970af88bc01a": {
-   "at": 1797813812.7466655,
-   "toks": [
-    "'respectable'",
-    "aaron",
-    "finish",
-    "glenn",
-    "hot",
-    "impact",
-    "jet",
-    "nfl",
-    "potential",
-    "rumor",
-    "season",
-    "seat",
-    "standing"
-   ],
-   "score": 6.03
-  },
   "us:ee63fefb2740": {
    "at": 1797814413.3503013,
    "toks": [
@@ -14499,6 +14492,39 @@
     "matchup",
     "open",
     "thread"
+   ],
+   "score": 6.03
+  },
+  "us:daaf1dbc585d": {
+   "at": 1797986786.9738796,
+   "toks": [
+    "breakup",
+    "could",
+    "final",
+    "laker",
+    "lebron",
+    "meet",
+    "nba",
+    "offseason",
+    "tonight"
+   ],
+   "score": 6.32
+  },
+  "us:d8f8f003ab4a": {
+   "at": 1797986786.9738796,
+   "toks": [
+    "around",
+    "block",
+    "dwayne",
+    "final",
+    "johnson",
+    "jumanji",
+    "jungle",
+    "open",
+    "review",
+    "rumble",
+    "time",
+    "world"
    ],
    "score": 6.03
   }
