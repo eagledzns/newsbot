@@ -168,30 +168,28 @@
  },
  "coverage": {
   "6527965c60ea": 7,
+  "bc711476feaa": 4,
   "b164474f6b20": 5,
-  "916095b362c0": 7,
-  "7cf53b430b09": 2,
+  "f83e2c42215b": 2,
+  "4ca88893a3ef": 5,
   "8ca200d0ef5e": 4,
   "f1ae5f344682": 5,
-  "fe75b529fff0": 3,
-  "4ca88893a3ef": 5,
-  "bc711476feaa": 2,
   "d881c5329816": 3,
+  "fe75b529fff0": 3,
+  "8c32c7c93efe": 7,
   "2ac4498eb6d7": 4,
   "c45c7a1e8a05": 4,
-  "8c32c7c93efe": 6,
+  "6b6d5481c40d": 2,
   "8b012d7bcb4c": 3,
   "e4422ab7cafc": 4,
   "d271a6565537": 2,
   "c5aabc6793bf": 5,
   "a9bc3a60d399": 3,
-  "6b6d5481c40d": 2,
+  "916095b362c0": 6,
   "3e74b45e1fec": 2,
-  "b3c910ccd680": 2,
   "960464d2fc14": 3,
   "e68719402c91": 4,
   "6719d580be58": 3,
-  "b4113dbff9d7": 3,
   "618ea5fba7c9": 4,
   "0e2016b97bf2": 3,
   "4e919d0ddd46": 2,
@@ -208,9 +206,12 @@
   "0d18af44246b": 2,
   "3eca08120cbc": 4,
   "90f78e0d07bf": 2,
+  "b3c910ccd680": 2,
   "c84bd6a6b5e0": 2,
+  "7a4c2eec2edf": 3,
   "323ad39b94a3": 2,
   "fbabd5a8f8ff": 2,
+  "b4113dbff9d7": 2,
   "7be529a39e2a": 3,
   "9fb9ed0f9a2d": 3,
   "2cc89d3c66a1": 2,
@@ -225,15 +226,14 @@
   "223d5ae0a73b": 2,
   "b1884bee8048": 2,
   "878dfd48b330": 2,
-  "7a4c2eec2edf": 2,
   "cdd872420d3c": 2,
   "ae3b78ccce98": 2,
   "78752d650a9d": 3,
   "02053e00a99c": 2,
   "befbce59f223": 2,
   "4c9017166f50": 2,
-  "15c414a6676b": 3,
   "05f439cd0c49": 2,
+  "15c414a6676b": 3,
   "3f6db2f79138": 2,
   "57bd6564eb1e": 3,
   "0ac652d97a4e": 2,
@@ -247,7 +247,6 @@
   "83cead3498d3": 2,
   "10591b0e7679": 2,
   "6801ab2908e8": 2,
-  "149bb0a8446e": 2,
   "915b32d10808": 2,
   "7cc5fff0b051": 2,
   "2d700959c8e4": 2,
@@ -268,45 +267,6 @@
   "a705e3643369": 2
  },
  "posted": {
-  "8345b1fbd51e": {
-   "at": 1797821613.5353122,
-   "toks": [
-    "chilling",
-    "drop",
-    "first",
-    "fleet",
-    "footage",
-    "hormuz",
-    "iran",
-    "irgc",
-    "laying",
-    "mine",
-    "navy",
-    "notice",
-    "put",
-    "release",
-    "strait",
-    "us",
-    "video"
-   ],
-   "score": 6.49
-  },
-  "vt:1298f357e326": {
-   "at": 1797821613.5353122,
-   "toks": [
-    "afp",
-    "analysi",
-    "hit",
-    "hormuz",
-    "mine",
-    "not",
-    "ship",
-    "source",
-    "strait",
-    "strike"
-   ],
-   "score": 6.03
-  },
   "vt:61af27663537": {
    "at": 1797822828.5898232,
    "toks": [
@@ -12627,22 +12587,6 @@
   ]
  },
  "us_posted": {
-  "us:1298f357e326": {
-   "at": 1797821613.5353122,
-   "toks": [
-    "afp",
-    "analysi",
-    "hit",
-    "hormuz",
-    "mine",
-    "not",
-    "ship",
-    "source",
-    "strait",
-    "strike"
-   ],
-   "score": 6.03
-  },
   "us:61af27663537": {
    "at": 1797822828.5898232,
    "toks": [
@@ -14348,6 +14292,23 @@
     "political",
     "trump",
     "wane"
+   ],
+   "score": 6.03
+  },
+  "us:7e17e70a2dbe": {
+   "at": 1797994587.6142933,
+   "toks": [
+    "against",
+    "back",
+    "cnn",
+    "expect",
+    "hama",
+    "israel",
+    "israeli",
+    "new",
+    "pullback",
+    "syria",
+    "trump"
    ],
    "score": 6.03
   }
