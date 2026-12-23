@@ -168,13 +168,14 @@
  },
  "coverage": {
   "6527965c60ea": 7,
-  "bc711476feaa": 3,
-  "b164474f6b20": 4,
+  "b164474f6b20": 5,
   "7cf53b430b09": 2,
+  "bc711476feaa": 3,
   "c45c7a1e8a05": 4,
   "f1ae5f344682": 5,
   "4ca88893a3ef": 5,
   "d881c5329816": 3,
+  "8ca200d0ef5e": 3,
   "ab1a41774a09": 2,
   "2ac4498eb6d7": 3,
   "8c32c7c93efe": 7,
@@ -186,14 +187,13 @@
   "a9bc3a60d399": 3,
   "6b6d5481c40d": 2,
   "916095b362c0": 7,
-  "6719d580be58": 3,
   "960464d2fc14": 3,
-  "8ca200d0ef5e": 2,
   "e68719402c91": 4,
   "2cc89d3c66a1": 2,
   "618ea5fba7c9": 4,
   "4e919d0ddd46": 2,
   "cdd872420d3c": 2,
+  "6719d580be58": 2,
   "8886de0996b5": 3,
   "67d659a3abb0": 2,
   "cdd90c80cd12": 2,
@@ -209,13 +209,16 @@
   "3eca08120cbc": 4,
   "b3c910ccd680": 2,
   "c84bd6a6b5e0": 2,
+  "7a4c2eec2edf": 3,
   "90f78e0d07bf": 2,
   "323ad39b94a3": 2,
   "b4113dbff9d7": 2,
+  "747b8abd65b3": 4,
   "fbabd5a8f8ff": 2,
   "7be529a39e2a": 3,
   "9fb9ed0f9a2d": 3,
   "8d71480781b0": 2,
+  "ce3971c28f55": 2,
   "9bffd852e9c9": 2,
   "96f4f875d6e8": 2,
   "9b88ae2815e3": 2,
@@ -223,17 +226,15 @@
   "7cc5fff0b051": 2,
   "223d5ae0a73b": 2,
   "b1884bee8048": 2,
-  "747b8abd65b3": 3,
   "878dfd48b330": 2,
-  "7a4c2eec2edf": 2,
   "ae3b78ccce98": 2,
   "78752d650a9d": 3,
   "02053e00a99c": 2,
   "099e05902dea": 2,
   "befbce59f223": 2,
   "4c9017166f50": 2,
-  "15c414a6676b": 3,
   "05f439cd0c49": 2,
+  "15c414a6676b": 3,
   "3f6db2f79138": 2,
   "57bd6564eb1e": 3,
   "0ac652d97a4e": 2,
@@ -245,19 +246,19 @@
   "69837a3840f1": 2,
   "9c5bb11022ff": 2,
   "39621d244335": 2,
-  "659a6e2d0bcb": 2,
   "d4b1c5912e49": 2,
   "83cead3498d3": 2,
   "10591b0e7679": 2,
   "6801ab2908e8": 2,
+  "149bb0a8446e": 2,
   "915b32d10808": 2,
   "a5b035eb6f78": 2,
   "ee718ebd8af9": 2,
   "d7fdd1e95840": 2,
   "337a6b8f6cf3": 2,
+  "a58d317681a2": 2,
   "a74e2e16232d": 2,
   "b7335d864c29": 2,
-  "a58d317681a2": 2,
   "8c38f3df67c0": 2,
   "6ea2cabc7732": 2,
   "e627b287f17a": 2,
@@ -271,50 +272,6 @@
   "6b17b944cded": 2
  },
  "posted": {
-  "vt:594f0bcf995f": {
-   "at": 1797819813.33076,
-   "toks": [
-    "chance",
-    "last",
-    "nbc",
-    "nosed",
-    "red",
-    "reindeer",
-    "rudolph",
-    "see",
-    "thi",
-    "tonight",
-    "year",
-    "your"
-   ],
-   "score": 5.62
-  },
-  "vt:d56faea3230a": {
-   "at": 1797819813.33076,
-   "toks": [
-    "30k",
-    "altercation",
-    "brown",
-    "chuck",
-    "clark",
-    "db",
-    "ejection",
-    "fined",
-    "jc",
-    "latham",
-    "led",
-    "lion",
-    "more",
-    "offensive",
-    "st",
-    "suspension",
-    "tackle",
-    "than",
-    "that",
-    "titan"
-   ],
-   "score": 5.62
-  },
   "vt:9c0701d170df": {
    "at": 1797820113.4098732,
    "toks": [
@@ -12589,6 +12546,42 @@
     "يعقل"
    ],
    "score": 5.62
+  },
+  "vt:1959804971b8": {
+   "at": 1797992787.484449,
+   "toks": [
+    "food",
+    "fruit",
+    "horror",
+    "hospital",
+    "kill",
+    "nine",
+    "one",
+    "outbreak",
+    "popular",
+    "put",
+    "salmonella",
+    "sicknes",
+    "supermarket"
+   ],
+   "score": 6.32
+  },
+  "vt:85e47ac07ac9": {
+   "at": 1797992787.484449,
+   "toks": [
+    "above",
+    "dip",
+    "financial",
+    "indian",
+    "lead",
+    "losse",
+    "low",
+    "month",
+    "oil",
+    "rise",
+    "share"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -14248,6 +14241,45 @@
     "trump"
    ],
    "score": 7.59
+  },
+  "us:6b83973b38df": {
+   "at": 1797992787.484449,
+   "toks": [
+    "actor",
+    "breaking",
+    "clint",
+    "die",
+    "eastwood"
+   ],
+   "score": 8.04
+  },
+  "us:bd766382bd59": {
+   "at": 1797992787.484449,
+   "toks": [
+    "christma",
+    "conservative",
+    "deal",
+    "democrat",
+    "host",
+    "perfect",
+    "present",
+    "trump"
+   ],
+   "score": 7.88
+  },
+  "us:ff7a4157153a": {
+   "at": 1797992787.484449,
+   "toks": [
+    "cnn",
+    "got",
+    "have",
+    "new",
+    "renew",
+    "season",
+    "sixth",
+    "you"
+   ],
+   "score": 6.03
   }
  }
 }
