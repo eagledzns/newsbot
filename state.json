@@ -157,34 +157,35 @@
   }
  },
  "coverage": {
-  "877be31aa093": 7,
-  "6ef296a7d297": 6,
+  "877be31aa093": 6,
   "ad68676841fb": 4,
+  "6ef296a7d297": 6,
   "46f877cb3d2b": 3,
-  "9d54481d2ec0": 4,
-  "7057ce539403": 4,
+  "b04f85bf4ca9": 3,
   "7ecd2fe21397": 2,
+  "9d54481d2ec0": 4,
+  "3cf3f126107b": 5,
   "b2ace7729ae5": 7,
-  "3cf3f126107b": 4,
-  "ec1494e927db": 2,
+  "860d9ef88c2a": 6,
+  "471645c560ca": 2,
   "0a664cbc4f8a": 6,
   "71852e2c656b": 3,
-  "860d9ef88c2a": 5,
   "1b54a0ee1576": 2,
   "c9bb9c90bfe9": 3,
-  "29eee0d31c68": 3,
   "b42e15004da4": 2,
   "8f71c3f720dd": 2,
   "f17d7510b86c": 3,
-  "c9996960e87a": 2,
-  "f2dda0fe3a38": 3,
   "aa2a80a75d42": 4,
+  "f2dda0fe3a38": 3,
+  "29eee0d31c68": 3,
   "184d5d0d40d6": 2,
   "660c9de57505": 4,
   "ed76e08476d1": 2,
   "273d49215646": 2,
   "4e127570c46c": 3,
   "a31446f2f5c3": 3,
+  "dff4e67ac9ea": 3,
+  "0f289061cd61": 4,
   "86fae05b089a": 2,
   "58618900a26e": 2,
   "c7175255f799": 2,
@@ -198,8 +199,9 @@
   "4e518a100cf1": 2,
   "be9db0bf313c": 2,
   "43213ec324dc": 3,
-  "3a0fdb7a256c": 3,
   "1722558e28f5": 2,
+  "3a0fdb7a256c": 3,
+  "d4f604d25053": 3,
   "30789a3f5d8f": 2,
   "fadeec7d229e": 2,
   "ed0967149d0b": 2,
@@ -209,26 +211,25 @@
   "8b876e9399ac": 2,
   "c31e52e11a03": 2,
   "2c95aa726e46": 4,
+  "1a69227342f0": 2,
   "73bbab94627f": 3,
   "4c7fb4ec10dc": 2,
   "72b46c7d5440": 3,
   "7e0e5ff24dd1": 2,
   "5b0cf7f6b179": 3,
+  "948abc5edc2e": 2,
   "84e883c5fd87": 2,
-  "7ed5434fe9fd": 2,
   "94dbf89cb68a": 2,
+  "e02c050cc6bc": 2,
   "55b52a67e605": 2,
   "5171acc4a00a": 3,
   "2d8eceec30c1": 2,
   "5bd1e7921276": 2,
   "fae9833db45c": 2,
   "4c0009e1b526": 2,
-  "d4f604d25053": 2,
   "d881d3a7131d": 2,
   "169d59fff18f": 3,
-  "dff4e67ac9ea": 2,
   "42726f3f1c0d": 2,
-  "0f289061cd61": 3,
   "a0662f4e3f79": 2,
   "70730ae6167a": 2,
   "a2401bb973b6": 2,
@@ -240,8 +241,8 @@
   "3cd62f95f834": 2,
   "4215cb26ab04": 2,
   "959a6d93b982": 2,
-  "0fefcc670288": 2,
   "fd13e6ab2640": 2,
+  "0fefcc670288": 2,
   "85d25915a823": 2,
   "5f430f697683": 2,
   "753303b0e00d": 2,
@@ -258,33 +259,6 @@
   "82f7c9e6be24": 2
  },
  "posted": {
-  "vt:bd94bdea53dd": {
-   "at": 1797886476.942279,
-   "toks": [
-    "alysson",
-    "aston",
-    "emery",
-    "rapid",
-    "rise",
-    "score",
-    "under",
-    "villa"
-   ],
-   "score": 6.23
-  },
-  "vt:0435712fc637": {
-   "at": 1797886476.942279,
-   "toks": [
-    "being",
-    "bottom",
-    "christma",
-    "epl",
-    "manchester",
-    "reality",
-    "united"
-   ],
-   "score": 5.62
-  },
   "vt:287425a80518": {
    "at": 1797887076.7252555,
    "toks": [
@@ -12345,6 +12319,44 @@
     "won"
    ],
    "score": 6.03
+  },
+  "b04f85bf4ca9": {
+   "at": 1798059428.566093,
+   "toks": [
+    "administration",
+    "block",
+    "deport",
+    "deportation",
+    "effort",
+    "federal",
+    "judge",
+    "live",
+    "pause",
+    "plan",
+    "policy",
+    "refugee",
+    "somali",
+    "temporarily",
+    "trump",
+    "us"
+   ],
+   "score": 5.74
+  },
+  "vt:05e75033eb68": {
+   "at": 1798059428.566093,
+   "toks": [
+    "actually",
+    "airport",
+    "christma",
+    "familie",
+    "life",
+    "love",
+    "real",
+    "reunite",
+    "scene",
+    "uk"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14012,6 +14024,25 @@
     "will"
    ],
    "score": 6.32
+  },
+  "us:c1ba2dbe2863": {
+   "at": 1798059428.566093,
+   "toks": [
+    "administration",
+    "block",
+    "deport",
+    "effort",
+    "federal",
+    "halt",
+    "judge",
+    "live",
+    "refugee",
+    "removal",
+    "somali",
+    "temporarily",
+    "trump"
+   ],
+   "score": 6.03
   }
  }
 }
