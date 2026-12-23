@@ -167,23 +167,25 @@
   "b2ace7729ae5": 7,
   "b04f85bf4ca9": 2,
   "471645c560ca": 2,
-  "85d25915a823": 3,
   "0a664cbc4f8a": 6,
   "71852e2c656b": 3,
   "860d9ef88c2a": 6,
   "6ef296a7d297": 4,
   "dcd0ea83af19": 3,
+  "d881d3a7131d": 2,
+  "85d25915a823": 3,
   "3cf3f126107b": 4,
   "1b54a0ee1576": 2,
+  "fadeec7d229e": 3,
   "c9bb9c90bfe9": 3,
   "4215cb26ab04": 2,
-  "8f71c3f720dd": 2,
   "b42e15004da4": 2,
+  "8f71c3f720dd": 2,
   "f17d7510b86c": 3,
   "ce518c162e77": 2,
   "267e8ef55c53": 3,
-  "f2dda0fe3a38": 3,
   "aa2a80a75d42": 4,
+  "f2dda0fe3a38": 3,
   "29eee0d31c68": 3,
   "184d5d0d40d6": 2,
   "660c9de57505": 4,
@@ -191,6 +193,7 @@
   "273d49215646": 2,
   "4e127570c46c": 3,
   "a31446f2f5c3": 3,
+  "0f289061cd61": 4,
   "86fae05b089a": 2,
   "c7175255f799": 2,
   "be5a9085e754": 2,
@@ -204,10 +207,9 @@
   "dff4e67ac9ea": 3,
   "be9db0bf313c": 2,
   "43213ec324dc": 3,
-  "1722558e28f5": 2,
   "3a0fdb7a256c": 3,
+  "1722558e28f5": 2,
   "30789a3f5d8f": 2,
-  "fadeec7d229e": 2,
   "b5c5ae7f30f0": 2,
   "bf98072a5de9": 2,
   "3240596f26d1": 2,
@@ -233,10 +235,8 @@
   "5bd1e7921276": 2,
   "fae9833db45c": 2,
   "4c0009e1b526": 2,
-  "d881d3a7131d": 2,
   "169d59fff18f": 3,
   "42726f3f1c0d": 2,
-  "0f289061cd61": 3,
   "a0662f4e3f79": 2,
   "70730ae6167a": 2,
   "a2401bb973b6": 2,
@@ -263,56 +263,6 @@
   "82f7c9e6be24": 2
  },
  "posted": {
-  "cb95c8c4251d": {
-   "at": 1797887976.6424878,
-   "toks": [
-    "attack",
-    "drone",
-    "four",
-    "highway",
-    "iraq",
-    "killed",
-    "people"
-   ],
-   "score": 6.22
-  },
-  "76cdf6f17bbb": {
-   "at": 1797887976.6424878,
-   "toks": [
-    "die",
-    "egypt",
-    "egyptian",
-    "legend",
-    "los",
-    "mohamed",
-    "mounir",
-    "mourn",
-    "music",
-    "renowned",
-    "singer"
-   ],
-   "score": 5.69
-  },
-  "vt:e6266bc04dcb": {
-   "at": 1797887976.6424878,
-   "toks": [
-    "bbc",
-    "caught",
-    "finally",
-    "he",
-    "hid",
-    "horrifying",
-    "how",
-    "husband",
-    "joanne",
-    "new",
-    "secret",
-    "wa",
-    "year",
-    "young"
-   ],
-   "score": 6.08
-  },
   "vt:91cb315a6405": {
    "at": 1797888277.3248942,
    "toks": [
@@ -12401,6 +12351,46 @@
     "suffer"
    ],
    "score": 5.62
+  },
+  "vt:8a1a6f6195d4": {
+   "at": 1798060957.1016164,
+   "toks": [
+    "ad",
+    "basketball",
+    "benedict",
+    "david",
+    "hiring",
+    "it",
+    "men",
+    "texa",
+    "uconn",
+    "vacancy"
+   ],
+   "score": 5.62
+  },
+  "vt:69877d8d59dc": {
+   "at": 1798060957.1016164,
+   "toks": [
+    "barry",
+    "black",
+    "blurred",
+    "championship",
+    "dart",
+    "day",
+    "eye",
+    "gerwen",
+    "just",
+    "keane",
+    "michael",
+    "pain",
+    "sport",
+    "up",
+    "van",
+    "vision",
+    "waking",
+    "world"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12423,20 +12413,6 @@
   ]
  },
  "us_posted": {
-  "us:aaf8ccc17d13": {
-   "at": 1797887976.6424878,
-   "toks": [
-    "away",
-    "flight",
-    "launch",
-    "live",
-    "minute",
-    "spacex",
-    "starship",
-    "update"
-   ],
-   "score": 6.32
-  },
   "us:f1c64a2f0ac2": {
    "at": 1797888277.3248942,
    "toks": [
