@@ -157,26 +157,29 @@
   }
  },
  "coverage": {
-  "877be31aa093": 6,
+  "877be31aa093": 5,
   "ad68676841fb": 4,
   "b2ace7729ae5": 8,
   "da085af6f5b2": 3,
+  "89c605311707": 3,
   "1b54a0ee1576": 3,
   "eeabe194860c": 2,
-  "89c605311707": 3,
   "46f877cb3d2b": 3,
+  "b88b22b70a22": 2,
   "7ecd2fe21397": 2,
   "644865262e23": 2,
   "64e0f2bc34d1": 2,
   "29eee0d31c68": 3,
-  "b04f85bf4ca9": 2,
   "471645c560ca": 2,
   "0a664cbc4f8a": 6,
   "71852e2c656b": 3,
   "860d9ef88c2a": 6,
   "6ef296a7d297": 4,
+  "dcd0ea83af19": 3,
+  "5239b460f193": 2,
   "85d25915a823": 3,
   "9d54481d2ec0": 3,
+  "ce518c162e77": 2,
   "3cf3f126107b": 4,
   "c9bb9c90bfe9": 3,
   "4215cb26ab04": 2,
@@ -184,7 +187,6 @@
   "8f71c3f720dd": 2,
   "21937aef76bb": 4,
   "f17d7510b86c": 3,
-  "ce518c162e77": 2,
   "267e8ef55c53": 3,
   "f2dda0fe3a38": 3,
   "aa2a80a75d42": 4,
@@ -201,7 +203,6 @@
   "dfd716b86418": 2,
   "22cd0e3c13d3": 3,
   "c0c822f2f0be": 2,
-  "68bc214b4eae": 2,
   "4e518a100cf1": 2,
   "dff4e67ac9ea": 3,
   "be9db0bf313c": 2,
@@ -223,6 +224,7 @@
   "4c7fb4ec10dc": 2,
   "17b6aaecd68e": 2,
   "0a4a968ebc2f": 2,
+  "6dea7ac60d92": 2,
   "5723f9aa1f76": 2,
   "72b46c7d5440": 3,
   "861c23736704": 2,
@@ -246,8 +248,8 @@
   "2544c048cf04": 3,
   "923cd747d9f8": 2,
   "3cd62f95f834": 2,
-  "fd13e6ab2640": 2,
   "0fefcc670288": 2,
+  "fd13e6ab2640": 2,
   "5f430f697683": 2,
   "753303b0e00d": 2,
   "8bdfaa2def8d": 2,
@@ -260,41 +262,6 @@
   "edb905bc6ce4": 2
  },
  "posted": {
-  "vt:d38e7ff798b6": {
-   "at": 1797892477.1019337,
-   "toks": [
-    "aston",
-    "bet",
-    "builder",
-    "chelsea",
-    "go",
-    "goal",
-    "league",
-    "manic",
-    "monday",
-    "premier",
-    "showdown",
-    "villa"
-   ],
-   "score": 6.59
-  },
-  "vt:2be52a567fe3": {
-   "at": 1797892477.1019337,
-   "toks": [
-    "callan",
-    "championship",
-    "dart",
-    "draw",
-    "live",
-    "play",
-    "result",
-    "rydz",
-    "schedule",
-    "score",
-    "world"
-   ],
-   "score": 6.03
-  },
   "vt:772d6209c825": {
    "at": 1797893077.4298394,
    "toks": [
@@ -12351,6 +12318,43 @@
     "watch"
    ],
    "score": 5.62
+  },
+  "vt:8adb4c537c7b": {
+   "at": 1798065456.1081908,
+   "toks": [
+    "championship",
+    "damon",
+    "dart",
+    "draw",
+    "heta",
+    "live",
+    "result",
+    "schedule",
+    "score",
+    "world"
+   ],
+   "score": 6.03
+  },
+  "vt:a2bed9877c41": {
+   "at": 1798065456.1081908,
+   "toks": [
+    "biyografisi",
+    "ceketi",
+    "haliloğlu",
+    "kazandı",
+    "kaç",
+    "ki",
+    "kim",
+    "masterchef",
+    "mdi",
+    "muhammed",
+    "nereli",
+    "ve",
+    "yahya",
+    "yaşında",
+    "şte"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -14048,6 +14052,38 @@
     "what"
    ],
    "score": 6.32
+  },
+  "us:5d019f04ec2f": {
+   "at": 1798065456.1081908,
+   "toks": [
+    "agent",
+    "ai",
+    "anthropic",
+    "being",
+    "can",
+    "caught",
+    "go",
+    "internal",
+    "rogue",
+    "study",
+    "without"
+   ],
+   "score": 8.47
+  },
+  "us:b111ee667fac": {
+   "at": 1798065456.1081908,
+   "toks": [
+    "'absurd",
+    "back",
+    "deportation",
+    "dh",
+    "fire",
+    "lawsuit",
+    "offensive'",
+    "order",
+    "somali"
+   ],
+   "score": 7.63
   }
  }
 }
