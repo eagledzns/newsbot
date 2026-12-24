@@ -158,30 +158,31 @@
  },
  "coverage": {
   "877be31aa093": 5,
+  "644865262e23": 3,
   "da085af6f5b2": 3,
-  "64e0f2bc34d1": 7,
   "46f877cb3d2b": 3,
+  "64e0f2bc34d1": 6,
+  "ad68676841fb": 3,
   "838aa8ac73c3": 3,
   "e99cc1f30cb3": 3,
   "322a6f75df5c": 2,
   "d881d3a7131d": 2,
   "9d54481d2ec0": 3,
-  "ad68676841fb": 3,
-  "29eee0d31c68": 3,
-  "644865262e23": 2,
   "fd13e6ab2640": 2,
   "c5756de8a747": 2,
   "d5cd7dd50ec8": 2,
   "5239b460f193": 2,
   "b2ace7729ae5": 6,
+  "b88b22b70a22": 2,
   "ce518c162e77": 2,
   "26174152a532": 2,
+  "660c9de57505": 5,
+  "29eee0d31c68": 3,
   "0a664cbc4f8a": 6,
   "71852e2c656b": 3,
   "860d9ef88c2a": 6,
   "6ef296a7d297": 4,
   "85d25915a823": 3,
-  "3240596f26d1": 3,
   "5393bcbe2f46": 2,
   "0705f578500a": 4,
   "9a7ec0d4421b": 3,
@@ -191,11 +192,13 @@
   "3bd17f2f31e4": 2,
   "8f71c3f720dd": 2,
   "21937aef76bb": 4,
+  "3240596f26d1": 3,
   "267e8ef55c53": 3,
-  "660c9de57505": 5,
   "aa2a80a75d42": 4,
   "184d5d0d40d6": 2,
+  "b3d6906d82e4": 3,
   "eeb25422b13c": 3,
+  "f17d7510b86c": 2,
   "633daf1b9cd2": 2,
   "2544c048cf04": 4,
   "3d4d3d6bc777": 2,
@@ -203,7 +206,6 @@
   "be5a9085e754": 2,
   "c25dada438b2": 2,
   "a93b7285ce7c": 2,
-  "f17d7510b86c": 2,
   "dfd716b86418": 2,
   "22cd0e3c13d3": 3,
   "c0c822f2f0be": 2,
@@ -216,7 +218,6 @@
   "0d3b54b8c182": 2,
   "b5c5ae7f30f0": 2,
   "0f276e034020": 2,
-  "b3d6906d82e4": 3,
   "c31e52e11a03": 2,
   "dff4e67ac9ea": 2,
   "84e883c5fd87": 3,
@@ -228,13 +229,14 @@
   "5723f9aa1f76": 2,
   "72b46c7d5440": 3,
   "7e0e5ff24dd1": 2,
+  "923cd747d9f8": 2,
   "7ed5434fe9fd": 2,
   "e0080ac14c0f": 2,
   "d1157e2ddf52": 2,
   "f2dda0fe3a38": 2,
+  "d4f604d25053": 2,
   "e02c050cc6bc": 2,
   "55b52a67e605": 2,
-  "d4f604d25053": 2,
   "48bc418f5094": 2,
   "5bd1e7921276": 2,
   "fae9833db45c": 2,
@@ -244,58 +246,18 @@
   "a0662f4e3f79": 2,
   "a2401bb973b6": 2,
   "8070f35d7c55": 3,
-  "923cd747d9f8": 2,
   "3cd62f95f834": 2,
   "2c95aa726e46": 4,
   "0fefcc670288": 2,
   "5f430f697683": 2,
   "8bdfaa2def8d": 2,
   "c9ee2584d2d1": 2,
-  "302e4aea8b30": 2,
   "4578a4e0ba3e": 2,
+  "302e4aea8b30": 2,
   "70e360b6bfc0": 2,
   "edb905bc6ce4": 2
  },
  "posted": {
-  "vt:eb623e953106": {
-   "at": 1797903294.742649,
-   "toks": [
-    "agent",
-    "asked",
-    "devito",
-    "down",
-    "first",
-    "flashy",
-    "him",
-    "it",
-    "patriot",
-    "qb",
-    "reportedly",
-    "start",
-    "suit",
-    "then",
-    "tommy",
-    "tone",
-    "two",
-    "wore"
-   ],
-   "score": 5.62
-  },
-  "vt:f16269ab85a9": {
-   "at": 1797903294.742649,
-   "toks": [
-    "all",
-    "astrological",
-    "check",
-    "december",
-    "horoscope",
-    "prediction",
-    "sign",
-    "today",
-    "zodiac"
-   ],
-   "score": 5.62
-  },
   "vt:28239d6140b4": {
    "at": 1797903895.9203,
    "toks": [
@@ -12278,6 +12240,27 @@
     "وبيراميدز"
    ],
    "score": 6.67
+  },
+  "vt:354712f322bb": {
+   "at": 1798076256.048636,
+   "toks": [
+    "'we're",
+    "comparison",
+    "director",
+    "fans'",
+    "films'",
+    "harry",
+    "movie",
+    "not",
+    "potter",
+    "replace",
+    "respond",
+    "serie",
+    "show",
+    "trying",
+    "tv"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12300,48 +12283,6 @@
   ]
  },
  "us_posted": {
-  "us:b01751619a0d": {
-   "at": 1797903294.742649,
-   "toks": [
-    "anti",
-    "bill",
-    "chip",
-    "final",
-    "johnson",
-    "passe",
-    "smuggling",
-    "speaker",
-    "statement"
-   ],
-   "score": 7.57
-  },
-  "us:a5cc981768c9": {
-   "at": 1797903294.742649,
-   "toks": [
-    "boebert",
-    "early",
-    "house",
-    "losing",
-    "reelection",
-    "resign"
-   ],
-   "score": 6.69
-  },
-  "us:6f505798130b": {
-   "at": 1797903294.742649,
-   "toks": [
-    "again",
-    "butker",
-    "drake",
-    "harrison",
-    "inactive",
-    "maye",
-    "ne",
-    "vs",
-    "week"
-   ],
-   "score": 6.03
-  },
   "us:28239d6140b4": {
    "at": 1797903895.9203,
    "toks": [
