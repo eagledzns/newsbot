@@ -157,7 +157,6 @@
   }
  },
  "coverage": {
-  "b53786bd0203": 3,
   "c0192f54f310": 4,
   "6e515a90375d": 2,
   "f987ae85451c": 4,
@@ -170,16 +169,19 @@
   "8b51368f0ad7": 2,
   "6514a8b5ed2f": 2,
   "360b3670fe72": 2,
+  "133b435cc705": 2,
   "e26e2bfc56d2": 3,
   "97e2fc7faea1": 2,
   "1c1d02f1394f": 3,
+  "a60255ee2ce2": 2,
+  "18631ec01c7d": 2,
   "a66fd6bd2fce": 4,
+  "24f70ec6d82f": 4,
   "c8b7d3de3415": 2,
   "5d87cd64ef7c": 4,
   "7f0901105863": 6,
   "761d9fd36e27": 2,
   "25de125a5e2a": 2,
-  "24f70ec6d82f": 4,
   "1ce007c95d93": 4,
   "807f16fc9ce3": 2,
   "a73e3477eb34": 2,
@@ -188,6 +190,7 @@
   "8c80e37fd487": 3,
   "3183b1699fd5": 2,
   "c94205daa4bc": 3,
+  "41e3c6e61259": 2,
   "d89ed8be3a11": 2,
   "4a2411ee0b6d": 2,
   "aa7eda188ca8": 2,
@@ -207,7 +210,6 @@
   "d9faf9a71feb": 3,
   "4e3378e6e452": 3,
   "2844573fa6f4": 2,
-  "80a5a9bb98dc": 2,
   "d968a87bbf2b": 2,
   "428c63e07096": 2,
   "7d6620fe5993": 2,
@@ -258,39 +260,18 @@
   "f4823a91735a": 2,
   "d01ea8785424": 2,
   "7bc8f2cbf04b": 2,
-  "42d253f44d76": 2,
   "a6ad63369512": 2,
+  "42d253f44d76": 2,
   "7bf9e4217795": 2,
   "f17d7510b86c": 2,
   "c7175255f799": 2,
-  "b951f7b5e462": 2,
   "919442e86fe9": 2,
   "eba980569559": 2,
-  "22cd0e3c13d3": 2,
-  "9a4522875586": 2
+  "b951f7b5e462": 2,
+  "9a4522875586": 2,
+  "22cd0e3c13d3": 2
  },
  "posted": {
-  "vt:008ff75b3075": {
-   "at": 1797961240.818652,
-   "toks": [
-    "awami",
-    "bangladesh",
-    "ex",
-    "former",
-    "hasina",
-    "india",
-    "kamal",
-    "league",
-    "minister",
-    "mp",
-    "plan",
-    "report",
-    "return",
-    "saiful",
-    "sheikh"
-   ],
-   "score": 6.03
-  },
   "vt:c00dcedacec7": {
    "at": 1797961563.3896768,
    "toks": [
@@ -11625,6 +11606,46 @@
     "year"
    ],
    "score": 5.62
+  },
+  "vt:bc1b9d037453": {
+   "at": 1798134215.8129823,
+   "toks": [
+    "among",
+    "any",
+    "bowl",
+    "college",
+    "duke",
+    "football",
+    "game",
+    "holiday",
+    "mayo",
+    "other",
+    "pick",
+    "pop",
+    "prediction",
+    "tart",
+    "today"
+   ],
+   "score": 6.32
+  },
+  "vt:93ac48d6f4f6": {
+   "at": 1798134215.8129823,
+   "toks": [
+    "jamuna",
+    "laila",
+    "pm",
+    "runa",
+    "tv",
+    "অতিথি",
+    "গান",
+    "প্রধানমন্ত্রী",
+    "মাতলেন",
+    "রুনা",
+    "লায়লা",
+    "সকল",
+    "সঙ্গীতশিল্পী"
+   ],
+   "score": 6.1
   }
  },
  "wiki": {
@@ -13190,6 +13211,52 @@
     "who"
    ],
    "score": 7.64
+  },
+  "us:9177ef180405": {
+   "at": 1798134215.8129823,
+   "toks": [
+    "christma",
+    "delayed",
+    "eve",
+    "flight",
+    "flood",
+    "maine",
+    "nc",
+    "possible",
+    "storm"
+   ],
+   "score": 7.32
+  },
+  "us:240838a7d19b": {
+   "at": 1798134215.8129823,
+   "toks": [
+    "little",
+    "man",
+    "reaction",
+    "valid"
+   ],
+   "score": 6.74
+  },
+  "us:bc1b9d037453": {
+   "at": 1798134215.8129823,
+   "toks": [
+    "among",
+    "any",
+    "bowl",
+    "college",
+    "duke",
+    "football",
+    "game",
+    "holiday",
+    "mayo",
+    "other",
+    "pick",
+    "pop",
+    "prediction",
+    "tart",
+    "today"
+   ],
+   "score": 6.32
   }
  }
 }
