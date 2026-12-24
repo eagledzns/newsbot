@@ -158,40 +158,40 @@
  },
  "coverage": {
   "0d8167f73c02": 5,
-  "160881730bfb": 3,
   "141bbdbed909": 2,
   "f8ce3960a876": 8,
   "1a054b3d53bf": 7,
-  "2c64ae48a16f": 6,
+  "c0192f54f310": 3,
+  "160881730bfb": 3,
   "c401c23cdf90": 3,
   "8b51368f0ad7": 2,
   "360b3670fe72": 2,
-  "e572fe685996": 5,
+  "4248b5dfe1bf": 4,
   "7cb7414343a9": 2,
   "1c1d02f1394f": 3,
   "a66fd6bd2fce": 4,
-  "c0192f54f310": 3,
   "0002e0d1b2ac": 2,
   "5d87cd64ef7c": 4,
   "7f0901105863": 6,
+  "0b1b2c3ce621": 6,
   "1ce007c95d93": 4,
   "97e2fc7faea1": 2,
+  "807f16fc9ce3": 2,
+  "015bafc3bb0c": 2,
   "a73e3477eb34": 2,
-  "cb02f9414fb6": 3,
   "0b86e381bb96": 2,
   "b33f332a8142": 3,
+  "e572fe685996": 4,
   "8c80e37fd487": 3,
   "3183b1699fd5": 2,
   "c94205daa4bc": 3,
-  "015bafc3bb0c": 2,
   "4e3378e6e452": 4,
   "67fba6b28ff9": 2,
   "b87cca17f14b": 2,
-  "4248b5dfe1bf": 3,
   "28ab8377d874": 3,
+  "30f80aa9329e": 2,
   "53c997cbff05": 2,
   "839376609937": 2,
-  "de053a6db764": 2,
   "7e15b7e3e43b": 2,
   "36f0e4464554": 2,
   "284ecfd07217": 4,
@@ -201,6 +201,7 @@
   "f574221c65fa": 3,
   "42e638fcb401": 5,
   "db8cbf01af98": 2,
+  "5ee0981ccd33": 5,
   "d9faf9a71feb": 3,
   "2844573fa6f4": 2,
   "80a5a9bb98dc": 2,
@@ -218,8 +219,8 @@
   "993080782358": 2,
   "a29ab8edad04": 2,
   "fcd51e0878c1": 2,
-  "5ee0981ccd33": 5,
   "be38c051aa80": 2,
+  "afcbaeacef22": 2,
   "083a2e920315": 2,
   "3eb2ebc82439": 3,
   "a04d16ee6c36": 3,
@@ -243,102 +244,28 @@
   "be9db0bf313c": 2,
   "97830a21d9c4": 2,
   "3af83bc7dce6": 2,
-  "1d89b0eb1fd8": 2,
   "a5fc28703272": 2,
+  "1d89b0eb1fd8": 2,
   "f4823a91735a": 2,
-  "d8e58135a1f2": 2,
   "d01ea8785424": 2,
+  "d8e58135a1f2": 2,
+  "4483f1a8b8f3": 2,
   "24f70ec6d82f": 2,
-  "42d253f44d76": 2,
+  "7bc8f2cbf04b": 2,
   "a6ad63369512": 2,
+  "42d253f44d76": 2,
   "707bdb249a6a": 2,
-  "766c0300542f": 2,
   "9d54481d2ec0": 2,
   "7bf9e4217795": 2,
   "f17d7510b86c": 2,
   "c7175255f799": 2,
-  "4e518a100cf1": 2,
   "b951f7b5e462": 2,
-  "d3d4288b2002": 2,
   "919442e86fe9": 2,
+  "eba980569559": 2,
   "22cd0e3c13d3": 2,
   "9a4522875586": 2
  },
  "posted": {
-  "vt:d5b666db14ad": {
-   "at": 1797957339.9865477,
-   "toks": [
-    "'terrorist'",
-    "'unanswered'",
-    "adviser",
-    "attack",
-    "go",
-    "iran",
-    "iranian",
-    "iraq",
-    "khamenei",
-    "not",
-    "will"
-   ],
-   "score": 6.32
-  },
-  "vt:e2ff8a5bf4e7": {
-   "at": 1797957339.9865477,
-   "toks": [
-    "active",
-    "analysi",
-    "chief",
-    "city",
-    "devito",
-    "football",
-    "hurt",
-    "inactive",
-    "kansa",
-    "monday",
-    "night",
-    "officially",
-    "patriot",
-    "qb",
-    "tommy",
-    "veteran",
-    "vs"
-   ],
-   "score": 6.03
-  },
-  "vt:349592a2ee94": {
-   "at": 1797957640.6100018,
-   "toks": [
-    "bidding",
-    "carlsberg",
-    "comprise",
-    "day",
-    "entirely",
-    "final",
-    "india",
-    "inshort",
-    "ipo",
-    "offer",
-    "sale",
-    "subscribed",
-    "time"
-   ],
-   "score": 5.62
-  },
-  "vt:75fa7246cdfd": {
-   "at": 1797957640.6100018,
-   "toks": [
-    "astor",
-    "başvurusu",
-    "borsa",
-    "endek",
-    "enerji'den",
-    "geçirme",
-    "gözden",
-    "kararını",
-    "stanbul'a"
-   ],
-   "score": 5.62
-  },
   "vt:751e18fd4425": {
    "at": 1797957941.0653486,
    "toks": [
@@ -11707,6 +11634,58 @@
     "zam"
    ],
    "score": 6.03
+  },
+  "c0192f54f310": {
+   "at": 1798130615.029017,
+   "toks": [
+    "capital",
+    "car",
+    "damascu",
+    "explode",
+    "explosion",
+    "injured",
+    "killed",
+    "people",
+    "seven",
+    "several",
+    "syria",
+    "syrian",
+    "three",
+    "vehicle"
+   ],
+   "score": 6.01
+  },
+  "vt:6a3d776df108": {
+   "at": 1798130615.029017,
+   "toks": [
+    "bangladeshtelevision",
+    "btv",
+    "ekattortv",
+    "কিন্তু",
+    "বিটিভি",
+    "বুড়ো",
+    "বড়",
+    "স্বরাষ্ট্রমন্ত্রী",
+    "হয়নি",
+    "হয়েছ"
+   ],
+   "score": 6.06
+  },
+  "vt:b44e5869b57e": {
+   "at": 1798130615.029017,
+   "toks": [
+    "ekattor",
+    "sathkhira",
+    "tv",
+    "ইঞ্চি",
+    "দেওয়া",
+    "প্রবেশ",
+    "ব্যবহা",
+    "মাটিও",
+    "সাতক্ষীরা",
+    "হাসিনা"
+   ],
+   "score": 6.05
   }
  },
  "wiki": {
@@ -13278,6 +13257,19 @@
     "year"
    ],
    "score": 7.65
+  },
+  "us:559cdb6b9c65": {
+   "at": 1798130615.029017,
+   "toks": [
+    "dec",
+    "headline",
+    "morning",
+    "new",
+    "now",
+    "thi",
+    "top"
+   ],
+   "score": 8.45
   }
  }
 }
