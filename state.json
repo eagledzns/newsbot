@@ -158,53 +158,54 @@
  },
  "coverage": {
   "159d439d4bfa": 2,
+  "08b1309a848f": 4,
   "2b34397b31ae": 4,
   "af51432fe990": 4,
-  "904d544caa91": 7,
   "c401c23cdf90": 4,
-  "08b1309a848f": 3,
   "97e2fc7faea1": 2,
   "42e638fcb401": 6,
   "ad1e3a5744c9": 3,
+  "904d544caa91": 7,
   "0b1b2c3ce621": 8,
   "4c12d813a7cb": 4,
   "76935e198ebd": 4,
   "fc82aa7e884d": 3,
   "fcd51e0878c1": 2,
   "868cd0ede1db": 4,
+  "d93c82c73fd5": 3,
   "6514a8b5ed2f": 3,
   "00ff254c9687": 2,
-  "d9fc02c68644": 3,
   "b33f332a8142": 3,
   "7698c4056a53": 2,
   "5cd42b3059b2": 3,
   "c8b7d3de3415": 2,
   "35d9f0cffdd9": 2,
   "be74cc63d855": 3,
-  "f23800960f6f": 2,
   "360b3670fe72": 3,
+  "f23800960f6f": 2,
+  "d9fc02c68644": 3,
   "4e3378e6e452": 4,
-  "d93c82c73fd5": 3,
   "62bb6ebffccf": 2,
   "4aa9278f4ac1": 3,
-  "97830a21d9c4": 5,
   "56c8aeee6c9a": 2,
   "f048dc889c68": 3,
   "ddb17c55d8f5": 2,
   "e7a554c01ba2": 3,
   "b314c000b588": 2,
   "aa658c476c2a": 3,
+  "7d6620fe5993": 3,
   "fca4b4adb860": 3,
   "9b6dac2e7927": 3,
   "b805eda2ae03": 3,
   "d5d2d15151a2": 2,
   "d753de84c92c": 2,
-  "3ae46e4a5fd4": 2,
   "707bdb249a6a": 3,
   "66ef9ec70e44": 3,
+  "3ae46e4a5fd4": 2,
   "32fa5509d0e3": 2,
   "bae3abb8e16c": 2,
   "19e5dc3c74c3": 3,
+  "97830a21d9c4": 5,
   "8e5da2530fbf": 2,
   "a73e19fbd7f4": 3,
   "d16588504394": 2,
@@ -221,15 +222,14 @@
   "8d4e5316d140": 2,
   "433ec5dc7aff": 2,
   "a161b986cd0d": 2,
+  "817764d5a575": 2,
   "de8673bc763a": 2,
   "3670a2839a4f": 2,
-  "817764d5a575": 2,
   "41e3c6e61259": 2,
   "afcbaeacef22": 3,
   "cc283512d8f2": 2,
   "f8aa09e714e3": 2,
   "cc225921826e": 2,
-  "b16e1aa994bf": 3,
   "87769b0fb50e": 2,
   "8b51368f0ad7": 2,
   "0abade69e677": 2,
@@ -241,7 +241,6 @@
   "284ecfd07217": 3,
   "2844573fa6f4": 2,
   "d968a87bbf2b": 2,
-  "f2a7c1a69df0": 2,
   "e6a2516a4c72": 4,
   "d515e454d8b1": 2,
   "9b58d6afcf81": 3,
@@ -266,49 +265,6 @@
   "a6ad63369512": 2
  },
  "posted": {
-  "bf8f172a0721": {
-   "at": 1797979262.7800143,
-   "toks": [
-    "ekattor",
-    "ekattortv",
-    "fire",
-    "fireincident",
-    "incident",
-    "mirpur",
-    "short",
-    "tv",
-    "আগুন",
-    "পরিবহন",
-    "বসুমতি",
-    "বাস",
-    "মিরপুর",
-    "রাজধানী",
-    "সার্ভিস",
-    "সুপা",
-    "২টি"
-   ],
-   "score": 5.5
-  },
-  "vt:a6764caceb02": {
-   "at": 1797979262.7800143,
-   "toks": [
-    "che",
-    "conferma",
-    "contro",
-    "di",
-    "fermo",
-    "gol",
-    "il",
-    "immagine",
-    "isaksen",
-    "italiana",
-    "l'inter",
-    "regolare",
-    "supercoppa",
-    "tutto"
-   ],
-   "score": 5.83
-  },
   "c5aabc6793bf": {
    "at": 1797979562.8657432,
    "toks": [
@@ -11847,6 +11803,36 @@
     "weather"
    ],
    "score": 5.62
+  },
+  "vt:bc250e0d83c3": {
+   "at": 1798152233.4711199,
+   "toks": [
+    "amid",
+    "customer",
+    "cybercab",
+    "deliver",
+    "first",
+    "private",
+    "scrutiny",
+    "tesla",
+    "us"
+   ],
+   "score": 6.03
+  },
+  "vt:8838942fa811": {
+   "at": 1798152233.4711199,
+   "toks": [
+    "australian",
+    "blanket",
+    "christma",
+    "dream",
+    "nsw",
+    "part",
+    "snow",
+    "snowfall",
+    "white"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -13383,6 +13369,21 @@
     "tracker"
    ],
    "score": 8.5
+  },
+  "us:bc250e0d83c3": {
+   "at": 1798152233.4711199,
+   "toks": [
+    "amid",
+    "customer",
+    "cybercab",
+    "deliver",
+    "first",
+    "private",
+    "scrutiny",
+    "tesla",
+    "us"
+   ],
+   "score": 6.03
   }
  }
 }
