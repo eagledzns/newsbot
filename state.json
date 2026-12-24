@@ -168,9 +168,11 @@
   "644865262e23": 2,
   "fd13e6ab2640": 2,
   "ce518c162e77": 3,
+  "11b9140f01ce": 2,
   "d5cd7dd50ec8": 2,
   "b2ace7729ae5": 6,
   "26174152a532": 2,
+  "838aa8ac73c3": 2,
   "29eee0d31c68": 3,
   "e99cc1f30cb3": 2,
   "0a664cbc4f8a": 6,
@@ -187,7 +189,6 @@
   "4215cb26ab04": 2,
   "7ecd2fe21397": 2,
   "3bd17f2f31e4": 2,
-  "838aa8ac73c3": 2,
   "8f71c3f720dd": 2,
   "21937aef76bb": 4,
   "267e8ef55c53": 3,
@@ -233,8 +234,8 @@
   "e0080ac14c0f": 2,
   "d1157e2ddf52": 2,
   "f2dda0fe3a38": 2,
-  "55b52a67e605": 2,
   "d4f604d25053": 2,
+  "55b52a67e605": 2,
   "5bd1e7921276": 2,
   "fae9833db45c": 2,
   "4c0009e1b526": 2,
@@ -256,68 +257,6 @@
   "edb905bc6ce4": 2
  },
  "posted": {
-  "9efb11e90ead": {
-   "at": 1797900876.9349785,
-   "toks": [
-    "black",
-    "buffalo",
-    "convicted",
-    "crime",
-    "dead",
-    "hate",
-    "killed",
-    "man",
-    "people",
-    "shot",
-    "supermarket",
-    "supremacist",
-    "us",
-    "white",
-    "who"
-   ],
-   "score": 5.55
-  },
-  "vt:e32a023f0d6e": {
-   "at": 1797900876.9349785,
-   "toks": [
-    "'dunesday'",
-    "analysts'",
-    "box",
-    "but",
-    "didn't",
-    "domestic",
-    "downey",
-    "expectation",
-    "jr",
-    "live",
-    "lofty",
-    "office",
-    "record",
-    "robert",
-    "shattered",
-    "up"
-   ],
-   "score": 6.03
-  },
-  "vt:d34ea729da6b": {
-   "at": 1797900876.9349785,
-   "toks": [
-    "aduana",
-    "control",
-    "custodia",
-    "de",
-    "del",
-    "en",
-    "ice",
-    "inmigración",
-    "mexicano",
-    "migrante",
-    "muere",
-    "otro",
-    "servicio"
-   ],
-   "score": 5.62
-  },
   "vt:93b2e98f89c6": {
    "at": 1797901177.4952831,
    "toks": [
@@ -12417,28 +12356,6 @@
   ]
  },
  "us_posted": {
-  "us:e32a023f0d6e": {
-   "at": 1797900876.9349785,
-   "toks": [
-    "'dunesday'",
-    "analysts'",
-    "box",
-    "but",
-    "didn't",
-    "domestic",
-    "downey",
-    "expectation",
-    "jr",
-    "live",
-    "lofty",
-    "office",
-    "record",
-    "robert",
-    "shattered",
-    "up"
-   ],
-   "score": 6.03
-  },
   "us:fd96695479b6": {
    "at": 1797902095.6381218,
    "toks": [
