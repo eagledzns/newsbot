@@ -158,27 +158,31 @@
  },
  "coverage": {
   "adabca8b52f9": 5,
+  "c865c5771517": 2,
   "08b1309a848f": 5,
+  "35d9f0cffdd9": 3,
+  "a6087c538f6f": 2,
+  "f574221c65fa": 5,
   "97e2fc7faea1": 2,
   "1dd54a6acc45": 2,
   "efe0c517c939": 2,
-  "c865c5771517": 2,
-  "72507a8cbcc3": 4,
-  "35d9f0cffdd9": 3,
+  "ea279c342177": 2,
   "af51432fe990": 5,
+  "e9a68cf60b6a": 2,
+  "72507a8cbcc3": 3,
+  "6c037ed6f5e9": 2,
   "2b34397b31ae": 4,
   "fc82aa7e884d": 2,
   "ad1e3a5744c9": 3,
   "b797412c23ba": 2,
   "216f0750031d": 3,
-  "f574221c65fa": 4,
   "32fa5509d0e3": 2,
-  "e9a68cf60b6a": 2,
+  "4aa9278f4ac1": 3,
+  "21f714d3f17b": 2,
   "23bb50770ba3": 2,
   "9be34c92f07e": 2,
   "76935e198ebd": 4,
   "2491edd6836a": 2,
-  "21f714d3f17b": 2,
   "f4593fba8f22": 2,
   "42e638fcb401": 5,
   "e6a2516a4c72": 5,
@@ -198,22 +202,22 @@
   "d9fc02c68644": 3,
   "d9935ef6bfa6": 2,
   "4e3378e6e452": 4,
-  "4aa9278f4ac1": 3,
   "9b45b468db5f": 2,
   "a8c8c10f3863": 2,
   "e26e2bfc56d2": 3,
   "ddb17c55d8f5": 2,
-  "a161b986cd0d": 3,
   "7d6620fe5993": 4,
   "6e515a90375d": 3,
   "360b3670fe72": 2,
+  "133b435cc705": 2,
+  "85fb704b7934": 3,
   "fca4b4adb860": 3,
   "f048dc889c68": 2,
   "9b6dac2e7927": 3,
-  "6c037ed6f5e9": 2,
   "d5d2d15151a2": 2,
   "cede0ff9e8cc": 3,
   "db8798a091be": 3,
+  "ed15a0531a52": 2,
   "d753de84c92c": 2,
   "66ef9ec70e44": 3,
   "97bb9df2d665": 3,
@@ -227,23 +231,22 @@
   "7fb0387cd1bd": 2,
   "d9faf9a71feb": 3,
   "d6da27ca97ed": 2,
-  "ea279c342177": 2,
   "d968a87bbf2b": 3,
+  "7e15b7e3e43b": 3,
   "8d4e5316d140": 2,
-  "a4191aa0af24": 2,
+  "a161b986cd0d": 2,
   "70200ae460ac": 2,
+  "a4191aa0af24": 2,
   "de8673bc763a": 2,
   "3670a2839a4f": 2,
-  "7e15b7e3e43b": 3,
   "2db6af92fb5f": 3,
   "92940793e616": 2,
-  "133b435cc705": 2,
   "41e3c6e61259": 2,
   "059cfa9bc1ff": 3,
-  "afcbaeacef22": 3,
   "cc283512d8f2": 2,
   "a06e4fc6cc3c": 2,
   "cc225921826e": 2,
+  "afcbaeacef22": 3,
   "b485964d7953": 3,
   "f8aa09e714e3": 2,
   "87769b0fb50e": 2,
@@ -258,13 +261,13 @@
   "7a74120fb046": 2,
   "284ecfd07217": 2,
   "5d94f281f63a": 2,
+  "993080782358": 2,
   "fcd51e0878c1": 2,
   "82059353f274": 2,
   "db5cfe73b6e6": 5,
-  "85fb704b7934": 3,
   "a04d16ee6c36": 2,
-  "d9585fc30466": 2,
   "a13680693ab7": 2,
+  "d9585fc30466": 2,
   "f9da2eedfeff": 2,
   "ff40f16b2a60": 2,
   "3eb2ebc82439": 2,
@@ -272,42 +275,6 @@
   "3af83bc7dce6": 2
  },
  "posted": {
-  "vt:1959804971b8": {
-   "at": 1797992787.484449,
-   "toks": [
-    "food",
-    "fruit",
-    "horror",
-    "hospital",
-    "kill",
-    "nine",
-    "one",
-    "outbreak",
-    "popular",
-    "put",
-    "salmonella",
-    "sicknes",
-    "supermarket"
-   ],
-   "score": 6.32
-  },
-  "vt:85e47ac07ac9": {
-   "at": 1797992787.484449,
-   "toks": [
-    "above",
-    "dip",
-    "financial",
-    "indian",
-    "lead",
-    "losse",
-    "low",
-    "month",
-    "oil",
-    "rise",
-    "share"
-   ],
-   "score": 6.32
-  },
   "vt:ff7a4157153a": {
    "at": 1797993087.5261335,
    "toks": [
@@ -11909,6 +11876,22 @@
     "uae"
    ],
    "score": 5.62
+  },
+  "vt:f931b13aead0": {
+   "at": 1798165750.6988451,
+   "toks": [
+    "barry",
+    "coach",
+    "collapse",
+    "deal",
+    "favourite",
+    "here",
+    "it",
+    "job",
+    "town",
+    "who"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -11945,45 +11928,6 @@
   ]
  },
  "us_posted": {
-  "us:6b83973b38df": {
-   "at": 1797992787.484449,
-   "toks": [
-    "actor",
-    "breaking",
-    "clint",
-    "die",
-    "eastwood"
-   ],
-   "score": 8.04
-  },
-  "us:bd766382bd59": {
-   "at": 1797992787.484449,
-   "toks": [
-    "christma",
-    "conservative",
-    "deal",
-    "democrat",
-    "host",
-    "perfect",
-    "present",
-    "trump"
-   ],
-   "score": 7.88
-  },
-  "us:ff7a4157153a": {
-   "at": 1797992787.484449,
-   "toks": [
-    "cnn",
-    "got",
-    "have",
-    "new",
-    "renew",
-    "season",
-    "sixth",
-    "you"
-   ],
-   "score": 6.03
-  },
   "us:08f234ccc2f6": {
    "at": 1797993087.5261335,
    "toks": [
