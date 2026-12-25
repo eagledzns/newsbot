@@ -157,35 +157,35 @@
   }
  },
  "coverage": {
+  "35d9f0cffdd9": 3,
   "a6087c538f6f": 2,
-  "adabca8b52f9": 5,
-  "ea279c342177": 2,
+  "e6a2516a4c72": 6,
   "97e2fc7faea1": 2,
+  "ea279c342177": 2,
   "72507a8cbcc3": 3,
-  "245a241a40c2": 2,
   "08b1309a848f": 4,
   "efe0c517c939": 2,
+  "1dd54a6acc45": 2,
   "f574221c65fa": 5,
   "c865c5771517": 2,
-  "30d10a0c72b4": 2,
   "2491edd6836a": 2,
-  "af51432fe990": 5,
   "e9a68cf60b6a": 2,
   "6c037ed6f5e9": 2,
   "ee2b22578888": 2,
   "9be34c92f07e": 2,
   "2b34397b31ae": 4,
-  "fc82aa7e884d": 2,
   "21f714d3f17b": 2,
   "b797412c23ba": 2,
-  "216f0750031d": 3,
   "453c9e6cd714": 2,
+  "8c80e37fd487": 5,
   "c8b7d3de3415": 2,
+  "56c8aeee6c9a": 2,
   "32fa5509d0e3": 2,
   "23bb50770ba3": 2,
   "005cdcd8b5d7": 2,
   "f4593fba8f22": 2,
   "42e638fcb401": 5,
+  "6e515a90375d": 3,
   "a2890daff15c": 2,
   "904d544caa91": 6,
   "0b1b2c3ce621": 7,
@@ -195,33 +195,33 @@
   "5cd42b3059b2": 3,
   "be74cc63d855": 3,
   "76935e198ebd": 5,
-  "e7a554c01ba2": 4,
   "4aa9278f4ac1": 4,
   "d9fc02c68644": 3,
   "d9935ef6bfa6": 2,
-  "66ef9ec70e44": 4,
-  "e6a2516a4c72": 6,
   "4e3378e6e452": 4,
   "306eea7b24d6": 2,
   "9b45b468db5f": 2,
   "a8c8c10f3863": 2,
-  "e26e2bfc56d2": 3,
   "ddb17c55d8f5": 2,
   "a04d16ee6c36": 2,
   "7d6620fe5993": 4,
-  "6e515a90375d": 3,
+  "e7a554c01ba2": 4,
+  "360b3670fe72": 2,
   "133b435cc705": 2,
   "85fb704b7934": 3,
-  "f048dc889c68": 2,
   "fca4b4adb860": 3,
   "bed3dee7b4ae": 2,
+  "f048dc889c68": 2,
+  "38610b3f4319": 2,
   "d5d2d15151a2": 2,
   "cede0ff9e8cc": 3,
   "db8798a091be": 3,
-  "ed15a0531a52": 2,
   "d753de84c92c": 2,
-  "97bb9df2d665": 3,
+  "356281b9d84b": 2,
+  "ed15a0531a52": 2,
+  "66ef9ec70e44": 3,
   "a73e19fbd7f4": 3,
+  "97830a21d9c4": 5,
   "1765b71c1a44": 2,
   "0350ed0294d9": 2,
   "3f4123daf41b": 2,
@@ -240,12 +240,10 @@
   "de8673bc763a": 2,
   "3670a2839a4f": 2,
   "2db6af92fb5f": 3,
-  "92940793e616": 2,
   "41e3c6e61259": 2,
   "059cfa9bc1ff": 3,
   "afcbaeacef22": 3,
   "cc283512d8f2": 2,
-  "a06e4fc6cc3c": 2,
   "b485964d7953": 3,
   "cc225921826e": 2,
   "f8aa09e714e3": 2,
@@ -254,9 +252,9 @@
   "c94205daa4bc": 2,
   "4248b5dfe1bf": 2,
   "2844573fa6f4": 2,
+  "92940793e616": 2,
   "1ce007c95d93": 2,
   "d515e454d8b1": 2,
-  "360b3670fe72": 2,
   "9b58d6afcf81": 3,
   "bc13766e9d62": 2,
   "7a74120fb046": 2,
@@ -266,14 +264,15 @@
   "fcd51e0878c1": 2,
   "be38c051aa80": 2,
   "82059353f274": 2,
-  "3eb2ebc82439": 3,
   "db5cfe73b6e6": 5,
   "d9585fc30466": 2,
   "a13680693ab7": 2,
   "f9da2eedfeff": 2,
+  "3eb2ebc82439": 3,
   "ff40f16b2a60": 2,
+  "3af83bc7dce6": 2,
   "01d102be79cc": 2,
-  "3af83bc7dce6": 2
+  "7140601b602f": 2
  },
  "posted": {
   "vt:35583f6f24c5": {
@@ -11831,56 +11830,25 @@
   }
  },
  "wiki": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
    {
-    "title": "Tommy DeVito (American football)",
-    "views": 241253,
-    "ratio": 10,
+    "title": "King (2026 film)",
+    "views": 536651,
+    "ratio": 8.6,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
+    "link": "https://en.wikipedia.org/wiki/King_(2026_film)"
    },
    {
-    "title": "The Legend of Zelda (film)",
-    "views": 183252,
-    "ratio": 10,
+    "title": "Cédric Doumbé",
+    "views": 111704,
+    "ratio": 4.4,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)"
-   },
-   {
-    "title": "Richard Portnow",
-    "views": 158334,
-    "ratio": 7.2,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Richard_Portnow"
-   },
-   {
-    "title": "Rav Wilding",
-    "views": 121790,
-    "ratio": 10,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Rav_Wilding"
+    "link": "https://en.wikipedia.org/wiki/Cédric_Doumbé"
    }
   ]
  },
  "us_posted": {
-  "us:7e17e70a2dbe": {
-   "at": 1797994587.6142933,
-   "toks": [
-    "against",
-    "back",
-    "cnn",
-    "expect",
-    "hama",
-    "israel",
-    "israeli",
-    "new",
-    "pullback",
-    "syria",
-    "trump"
-   ],
-   "score": 6.03
-  },
   "us:7a7e1c8a0d5c": {
    "at": 1797995787.462301,
    "toks": [
@@ -13364,6 +13332,22 @@
     "texan"
    ],
    "score": 6.03
+  },
+  "us:4798af7ba44c": {
+   "at": 1798167551.701478,
+   "toks": [
+    "film",
+    "king"
+   ],
+   "score": 8.09
+  },
+  "us:50ba1db92da2": {
+   "at": 1798167551.701478,
+   "toks": [
+    "cédric",
+    "doumbé"
+   ],
+   "score": 7.4
   }
  }
 }
