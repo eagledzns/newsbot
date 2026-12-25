@@ -92,10 +92,10 @@
   }
  },
  "coverage": {
+  "66336e380748": 5,
   "4804fb43ee73": 4,
   "62873c2bb7a1": 2,
   "360fd49e304e": 6,
-  "66336e380748": 4,
   "7c3e40182861": 6,
   "844badf1eae0": 6,
   "9c38849f634c": 2,
@@ -117,6 +117,7 @@
   "499fe5ef1216": 4,
   "5291b4a52355": 2,
   "df1b00fec545": 2,
+  "1e7c0883274a": 2,
   "496dfa39f957": 3,
   "dfee4cea3350": 2,
   "4cd0b8dca87a": 2,
@@ -129,7 +130,6 @@
   "7b7ab41f32d9": 4,
   "6df25401244d": 3,
   "1a2f7101fb6e": 3,
-  "509781e7b4a7": 3,
   "3bc44cfce8a6": 4,
   "67361ea622fd": 3,
   "9395095bda9a": 2,
@@ -138,26 +138,26 @@
   "bdffd0afb4ab": 2,
   "892f69f48360": 4,
   "3c0ae101be73": 3,
-  "3c4f6dda3de4": 4,
   "8d88ad2a57ef": 3,
+  "3c4f6dda3de4": 4,
   "52e34aff6644": 3,
   "b1f16e0c99cb": 3,
   "161389291289": 2,
   "e3408e2daa0a": 2,
   "1e17978cbd8a": 3,
+  "509781e7b4a7": 3,
   "3a3d9aadaae1": 2,
   "6e7b2d89a4b4": 2,
-  "d9d7375cbd59": 3,
   "5ae49d754280": 5,
   "453c9e6cd714": 2,
-  "c4150949a631": 2,
   "b6ddc2191fad": 2,
   "350865269d83": 3,
+  "c4150949a631": 2,
   "7fa566599609": 2,
   "b5fccee59c94": 2,
   "ae297ed062ec": 2,
-  "579f5707231d": 2,
   "bb8ce6b71ae5": 2,
+  "579f5707231d": 2,
   "b79f3ff66579": 2,
   "82af9280b2e9": 3,
   "86e2baeab607": 2,
@@ -165,17 +165,17 @@
   "ae886a42910e": 2,
   "f6f2c3a32a24": 2,
   "859e0ad47865": 2,
-  "4f4544621508": 2,
   "070ea0328ab1": 2,
   "4609a3ca1f5f": 2,
   "8f53762f7995": 2,
   "0712af04cc2a": 2,
+  "d9d7375cbd59": 2,
   "f21b77bff540": 3,
   "5402da9b29ff": 2,
   "7892bd500988": 2,
   "2e534c58e68f": 2,
-  "6755816996ef": 2,
   "2630833639ea": 2,
+  "6755816996ef": 2,
   "bdcd0cd7333e": 2,
   "153480fde598": 2,
   "e570868337c3": 2,
@@ -201,7 +201,6 @@
   "cc2cd4018139": 2,
   "564b57ff6cc4": 3,
   "678e0cb195d0": 2,
-  "703dc9b8b7c8": 2,
   "5716de3feb41": 2,
   "3769e72f0db4": 2,
   "61b8683940ed": 2,
@@ -209,36 +208,6 @@
   "8d7afaef174b": 2
  },
  "posted": {
-  "vt:76eed898fbad": {
-   "at": 1798069056.2074695,
-   "toks": [
-    "cast",
-    "change",
-    "confirmed",
-    "exit",
-    "high",
-    "potential",
-    "return",
-    "season",
-    "several",
-    "star"
-   ],
-   "score": 6.03
-  },
-  "vt:b93b3c991b48": {
-   "at": 1798069056.2074695,
-   "toks": [
-    "best",
-    "christma",
-    "family",
-    "kid",
-    "movie",
-    "netflix",
-    "watch",
-    "whole"
-   ],
-   "score": 5.62
-  },
   "vt:85c71fb0c5da": {
    "at": 1798069356.2606966,
    "toks": [
@@ -11608,6 +11577,21 @@
     "winning"
    ],
    "score": 6.32
+  },
+  "vt:1305546595fb": {
+   "at": 1798242017.3806102,
+   "toks": [
+    "amid",
+    "boxing",
+    "change",
+    "day",
+    "four",
+    "murphy",
+    "recalled",
+    "todd",
+    "weatherald"
+   ],
+   "score": 5.73
   }
  },
  "wiki": {
@@ -11630,38 +11614,6 @@
   ]
  },
  "us_posted": {
-  "us:1562eb3f6d9c": {
-   "at": 1798069056.2074695,
-   "toks": [
-    "deadline",
-    "deportation",
-    "february",
-    "judge",
-    "mid",
-    "mullin",
-    "refugee",
-    "self",
-    "set",
-    "somali"
-   ],
-   "score": 6.03
-  },
-  "us:76eed898fbad": {
-   "at": 1798069056.2074695,
-   "toks": [
-    "cast",
-    "change",
-    "confirmed",
-    "exit",
-    "high",
-    "potential",
-    "return",
-    "season",
-    "several",
-    "star"
-   ],
-   "score": 6.03
-  },
   "us:69ab73665deb": {
    "at": 1798070556.5881274,
    "toks": [
