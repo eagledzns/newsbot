@@ -52,9 +52,9 @@
   }
  },
  "coverage": {
+  "bd7d12742009": 3,
   "0e4ae047aa15": 4,
   "870c5ac553f9": 2,
-  "bd7d12742009": 2,
   "67aafe289497": 3,
   "5351e9fab926": 3,
   "c6eed69fe3f6": 5,
@@ -66,7 +66,7 @@
   "d8cacb73f454": 4,
   "79dbabb10cee": 2,
   "4a38e1cf6a35": 4,
-  "ccbfb1692cb2": 2,
+  "bb5ef49685e1": 5,
   "f0e2072f09fc": 2,
   "7d3a03b540dd": 5,
   "82dfc102ac48": 4,
@@ -78,6 +78,7 @@
   "d8c03c4b70e6": 2,
   "2afc01ccd8f7": 4,
   "1ae2597bd105": 2,
+  "3e78754a17bf": 2,
   "1b6b563350b8": 4,
   "22c1aa2dde2e": 4,
   "27dfa67b3eb8": 3,
@@ -90,7 +91,6 @@
   "2fed7a24b342": 2,
   "0184753b074d": 3,
   "1b2a08bd4dc7": 2,
-  "bb5ef49685e1": 4,
   "b5ebdff982cf": 3,
   "9784e378c0ad": 4,
   "7ea572e3b093": 6,
@@ -104,7 +104,6 @@
   "a0e6b5790925": 2,
   "e132b718c826": 2,
   "3f3c2d318e1a": 3,
-  "3f8899109ff7": 4,
   "ed5ee7f7b00e": 2,
   "7a96485014cc": 3,
   "7de63f03f4c4": 2,
@@ -120,8 +119,9 @@
   "fcd65b5062c7": 2,
   "1510e3374b67": 2,
   "2b4834695210": 2,
-  "0fde841f8932": 2,
+  "3a034dfeb600": 3,
   "63a74d223a4f": 2,
+  "0fde841f8932": 2,
   "6a5916c69ffa": 2,
   "4438d59b0bcb": 2,
   "28df913fceb5": 2,
@@ -155,42 +155,6 @@
   "6d50f727f674": 2
  },
  "posted": {
-  "vt:3fd109e42cbe": {
-   "at": 1798149833.3724625,
-   "toks": [
-    "average",
-    "dow",
-    "finish",
-    "industrial",
-    "jone",
-    "rise",
-    "second",
-    "stock",
-    "straight",
-    "us",
-    "week",
-    "winning"
-   ],
-   "score": 6.32
-  },
-  "vt:3a92daf65971": {
-   "at": 1798149833.3724625,
-   "toks": [
-    "channel",
-    "আটক",
-    "কো",
-    "টাকা",
-    "টার্মিনাল",
-    "থার্ড",
-    "প্রথমবা",
-    "প্রায়",
-    "বা",
-    "মূল্য",
-    "শাহজালাল",
-    "স্বর্ণ"
-   ],
-   "score": 6.31
-  },
   "vt:984ccfa0bd8d": {
    "at": 1798150132.9297774,
    "toks": [
@@ -12140,6 +12104,32 @@
     "يتحو"
    ],
    "score": 5.62
+  },
+  "vt:13d462033389": {
+   "at": 1798322837.607448,
+   "toks": [
+    "christma",
+    "city",
+    "com",
+    "decision",
+    "donnarumma",
+    "equaliser",
+    "gary",
+    "gift",
+    "goal",
+    "goalkeeper",
+    "howler",
+    "india",
+    "late",
+    "latest",
+    "man",
+    "manchester",
+    "maresca",
+    "neville",
+    "newcastle",
+    "question"
+   ],
+   "score": 6.41
   }
  },
  "wiki": {
@@ -12239,24 +12229,6 @@
   ]
  },
  "us_posted": {
-  "us:3fd109e42cbe": {
-   "at": 1798149833.3724625,
-   "toks": [
-    "average",
-    "dow",
-    "finish",
-    "industrial",
-    "jone",
-    "rise",
-    "second",
-    "stock",
-    "straight",
-    "us",
-    "week",
-    "winning"
-   ],
-   "score": 6.32
-  },
   "us:fbfeaab2e959": {
    "at": 1798150433.184688,
    "toks": [
@@ -13975,6 +13947,25 @@
     "who"
    ],
    "score": 6.32
+  },
+  "us:4c5676042857": {
+   "at": 1798322837.607448,
+   "toks": [
+    "anthony",
+    "around",
+    "colt",
+    "go",
+    "habit",
+    "have",
+    "improved",
+    "qb",
+    "reportedly",
+    "richardson",
+    "starter",
+    "thi",
+    "work"
+   ],
+   "score": 6.03
   }
  }
 }
