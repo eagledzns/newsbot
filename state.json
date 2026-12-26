@@ -93,28 +93,26 @@
  },
  "coverage": {
   "69f2e507b571": 8,
-  "acb1ee470bb3": 5,
-  "d1d069c2efc2": 4,
-  "7fa566599609": 4,
+  "acb1ee470bb3": 6,
+  "1e77f914a28e": 4,
+  "52e34aff6644": 4,
   "87fb139805ec": 2,
-  "52e34aff6644": 3,
   "ebea1b00075d": 4,
   "66336e380748": 4,
+  "7fa566599609": 4,
+  "86e2baeab607": 3,
   "7dec6f871f95": 2,
   "e8e1d1b61e21": 3,
   "d3d6bfc88e57": 2,
-  "abea8aa88b63": 2,
-  "0d40016ced88": 3,
   "a9621010e15a": 2,
+  "0d40016ced88": 3,
   "9784e378c0ad": 2,
-  "177c6c235ccb": 2,
-  "e6518ab54bee": 4,
   "dca18dfea9ad": 2,
   "ec25492a3eed": 5,
   "170d881ae86c": 2,
   "91ea9ecb23f1": 2,
   "b1f16e0c99cb": 4,
-  "13d6e38148d7": 2,
+  "e6518ab54bee": 3,
   "4804fb43ee73": 3,
   "fcd51e0878c1": 3,
   "866334cf10c2": 2,
@@ -131,17 +129,15 @@
   "e02f17261c2f": 2,
   "9e54ffd776df": 6,
   "51dd3d06d74d": 2,
-  "7c3e40182861": 6,
   "bc5a61992692": 2,
+  "7c3e40182861": 6,
   "4e7bd58c820c": 2,
-  "1a2f7101fb6e": 4,
-  "f106ef0b1d94": 2,
   "dffc6627cbda": 2,
   "499fe5ef1216": 4,
   "5291b4a52355": 2,
   "496dfa39f957": 3,
   "4cd0b8dca87a": 2,
-  "07d3c384df65": 2,
+  "1a2f7101fb6e": 4,
   "e1f4e17e318d": 2,
   "cfe9ea70594f": 2,
   "4838deeaa0f5": 2,
@@ -152,15 +148,14 @@
   "d637ec67e088": 2,
   "9c38849f634c": 2,
   "7244750b8f2f": 2,
-  "3c4f6dda3de4": 4,
   "8d88ad2a57ef": 3,
+  "3c4f6dda3de4": 4,
   "161389291289": 2,
   "1e17978cbd8a": 3,
   "3cced09b4e74": 2,
-  "d9d7375cbd59": 3,
   "6460ad2c217b": 2,
-  "84cac664c9e6": 3,
   "fc524c162a4d": 2,
+  "84cac664c9e6": 3,
   "5ae49d754280": 5,
   "b6ddc2191fad": 2,
   "b46281e75b6d": 2,
@@ -170,71 +165,45 @@
   "350865269d83": 2,
   "b79f3ff66579": 2,
   "82af9280b2e9": 3,
-  "86e2baeab607": 2,
+  "07d3c384df65": 2,
   "74b5cf403770": 2,
   "859e0ad47865": 2,
   "ae886a42910e": 2,
   "070ea0328ab1": 2,
   "c4150949a631": 2,
+  "bb06ee503046": 3,
+  "d9d7375cbd59": 2,
   "4950ac004561": 3,
-  "7eb8f00d142a": 2,
   "aa7a4ed35572": 3,
+  "bbe880d183b7": 2,
   "f21b77bff540": 3,
   "7892bd500988": 2,
   "5402da9b29ff": 2,
   "2e534c58e68f": 2,
   "2630833639ea": 2,
   "6755816996ef": 2,
-  "e9f905c93abc": 2,
   "bdcd0cd7333e": 2,
   "e570868337c3": 2,
-  "ddc217dc483d": 3,
   "89a683f1911b": 2,
   "c76a4cc03bfd": 2,
   "5c9412e8307d": 2,
   "2ebc5f3a6e3e": 2,
   "63343686a2a4": 3,
-  "8262bf343ddd": 2,
   "6056cbc53cee": 2,
+  "8262bf343ddd": 2,
+  "ddc217dc483d": 3,
   "b692bdbb3724": 3,
   "c23718fdbb4d": 2,
-  "e311b2955ec0": 3,
   "75d45682fdbe": 3,
-  "a330e1390b23": 2,
+  "e311b2955ec0": 3,
   "0e700bda6289": 2,
+  "a330e1390b23": 2,
+  "73aec44a0c53": 2,
   "cc2cd4018139": 2,
   "60f3dd1e06e1": 2,
   "5716de3feb41": 2
  },
  "posted": {
-  "vt:9de8ed4a37fb": {
-   "at": 1798084674.9544725,
-   "toks": [
-    "अलर",
-    "एमप",
-    "ओर",
-    "चल",
-    "फब",
-    "बर",
-    "वन",
-    "हर"
-   ],
-   "score": 7.34
-  },
-  "vt:c7498204c5ce": {
-   "at": 1798084674.9544725,
-   "toks": [
-    "emeklilik",
-    "için",
-    "kademeli",
-    "kanun",
-    "sistemi",
-    "sunuldu",
-    "tbmm'ye",
-    "teklifi"
-   ],
-   "score": 5.62
-  },
   "vt:d4167c555f40": {
    "at": 1798085275.1420808,
    "toks": [
@@ -11559,38 +11528,102 @@
   }
  },
  "wiki": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
    {
-    "title": "King (2026 film)",
-    "views": 536651,
-    "ratio": 8.6,
+    "title": "আ. স. ম. আবদুর রব",
+    "views": 3450,
+    "ratio": 10,
+    "lang": "bn",
+    "link": "https://bn.wikipedia.org/wiki/আ._স._ম._আবদুর_রব"
+   },
+   {
+    "title": "অটল বিহারী বাজপেয়ী",
+    "views": 848,
+    "ratio": 5.4,
+    "lang": "bn",
+    "link": "https://bn.wikipedia.org/wiki/অটল_বিহারী_বাজপেয়ী"
+   },
+   {
+    "title": "Harry Potter (TV series)",
+    "views": 446017,
+    "ratio": 8.8,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/King_(2026_film)"
+    "link": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+   },
+   {
+    "title": "Saturday night special",
+    "views": 345976,
+    "ratio": 10,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/Saturday_night_special"
    },
    {
     "title": "Cédric Doumbé",
-    "views": 111704,
-    "ratio": 4.4,
+    "views": 308034,
+    "ratio": 2.8,
     "lang": "en",
     "link": "https://en.wikipedia.org/wiki/Cédric_Doumbé"
+   },
+   {
+    "title": "George Michael",
+    "views": 160512,
+    "ratio": 3.1,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/George_Michael"
+   },
+   {
+    "title": "Jake Paul",
+    "views": 152434,
+    "ratio": 3.2,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/Jake_Paul"
+   },
+   {
+    "title": "That's Not Me (The Beach Boys song)",
+    "views": 124102,
+    "ratio": 10,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/That's_Not_Me_(The_Beach_Boys_song)"
+   },
+   {
+    "title": "National Payments Corporation of India",
+    "views": 117177,
+    "ratio": 2.6,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+   },
+   {
+    "title": "Bel Powley",
+    "views": 109227,
+    "ratio": 10,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/Bel_Powley"
+   },
+   {
+    "title": "A Christmas Story",
+    "views": 108175,
+    "ratio": 3.9,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/A_Christmas_Story"
+   },
+   {
+    "title": "Christmas",
+    "views": 107493,
+    "ratio": 2.5,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/Christmas"
+   },
+   {
+    "title": "Ah Meng",
+    "views": 106780,
+    "ratio": 10,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/Ah_Meng"
    }
   ]
  },
  "us_posted": {
-  "us:8b4897702c1c": {
-   "at": 1798084674.9544725,
-   "toks": [
-    "disrupt",
-    "holiday",
-    "major",
-    "peak",
-    "storm",
-    "travel",
-    "winter"
-   ],
-   "score": 8.46
-  },
   "us:82d41b4c23e7": {
    "at": 1798085575.2148213,
    "toks": [
@@ -13300,6 +13333,37 @@
     "that"
    ],
    "score": 6.71
+  },
+  "us:d021d6f2d010": {
+   "at": 1798257616.9017177,
+   "toks": [
+    "night",
+    "saturday",
+    "special"
+   ],
+   "score": 8.1
+  },
+  "us:be0bc0caf3ca": {
+   "at": 1798257616.9017177,
+   "toks": [
+    "harry",
+    "potter",
+    "serie",
+    "tv"
+   ],
+   "score": 8.07
+  },
+  "us:3f7d711420a8": {
+   "at": 1798257616.9017177,
+   "toks": [
+    "beach",
+    "boy",
+    "me",
+    "not",
+    "song",
+    "that"
+   ],
+   "score": 7.94
   }
  }
 }
