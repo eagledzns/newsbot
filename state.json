@@ -54,12 +54,12 @@
  "coverage": {
   "0e4ae047aa15": 5,
   "e778cf08144e": 4,
-  "74dbfa28faee": 4,
   "870c5ac553f9": 2,
-  "a56255bc3f95": 4,
+  "bd7d12742009": 2,
   "67aafe289497": 3,
   "5351e9fab926": 3,
   "c6eed69fe3f6": 5,
+  "74dbfa28faee": 3,
   "88a04be31b60": 4,
   "e8214668fb50": 2,
   "ea5a5bc08875": 2,
@@ -69,7 +69,7 @@
   "ccbfb1692cb2": 2,
   "f0e2072f09fc": 2,
   "7d3a03b540dd": 5,
-  "bb5ef49685e1": 5,
+  "1cd1fb8b9630": 3,
   "0f29e4596410": 3,
   "9784e378c0ad": 5,
   "b05a407c8eea": 2,
@@ -81,6 +81,7 @@
   "22c1aa2dde2e": 4,
   "27dfa67b3eb8": 3,
   "2a11ed16e978": 2,
+  "a56255bc3f95": 2,
   "c6525f0a62f8": 2,
   "2c759e6054c3": 3,
   "5a7b03d8d376": 3,
@@ -89,10 +90,11 @@
   "2fed7a24b342": 2,
   "0184753b074d": 3,
   "1b2a08bd4dc7": 2,
+  "bb5ef49685e1": 4,
   "b5ebdff982cf": 3,
   "7ea572e3b093": 6,
+  "8bc72eae616a": 2,
   "7ee994aaed0f": 3,
-  "1cd1fb8b9630": 3,
   "f39411320675": 4,
   "bb451436f253": 2,
   "fa7021dd28ad": 2,
@@ -100,9 +102,10 @@
   "60ffb8f497a6": 2,
   "a0e6b5790925": 2,
   "e132b718c826": 2,
-  "b35f817553e7": 2,
   "b6763ac8dde8": 2,
+  "b35f817553e7": 2,
   "3f3c2d318e1a": 3,
+  "3f8899109ff7": 4,
   "ed5ee7f7b00e": 2,
   "7a96485014cc": 3,
   "7de63f03f4c4": 2,
@@ -110,6 +113,7 @@
   "57abaf447db1": 2,
   "b8a171c99854": 2,
   "9a6cf3deff4f": 2,
+  "a50d816b3f5c": 2,
   "acf45e9a8f95": 2,
   "26c944394b82": 2,
   "d994356c5dc8": 2,
@@ -118,7 +122,6 @@
   "fcd65b5062c7": 2,
   "1510e3374b67": 2,
   "2b4834695210": 2,
-  "3a034dfeb600": 3,
   "0fde841f8932": 2,
   "63a74d223a4f": 2,
   "6a5916c69ffa": 2,
@@ -151,45 +154,10 @@
   "0091c537b743": 2,
   "ec25492a3eed": 2,
   "bdbca3958eb3": 2,
-  "9b3b7cdc450a": 2,
-  "6d50f727f674": 2
+  "6d50f727f674": 2,
+  "9b3b7cdc450a": 2
  },
  "posted": {
-  "vt:96f31fbd15bd": {
-   "at": 1798149233.0648794,
-   "toks": [
-    "durumu",
-    "geli",
-    "hava",
-    "izmir",
-    "sağanak",
-    "yağiş",
-    "yor",
-    "zmi"
-   ],
-   "score": 6.03
-  },
-  "vt:ae9da1d4ea07": {
-   "at": 1798149233.0648794,
-   "toks": [
-    "against",
-    "ahead",
-    "bronny",
-    "christma",
-    "coy",
-    "day",
-    "father",
-    "it",
-    "jame",
-    "laker",
-    "lebron",
-    "matchup",
-    "nba",
-    "play",
-    "son"
-   ],
-   "score": 5.62
-  },
   "vt:bc24544f803e": {
    "at": 1798149532.750709,
    "toks": [
@@ -12141,6 +12109,42 @@
     "touchdown"
    ],
    "score": 6.32
+  },
+  "vt:055326928ca4": {
+   "at": 1798322237.927583,
+   "toks": [
+    "announcer",
+    "christma",
+    "day",
+    "fox",
+    "full",
+    "game",
+    "list",
+    "netflix",
+    "nfl",
+    "plu",
+    "who"
+   ],
+   "score": 6.32
+  },
+  "vt:4c5676042857": {
+   "at": 1798322237.927583,
+   "toks": [
+    "anthony",
+    "around",
+    "colt",
+    "go",
+    "habit",
+    "have",
+    "improved",
+    "qb",
+    "reportedly",
+    "richardson",
+    "starter",
+    "thi",
+    "work"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13957,6 +13961,23 @@
     "pick",
     "prop",
     "touchdown"
+   ],
+   "score": 6.32
+  },
+  "us:055326928ca4": {
+   "at": 1798322237.927583,
+   "toks": [
+    "announcer",
+    "christma",
+    "day",
+    "fox",
+    "full",
+    "game",
+    "list",
+    "netflix",
+    "nfl",
+    "plu",
+    "who"
    ],
    "score": 6.32
   }
