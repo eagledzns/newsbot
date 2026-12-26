@@ -66,9 +66,9 @@
   "4a38e1cf6a35": 4,
   "ccbfb1692cb2": 2,
   "7d3a03b540dd": 6,
+  "bb5ef49685e1": 5,
   "f0e2072f09fc": 2,
   "82dfc102ac48": 4,
-  "a29a6d6fe3e8": 4,
   "0f29e4596410": 3,
   "9784e378c0ad": 5,
   "b05a407c8eea": 2,
@@ -89,10 +89,10 @@
   "1b2a08bd4dc7": 2,
   "5e9ef229c750": 2,
   "c6eed69fe3f6": 4,
-  "bb5ef49685e1": 4,
+  "a29a6d6fe3e8": 3,
   "7ee994aaed0f": 3,
-  "f39411320675": 4,
   "1cd1fb8b9630": 3,
+  "f39411320675": 4,
   "bb451436f253": 2,
   "fa7021dd28ad": 2,
   "447f6e8ac4ac": 2,
@@ -104,8 +104,8 @@
   "3f3c2d318e1a": 3,
   "ed5ee7f7b00e": 2,
   "7a96485014cc": 3,
-  "7de63f03f4c4": 2,
   "7ea572e3b093": 5,
+  "7de63f03f4c4": 2,
   "0786f06ef34f": 2,
   "57abaf447db1": 2,
   "4a51f4d67ab6": 2,
@@ -118,8 +118,8 @@
   "e02f17261c2f": 2,
   "d994356c5dc8": 2,
   "d8cacb73f454": 4,
-  "00cba12235bc": 2,
   "fcd65b5062c7": 2,
+  "00cba12235bc": 2,
   "1510e3374b67": 2,
   "2b4834695210": 2,
   "0fde841f8932": 2,
@@ -136,7 +136,6 @@
   "ba6d1ab14f13": 2,
   "17eafb103a53": 2,
   "a80462bb0f12": 2,
-  "769bf7040c81": 2,
   "dfd3df7a6dad": 5,
   "7fa3412f704c": 2,
   "29b3d9be35b8": 2,
@@ -148,28 +147,10 @@
   "0091c537b743": 2,
   "ec25492a3eed": 2,
   "bdbca3958eb3": 2,
-  "9b3b7cdc450a": 2,
-  "6d50f727f674": 2
+  "6d50f727f674": 2,
+  "9b3b7cdc450a": 2
  },
  "posted": {
-  "vt:2cadce565164": {
-   "at": 1798147433.0194132,
-   "toks": [
-    "bakan",
-    "belli",
-    "gazete",
-    "kacır",
-    "kurulacağı",
-    "oldu",
-    "paylaştı",
-    "resmi",
-    "sağlık",
-    "türkiye",
-    "vadisi'nin",
-    "yer"
-   ],
-   "score": 5.62
-  },
   "vt:e30688485fac": {
    "at": 1798147732.98766,
    "toks": [
@@ -12137,6 +12118,37 @@
     "yard"
    ],
    "score": 7.13
+  },
+  "vt:25f72e9134cb": {
+   "at": 1798320438.2167375,
+   "toks": [
+    "celebrity",
+    "christma",
+    "confession",
+    "mcguinnes",
+    "out",
+    "paddy",
+    "spilling"
+   ],
+   "score": 5.62
+  },
+  "vt:f73750f0001c": {
+   "at": 1798320438.2167375,
+   "toks": [
+    "attack",
+    "bank",
+    "breach",
+    "cyber",
+    "data",
+    "filing",
+    "fund",
+    "halt",
+    "india",
+    "reveal",
+    "temporary",
+    "transfer"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13925,6 +13937,21 @@
     "yard"
    ],
    "score": 7.13
+  },
+  "us:8865a3ec2df9": {
+   "at": 1798320438.2167375,
+   "toks": [
+    "alongside",
+    "bronny",
+    "cup",
+    "him",
+    "now",
+    "old",
+    "playing",
+    "taking",
+    "year"
+   ],
+   "score": 7.21
   }
  }
 }
