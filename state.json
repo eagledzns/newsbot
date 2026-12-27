@@ -52,33 +52,33 @@
   }
  },
  "coverage": {
-  "e8214668fb50": 5,
   "0e4ae047aa15": 5,
+  "048f52ddc857": 6,
+  "e8214668fb50": 5,
   "bd7d12742009": 3,
   "67aafe289497": 3,
   "870c5ac553f9": 2,
   "03f3cda49f51": 3,
-  "c6eed69fe3f6": 5,
-  "4a172619786e": 2,
   "5351e9fab926": 3,
   "74dbfa28faee": 3,
   "88a04be31b60": 5,
-  "f40531210b4d": 3,
+  "c6eed69fe3f6": 4,
+  "6093605dc759": 3,
+  "f0e2072f09fc": 3,
   "7020f32d82b0": 2,
   "f8cb15971922": 2,
   "ea5a5bc08875": 2,
   "8c2ccd4ac219": 3,
   "e2022aa6ea86": 2,
   "0fde841f8932": 3,
-  "d8cacb73f454": 4,
   "2c759e6054c3": 3,
+  "d8cacb73f454": 4,
   "4a38e1cf6a35": 4,
-  "f0e2072f09fc": 2,
   "7d3a03b540dd": 5,
+  "82dfc102ac48": 4,
   "1cd1fb8b9630": 3,
   "7ea572e3b093": 6,
   "e778cf08144e": 3,
-  "048f52ddc857": 3,
   "b05a407c8eea": 2,
   "5ca9eeb780d4": 4,
   "d8c03c4b70e6": 2,
@@ -87,7 +87,6 @@
   "1b6b563350b8": 4,
   "27dfa67b3eb8": 3,
   "a56255bc3f95": 2,
-  "c6525f0a62f8": 2,
   "2afc01ccd8f7": 3,
   "a50d816b3f5c": 2,
   "7e9b701afb53": 2,
@@ -95,7 +94,6 @@
   "63a74d223a4f": 2,
   "9784e378c0ad": 4,
   "8bc72eae616a": 2,
-  "e82692dd352c": 2,
   "7ee994aaed0f": 3,
   "f39411320675": 4,
   "22c1aa2dde2e": 3,
@@ -106,7 +104,6 @@
   "60ffb8f497a6": 2,
   "a0e6b5790925": 2,
   "e132b718c826": 2,
-  "b35f817553e7": 2,
   "3f3c2d318e1a": 3,
   "ed5ee7f7b00e": 2,
   "7a96485014cc": 3,
@@ -130,15 +127,14 @@
   "28df913fceb5": 2,
   "cd1cbff4e6d0": 2,
   "7ee451d98da0": 2,
-  "33d035572f90": 2,
   "6b69138f034d": 2,
+  "33d035572f90": 2,
   "91834e71550a": 2,
   "892f69f48360": 3,
   "1d5a71e1a819": 3,
   "1447c834b883": 2,
   "108ff735fa7a": 3,
   "a4a863ecda15": 2,
-  "4b0456c512c6": 2,
   "5a7b03d8d376": 2,
   "5cf1920fe7b4": 2,
   "ba6d1ab14f13": 2,
@@ -155,44 +151,6 @@
   "9b3b7cdc450a": 2
  },
  "posted": {
-  "vt:f538a9fbea68": {
-   "at": 1798157033.4634566,
-   "toks": [
-    "'could",
-    "bbcnew",
-    "ceasefire",
-    "last",
-    "longer'",
-    "russia",
-    "ukraine",
-    "ukrainian",
-    "wish"
-   ],
-   "score": 6.06
-  },
-  "vt:2cdd3172bd2c": {
-   "at": 1798157033.4634566,
-   "toks": [
-    "against",
-    "back",
-    "bigsby",
-    "dalla",
-    "eagle",
-    "end",
-    "goedert",
-    "line",
-    "mckee",
-    "return",
-    "running",
-    "slated",
-    "start",
-    "tank",
-    "tanner",
-    "texan",
-    "tight"
-   ],
-   "score": 5.62
-  },
   "vt:1bb691a57b01": {
    "at": 1798157932.7422545,
    "toks": [
@@ -12064,6 +12022,41 @@
     "বড়দিন"
    ],
    "score": 5.8
+  },
+  "vt:8140a5093850": {
+   "at": 1798330038.3370192,
+   "toks": [
+    "'dirty'",
+    "bear",
+    "call",
+    "franklin",
+    "injured",
+    "kyle",
+    "lb",
+    "monangai",
+    "out",
+    "packer",
+    "play",
+    "rb",
+    "that",
+    "zaire"
+   ],
+   "score": 5.62
+  },
+  "vt:276120c7ad67": {
+   "at": 1798330038.3370192,
+   "toks": [
+    "best",
+    "classic",
+    "instant",
+    "mes",
+    "movie",
+    "original",
+    "sequel",
+    "sexist",
+    "wa"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12163,33 +12156,6 @@
   ]
  },
  "us_posted": {
-  "us:844d3b486dea": {
-   "at": 1798157033.4634566,
-   "toks": [
-    "clint",
-    "eastwood",
-    "filmography",
-    "life",
-    "personal"
-   ],
-   "score": 8.45
-  },
-  "us:2c99fce1578e": {
-   "at": 1798157033.4634566,
-   "toks": [
-    "eastwood",
-    "scott"
-   ],
-   "score": 8.1
-  },
-  "us:dfe32cde7f8b": {
-   "at": 1798157033.4634566,
-   "toks": [
-    "locke",
-    "sondra"
-   ],
-   "score": 8.1
-  },
   "us:49fb6578e91d": {
    "at": 1798157332.9561875,
    "toks": [
