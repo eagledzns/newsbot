@@ -59,34 +59,36 @@
  "coverage": {
   "0375ea18da8b": 4,
   "e679a7b0acb0": 6,
-  "e0fc5accccad": 9,
-  "64e4f6298dd8": 3,
-  "88c77fcc0cfc": 4,
-  "cadcc57cbed8": 5,
-  "fe9ed63bb207": 6,
-  "772c94af5d00": 2,
+  "cb0ca1d16e18": 6,
   "df296128d50a": 2,
+  "42b7378e0b25": 3,
+  "e0fc5accccad": 9,
+  "1f5daac75793": 4,
+  "88c77fcc0cfc": 4,
+  "5e1a423725a3": 4,
+  "80d60430f144": 4,
+  "772c94af5d00": 2,
   "5e2f4dcba738": 5,
-  "e046da33e538": 2,
   "9e85821159ef": 3,
   "14319a05cc13": 2,
+  "64e4f6298dd8": 2,
   "243407a1cf8a": 3,
-  "5e1a423725a3": 3,
+  "fe9ed63bb207": 6,
   "36cb25df9d04": 2,
   "41d4287d72f2": 3,
-  "80d60430f144": 3,
   "1e191400eb2d": 4,
-  "3cbcb47c0a89": 5,
   "f0518dc85bec": 3,
   "c9929aa75178": 3,
   "f98791f4a1c9": 4,
   "6b1cf50fa6eb": 2,
   "34036cfa8e80": 5,
+  "3cbcb47c0a89": 3,
   "7d731378505d": 2,
   "eb588cad34c3": 2,
   "1c1d09af4a19": 2,
   "b88f62cf4f15": 3,
   "bd1b2a087110": 3,
+  "99b3d3089572": 3,
   "85946968d366": 3,
   "c53f56d9160c": 2,
   "17555ee662ae": 2,
@@ -98,15 +100,14 @@
   "0ed87f0f0e64": 2,
   "2079fd8a47e6": 2,
   "160d6df4ffb5": 2,
+  "bf9c08abc342": 2,
   "8a0d99a049d3": 2,
   "6fee88e690f8": 2,
   "6b6186a1a6a7": 4,
   "4bd78293d4dd": 2,
-  "898ba7c13498": 2,
   "349f22b5140f": 2,
-  "f92622c42bd4": 2,
+  "898ba7c13498": 2,
   "86211676bd55": 3,
-  "1f5daac75793": 3,
   "38c2025efc12": 2,
   "134c84366cf7": 2,
   "5de0fd051fba": 2,
@@ -114,19 +115,19 @@
   "fc175caf4362": 2,
   "f1fa9d73c39b": 2,
   "58c7cfadd4a9": 2,
-  "1896bd345aea": 2,
   "2d8a0d87e380": 2,
+  "49303af9cb9b": 3,
+  "1896bd345aea": 2,
   "4e0595d33b9d": 2,
   "9864dfd8a49a": 2,
   "38e4d1ebe7d1": 2,
   "85d1ebeab238": 2,
+  "e046da33e538": 2,
   "abddd44fe172": 2,
   "044f81484392": 2,
   "90fb9c582132": 2,
-  "2cfbcff6e84e": 2,
   "07ccb9297cdb": 4,
   "d4317532d509": 2,
-  "cb0ca1d16e18": 4,
   "8cf34ae41092": 2,
   "83567cda29bd": 2,
   "6071c95ee469": 2,
@@ -134,6 +135,7 @@
   "1ef11e50842f": 2,
   "7ffec7c8d679": 2,
   "80294710cec7": 2,
+  "e73c4d893769": 2,
   "466338d22b54": 2,
   "b24793cbf2da": 2,
   "7446f8af3067": 2,
@@ -142,12 +144,10 @@
   "023de798a283": 2,
   "ad807d211527": 2,
   "2bff990e8c90": 3,
-  "42b7378e0b25": 3,
-  "c2b7d00e415c": 2,
-  "24e40aca6ac6": 4,
   "771b17222207": 2,
-  "c7bbadf8f746": 2,
+  "24e40aca6ac6": 4,
   "3584f4fb3b8f": 2,
+  "c7bbadf8f746": 2,
   "f7fad3a85a61": 3,
   "f1e663ec9d18": 2,
   "4aa9278f4ac1": 2,
@@ -170,8 +170,8 @@
   "fd6841c942df": 3,
   "e8282b5ea2ec": 5,
   "6cd7427cd21d": 2,
-  "867ca100dfb5": 2,
   "9b0cc880810b": 2,
+  "867ca100dfb5": 2,
   "f429e1176b82": 2,
   "4962f4746c63": 3,
   "a2a5225eef48": 2,
@@ -182,42 +182,6 @@
   "31069db464db": 2
  },
  "posted": {
-  "vt:1cad52e6beea": {
-   "at": 1798238703.3942935,
-   "toks": [
-    "against",
-    "bronco",
-    "can",
-    "dalton",
-    "dj",
-    "kincaid",
-    "manager",
-    "moore",
-    "trust"
-   ],
-   "score": 5.62
-  },
-  "vt:1baa347e8181": {
-   "at": 1798238703.3942935,
-   "toks": [
-    "'guvnor'",
-    "back",
-    "barker",
-    "david",
-    "dubbed",
-    "him",
-    "hit",
-    "jason",
-    "media",
-    "ronnie",
-    "show",
-    "sir",
-    "social",
-    "troll",
-    "why"
-   ],
-   "score": 5.62
-  },
   "vt:1f34b8bbca3e": {
    "at": 1798240216.7841597,
    "toks": [
@@ -13659,6 +13623,37 @@
     "viral"
    ],
    "score": 5.62
+  },
+  "vt:82e87d466e4c": {
+   "at": 1798411643.6194856,
+   "toks": [
+    "agree",
+    "almanac",
+    "bitter",
+    "farmer",
+    "farmers'",
+    "forecaster",
+    "january",
+    "old",
+    "predict",
+    "snowstorm"
+   ],
+   "score": 6.59
+  },
+  "vt:058bb291d6ec": {
+   "at": 1798411643.6194856,
+   "toks": [
+    "announcer",
+    "combination",
+    "game",
+    "jason",
+    "jersey",
+    "kelce",
+    "referee",
+    "vikings'",
+    "week"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13709,21 +13704,6 @@
   ]
  },
  "us_posted": {
-  "us:9f3f3f7bd158": {
-   "at": 1798238703.3942935,
-   "toks": [
-    "before",
-    "bronny",
-    "competitor",
-    "facing",
-    "handshake",
-    "lebron",
-    "off",
-    "share",
-    "special"
-   ],
-   "score": 8.45
-  },
   "us:1f34b8bbca3e": {
    "at": 1798239916.5770895,
    "toks": [
@@ -15305,6 +15285,22 @@
     "week"
    ],
    "score": 6.32
+  },
+  "us:82e87d466e4c": {
+   "at": 1798411643.6194856,
+   "toks": [
+    "agree",
+    "almanac",
+    "bitter",
+    "farmer",
+    "farmers'",
+    "forecaster",
+    "january",
+    "old",
+    "predict",
+    "snowstorm"
+   ],
+   "score": 6.59
   }
  }
 }
