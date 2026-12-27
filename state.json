@@ -44,35 +44,40 @@
    "title": "Washington Think Tank Warns of Indian Interference in Bangladesh",
    "desc": "Washington think tank The Bengal Council warns alleged Indian interference, disinformation and drone disputes are straining Bangladesh’s democratic transition.",
    "ts": 1798368376
+  },
+  "https://www.nutshelltoday.com/article/indian-media-hasina-stay-analysis": {
+   "title": "Indian Media Is Losing Patience With Hasina, but Not Necessarily Abandoning Her",
+   "desc": "Indian commentators are growing impatient with Sheikh Hasina’s stay but remain divided over whether she should leave.",
+   "ts": 1798379276
   }
  },
  "coverage": {
-  "64e4f6298dd8": 8,
-  "48962f083e09": 6,
+  "31349a649097": 7,
+  "64e4f6298dd8": 9,
   "d6d65dc7f51f": 4,
-  "9c0ceffb1ba7": 2,
   "2c6687afc369": 2,
-  "0e2659c6e85a": 4,
-  "31349a649097": 5,
-  "0bce871eb291": 3,
+  "e20ebf84c32f": 3,
+  "792d60fdb1e4": 2,
+  "6293cf72dc13": 2,
   "14e768b317ab": 4,
   "42b7378e0b25": 2,
   "175d240891f7": 4,
+  "0e2659c6e85a": 4,
   "1884fd87381f": 2,
-  "6293cf72dc13": 2,
   "1e60a3d81f19": 3,
-  "0548770b32ce": 3,
-  "9557b2747ba4": 2,
   "4298a5ccec8a": 2,
+  "9557b2747ba4": 2,
   "52e8e481f06a": 2,
+  "0a5919914bb6": 3,
   "82982c209cd6": 3,
   "d72a34941be2": 2,
   "22c43666cd95": 2,
-  "0a5919914bb6": 3,
   "870cc67b8ae1": 4,
   "fe9ed63bb207": 5,
-  "c7bbadf8f746": 2,
+  "771b17222207": 2,
+  "560310d6c3e6": 2,
   "3584f4fb3b8f": 2,
+  "c7bbadf8f746": 2,
   "f1e663ec9d18": 2,
   "90fb9c582132": 2,
   "4aa9278f4ac1": 2,
@@ -111,8 +116,8 @@
   "867ca100dfb5": 3,
   "a3c34b5ac603": 2,
   "c2b7d00e415c": 2,
-  "1850136a9393": 3,
   "abddd44fe172": 3,
+  "1850136a9393": 3,
   "86211676bd55": 3,
   "a3a03cf1a933": 2,
   "514cd5e3e165": 2,
@@ -128,13 +133,13 @@
   "454e22f61957": 2,
   "a2a5225eef48": 2,
   "39bb31ac6251": 3,
+  "42eb49237455": 2,
   "8eb925b539b7": 2,
   "6dd6b3ef47b6": 2,
   "5def0464b46a": 3,
-  "28df913fceb5": 3,
   "9864dfd8a49a": 2,
+  "28df913fceb5": 3,
   "b7a0c8b4969f": 2,
-  "ee1ff2326867": 2,
   "31069db464db": 3,
   "9b3e4f787053": 2,
   "4962f4746c63": 2,
@@ -155,8 +160,8 @@
   "b0ece1e57697": 2,
   "7ee994aaed0f": 2,
   "c8749b0262f4": 2,
-  "9a6cf3deff4f": 2,
   "bd04c6f9fbdf": 2,
+  "9a6cf3deff4f": 2,
   "8f86140f243d": 2,
   "79b00f33ae37": 2,
   "eb68256a94dd": 2,
@@ -164,25 +169,6 @@
   "91834e71550a": 2
  },
  "posted": {
-  "vt:f1a21c94e5e2": {
-   "at": 1798207487.0074327,
-   "toks": [
-    "death",
-    "fan",
-    "hank",
-    "hi",
-    "jr",
-    "life",
-    "man",
-    "mourn",
-    "once",
-    "prayer",
-    "saved",
-    "who",
-    "william"
-   ],
-   "score": 5.62
-  },
   "f627c524da7f": {
    "at": 1798207787.6265345,
    "toks": [
@@ -12843,6 +12829,54 @@
     "year"
    ],
    "score": 6.32
+  },
+  "6293cf72dc13": {
+   "at": 1798380485.5140364,
+   "toks": [
+    "গুলি",
+    "গোলাগুলি",
+    "নিহত",
+    "পুলিশ",
+    "বোমা",
+    "যশোর",
+    "লীগ",
+    "সদস্য",
+    "সন্ত্রাসী"
+   ],
+   "score": 5.89
+  },
+  "vt:3b5524f5506f": {
+   "at": 1798380485.5140364,
+   "toks": [
+    "ekattor",
+    "explainer",
+    "hasina",
+    "sheikh",
+    "tv",
+    "দিচ্ছ",
+    "পাত্তা",
+    "প্রত্যর্পণ",
+    "বাংলাদেশ",
+    "বিষয়",
+    "ভারত"
+   ],
+   "score": 6.11
+  },
+  "vt:aa424fdb130b": {
+   "at": 1798380485.5140364,
+   "toks": [
+    "border",
+    "ekattor",
+    "security",
+    "tv",
+    "ক্যামেরায়",
+    "কড়া",
+    "ড্রোন",
+    "নজরদারি",
+    "নিরাপত্তা",
+    "সীমান্তজুড়"
+   ],
+   "score": 6.05
   }
  },
  "wiki": {
