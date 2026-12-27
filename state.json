@@ -63,24 +63,24 @@
   "64e4f6298dd8": 5,
   "1884fd87381f": 3,
   "4cfddbbb02be": 2,
-  "2d8fad2c6202": 2,
   "5e1a423725a3": 5,
   "fe9ed63bb207": 5,
   "e0fc5accccad": 3,
+  "2d8fad2c6202": 2,
   "cadcc57cbed8": 2,
   "b05a407c8eea": 6,
   "b4b9a8436b59": 5,
   "d4476e60fa62": 2,
   "90fb9c582132": 3,
+  "14026614b907": 2,
   "898ba7c13498": 2,
   "25699a542b02": 2,
+  "9a76be7f001d": 2,
+  "abddd44fe172": 3,
   "aadce4131050": 2,
-  "0375ea18da8b": 2,
-  "930e9aa9b71f": 5,
   "cb0ca1d16e18": 3,
   "3cbcb47c0a89": 4,
   "7446f8af3067": 3,
-  "243407a1cf8a": 3,
   "6ccc78515396": 2,
   "7ffec7c8d679": 2,
   "80294710cec7": 2,
@@ -96,8 +96,8 @@
   "4a7bba692eaa": 2,
   "80d60430f144": 2,
   "023de798a283": 2,
-  "ad807d211527": 2,
   "068d6ee1a51c": 3,
+  "ad807d211527": 2,
   "9557b2747ba4": 2,
   "0bce871eb291": 3,
   "40a290051bbb": 2,
@@ -106,8 +106,10 @@
   "771b17222207": 2,
   "560310d6c3e6": 2,
   "1e60a3d81f19": 2,
-  "3584f4fb3b8f": 2,
   "c7bbadf8f746": 2,
+  "3584f4fb3b8f": 2,
+  "930e9aa9b71f": 3,
+  "5f1ef8ee516e": 3,
   "ec0a8f61ec2b": 2,
   "3bc9c80bbc7c": 2,
   "a67a16c6c1bd": 2,
@@ -120,7 +122,6 @@
   "7b59d2a4a5f2": 2,
   "d713da3abf8a": 2,
   "3d53b49acca6": 3,
-  "1ef11e50842f": 3,
   "ea40c6fa4a2d": 2,
   "34cfa473caca": 2,
   "e73c4d893769": 2,
@@ -130,6 +131,7 @@
   "f2952bc3e032": 2,
   "f7fad3a85a61": 2,
   "e0c2a2d1635e": 2,
+  "243407a1cf8a": 3,
   "4266c31a2ef7": 2,
   "772c94af5d00": 2,
   "f77588b55858": 2,
@@ -143,8 +145,6 @@
   "e2f171b9bf79": 2,
   "67be8e65417c": 2,
   "2738cb3647c0": 2,
-  "5f1ef8ee516e": 2,
-  "bd1b2a087110": 2,
   "86211676bd55": 4,
   "a961f3425815": 2,
   "b88f62cf4f15": 3,
@@ -154,8 +154,8 @@
   "62a5e5569cdb": 2,
   "eb8a870d0a0b": 2,
   "a3c34b5ac603": 2,
-  "6cd7427cd21d": 2,
   "f79b342c18df": 2,
+  "6cd7427cd21d": 2,
   "8a0d99a049d3": 2,
   "867ca100dfb5": 2,
   "9b0cc880810b": 2,
@@ -164,9 +164,10 @@
   "f429e1176b82": 2,
   "b66749a416e2": 2,
   "67b6f48cf45f": 3,
+  "bd1b2a087110": 2,
   "66feb033cedb": 3,
   "a2a5225eef48": 2,
-  "5e1d61e06605": 2,
+  "1ef11e50842f": 2,
   "8eb925b539b7": 2,
   "6dd6b3ef47b6": 2,
   "b7a0c8b4969f": 2,
@@ -174,7 +175,7 @@
   "31069db464db": 3,
   "9b3e4f787053": 2,
   "4962f4746c63": 2,
-  "50bb991313cc": 2,
+  "5e87b669e663": 2,
   "abe1e6fffe6e": 2,
   "35cc6e1ae5ae": 2,
   "870c5ac553f9": 2,
@@ -187,41 +188,6 @@
   "94426cca8261": 2
  },
  "posted": {
-  "vt:b7ef17673fde": {
-   "at": 1798219501.737743,
-   "toks": [
-    "chance",
-    "eagle",
-    "ertz",
-    "finale",
-    "gonzalez",
-    "home",
-    "nfl",
-    "record",
-    "rip",
-    "set",
-    "sirianni",
-    "target",
-    "tony"
-   ],
-   "score": 7.34
-  },
-  "vt:9a59ff09c7ba": {
-   "at": 1798219501.737743,
-   "toks": [
-    "amazing",
-    "celebrating",
-    "chart",
-    "christma",
-    "george",
-    "legacy",
-    "michael",
-    "official",
-    "song",
-    "wham"
-   ],
-   "score": 6.59
-  },
   "vt:9710c5e6160e": {
    "at": 1798219802.7243319,
    "toks": [
@@ -13174,6 +13140,44 @@
     "sheikh"
    ],
    "score": 6.11
+  },
+  "vt:cfea3f3802dc": {
+   "at": 1798392485.359614,
+   "toks": [
+    "approval",
+    "bruno",
+    "chelsea",
+    "fernande",
+    "get",
+    "if",
+    "man",
+    "relegated",
+    "sign",
+    "utd"
+   ],
+   "score": 5.73
+  },
+  "vt:063517004a5b": {
+   "at": 1798392485.359614,
+   "toks": [
+    "arm",
+    "bowl",
+    "broderick",
+    "confidence",
+    "display",
+    "doesn",
+    "drew",
+    "get",
+    "he",
+    "mestemaker",
+    "osu",
+    "prep",
+    "qb",
+    "rattled",
+    "talent",
+    "vehr"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13224,25 +13228,6 @@
   ]
  },
  "us_posted": {
-  "us:b7ef17673fde": {
-   "at": 1798219501.737743,
-   "toks": [
-    "chance",
-    "eagle",
-    "ertz",
-    "finale",
-    "gonzalez",
-    "home",
-    "nfl",
-    "record",
-    "rip",
-    "set",
-    "sirianni",
-    "target",
-    "tony"
-   ],
-   "score": 7.34
-  },
   "us:1a579a7574c5": {
    "at": 1798221301.7913272,
    "toks": [
