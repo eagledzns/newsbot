@@ -59,40 +59,39 @@
  "coverage": {
   "bcb3135fc0bc": 9,
   "64e4f6298dd8": 7,
-  "571c6d590e88": 6,
   "d5d6831c04c5": 5,
+  "571c6d590e88": 6,
   "491601fc63c3": 2,
-  "cadcc57cbed8": 3,
   "776f7c7fce38": 8,
+  "cadcc57cbed8": 3,
   "b4b9a8436b59": 5,
   "1884fd87381f": 2,
   "fe9ed63bb207": 6,
   "8f44ceb186b6": 2,
-  "25699a542b02": 2,
   "2561f7ce365a": 5,
   "d4476e60fa62": 2,
   "b05a407c8eea": 4,
   "0a2ceb53f9bd": 2,
   "90fb9c582132": 3,
-  "537aae9a0056": 2,
   "728e92d0ca46": 3,
   "85d1ebeab238": 2,
   "85946968d366": 4,
   "14026614b907": 2,
   "898ba7c13498": 2,
-  "86211676bd55": 4,
+  "25699a542b02": 2,
   "9a76be7f001d": 2,
-  "7446f8af3067": 3,
   "0375ea18da8b": 2,
   "3cbcb47c0a89": 4,
+  "86211676bd55": 4,
+  "7446f8af3067": 3,
   "6ccc78515396": 2,
   "7ffec7c8d679": 2,
   "80294710cec7": 2,
   "2b72ba31926c": 2,
   "2bff990e8c90": 4,
   "466338d22b54": 2,
-  "6b6186a1a6a7": 5,
   "b24793cbf2da": 2,
+  "6b6186a1a6a7": 5,
   "6b8b4a81e7c4": 2,
   "d022ab138424": 2,
   "fc2a5369ee72": 3,
@@ -113,14 +112,13 @@
   "c7bbadf8f746": 2,
   "3584f4fb3b8f": 2,
   "930e9aa9b71f": 3,
-  "860b7a9bfcf1": 2,
   "3bc9c80bbc7c": 2,
   "a67a16c6c1bd": 2,
   "f1e663ec9d18": 2,
   "4aa9278f4ac1": 2,
   "f616191ac644": 2,
-  "9864dfd8a49a": 2,
   "699a52a60436": 2,
+  "9864dfd8a49a": 2,
   "7b59d2a4a5f2": 2,
   "d713da3abf8a": 2,
   "34cfa473caca": 2,
@@ -156,11 +154,11 @@
   "e8282b5ea2ec": 5,
   "a3c34b5ac603": 2,
   "2e7f03c9ba3a": 2,
-  "1db81aa1a9cd": 2,
   "866df95e2615": 2,
+  "1db81aa1a9cd": 2,
   "1850136a9393": 3,
-  "6cd7427cd21d": 2,
   "f79b342c18df": 2,
+  "6cd7427cd21d": 2,
   "f1fa9d73c39b": 2,
   "8a0d99a049d3": 2,
   "867ca100dfb5": 2,
@@ -169,9 +167,9 @@
   "bd1b2a087110": 2,
   "66feb033cedb": 3,
   "a2a5225eef48": 2,
+  "67b6f48cf45f": 2,
   "1ef11e50842f": 2,
   "4962f4746c63": 2,
-  "67b6f48cf45f": 2,
   "6dd6b3ef47b6": 2,
   "243407a1cf8a": 2,
   "31069db464db": 3,
@@ -179,48 +177,9 @@
   "0aec53373836": 2,
   "abe1e6fffe6e": 2,
   "35cc6e1ae5ae": 2,
-  "04636d394488": 2,
-  "aaff2a411713": 2
+  "04636d394488": 2
  },
  "posted": {
-  "vt:a76a73b51704": {
-   "at": 1798224303.6854143,
-   "toks": [
-    "christma",
-    "emergency",
-    "eve",
-    "flood",
-    "flooding",
-    "hard",
-    "hit",
-    "nh",
-    "northern",
-    "official",
-    "open",
-    "plymouth",
-    "shelter",
-    "storm",
-    "today"
-   ],
-   "score": 6.32
-  },
-  "vt:c1ab0f25ab68": {
-   "at": 1798224303.6854143,
-   "toks": [
-    "calima",
-    "chao",
-    "christma",
-    "diverted",
-    "due",
-    "eve",
-    "flight",
-    "lanzarote",
-    "strong",
-    "travel",
-    "wind"
-   ],
-   "score": 5.62
-  },
   "vt:eba1a9cb3f38": {
    "at": 1798224602.7956166,
    "toks": [
@@ -13272,6 +13231,35 @@
     "win"
    ],
    "score": 5.62
+  },
+  "vt:791287618de2": {
+   "at": 1798397243.6554327,
+   "toks": [
+    "carolina",
+    "game",
+    "panther",
+    "pittsburgh",
+    "scene",
+    "steeler",
+    "vs"
+   ],
+   "score": 6.32
+  },
+  "vt:4d06a9fcdf2f": {
+   "at": 1798397243.6554327,
+   "toks": [
+    "do",
+    "geno",
+    "jersey",
+    "jet",
+    "pattern",
+    "represent",
+    "smith",
+    "unusual",
+    "what",
+    "york"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -13322,45 +13310,6 @@
   ]
  },
  "us_posted": {
-  "us:a76a73b51704": {
-   "at": 1798224303.6854143,
-   "toks": [
-    "christma",
-    "emergency",
-    "eve",
-    "flood",
-    "flooding",
-    "hard",
-    "hit",
-    "nh",
-    "northern",
-    "official",
-    "open",
-    "plymouth",
-    "shelter",
-    "storm",
-    "today"
-   ],
-   "score": 6.32
-  },
-  "us:31cc3fda5f49": {
-   "at": 1798224303.6854143,
-   "toks": [
-    "anytime",
-    "kyle",
-    "monangai",
-    "odd",
-    "odunze",
-    "packer",
-    "player",
-    "prop",
-    "rome",
-    "td",
-    "vs",
-    "week"
-   ],
-   "score": 6.03
-  },
   "us:25cd0addd0f5": {
    "at": 1798225503.5792758,
    "toks": [
@@ -14819,6 +14768,31 @@
     "week"
    ],
    "score": 6.03
+  },
+  "us:5a0260c56a85": {
+   "at": 1798397243.6554327,
+   "toks": [
+    "dad",
+    "didn't",
+    "do",
+    "have",
+    "like",
+    "that"
+   ],
+   "score": 6.73
+  },
+  "us:791287618de2": {
+   "at": 1798397243.6554327,
+   "toks": [
+    "carolina",
+    "game",
+    "panther",
+    "pittsburgh",
+    "scene",
+    "steeler",
+    "vs"
+   ],
+   "score": 6.32
   }
  }
 }
