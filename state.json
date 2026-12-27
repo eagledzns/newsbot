@@ -58,11 +58,11 @@
   "67aafe289497": 3,
   "d42d5e815621": 3,
   "2c759e6054c3": 3,
-  "0fde841f8932": 3,
   "03f3cda49f51": 3,
   "870c5ac553f9": 2,
   "ebc5dbdcd05b": 2,
   "4a172619786e": 2,
+  "88a24ce14694": 2,
   "5351e9fab926": 3,
   "c6eed69fe3f6": 4,
   "6093605dc759": 3,
@@ -90,8 +90,8 @@
   "27dfa67b3eb8": 3,
   "a56255bc3f95": 2,
   "2afc01ccd8f7": 3,
+  "0fde841f8932": 2,
   "0184753b074d": 3,
-  "63a74d223a4f": 2,
   "1b2a08bd4dc7": 2,
   "9784e378c0ad": 4,
   "e82692dd352c": 2,
@@ -112,11 +112,11 @@
   "7a96485014cc": 3,
   "17eafb103a53": 2,
   "57abaf447db1": 2,
-  "b8a171c99854": 2,
   "1d5a71e1a819": 3,
+  "b8a171c99854": 2,
   "9a6cf3deff4f": 2,
-  "d2958c9499aa": 3,
   "acf45e9a8f95": 2,
+  "d2958c9499aa": 3,
   "26c944394b82": 2,
   "fa7021dd28ad": 2,
   "579f5707231d": 2,
@@ -153,34 +153,6 @@
   "9b3b7cdc450a": 2
  },
  "posted": {
-  "e3b8cb4c7fb8": {
-   "at": 1798159751.1708171,
-   "toks": [
-    "'finicky'",
-    "astronaut",
-    "begin",
-    "but",
-    "christma",
-    "connector",
-    "cooling",
-    "disrupted",
-    "equipment",
-    "eve",
-    "fix",
-    "fluid",
-    "international",
-    "is",
-    "line",
-    "message",
-    "space",
-    "spacewalk",
-    "station",
-    "stuck",
-    "system",
-    "thwarted"
-   ],
-   "score": 5.68
-  },
   "vt:b02675b4c575": {
    "at": 1798160051.145865,
    "toks": [
@@ -12065,6 +12037,31 @@
     "round",
     "schedule",
     "seat"
+   ],
+   "score": 5.62
+  },
+  "vt:bed308f3dc7a": {
+   "at": 1798332738.042742,
+   "toks": [
+    "alimentan",
+    "ataque",
+    "avione",
+    "avión",
+    "buque",
+    "cisterna",
+    "cuba",
+    "de",
+    "desvío",
+    "guerra",
+    "la",
+    "lo",
+    "miami",
+    "militare",
+    "movimiento",
+    "que",
+    "un",
+    "versione",
+    "vuelo"
    ],
    "score": 5.62
   }
