@@ -74,6 +74,11 @@
    "title": "Trump Strikes Cuba, Warns Against Retaliation",
    "desc": "Trump says the US struck a military site in Havana and warns Cuba of a larger attack if it retaliates, with no independent damage evidence released.",
    "ts": 1798447923
+  },
+  "https://www.nutshelltoday.com/article/trump-taiwan-china-ai-chip-export-bill": {
+   "title": "Trump Calls Taiwan Part of China Amid Tensions Over AI Chip Exports",
+   "desc": "Donald Trump calls Taiwan part of China while opposing a bill restricting China’s access to advanced AI chips.",
+   "ts": 1798450939
   }
  },
  "coverage": {
@@ -83,6 +88,7 @@
   "491601fc63c3": 3,
   "af784b9b7c7d": 3,
   "0b381962f6e3": 2,
+  "0a5cb9593a5b": 2,
   "67ddc57b0f1e": 2,
   "54ab830abb49": 3,
   "2a834c769983": 2,
@@ -93,29 +99,9 @@
   "04c58b256792": 2,
   "e235c75739f9": 2,
   "0375ea18da8b": 2,
-  "df296128d50a": 2,
-  "82982c209cd6": 2
+  "df296128d50a": 2
  },
  "posted": {
-  "vt:db29db126a9b": {
-   "at": 1798278035.1431165,
-   "toks": [
-    "anlattı",
-    "arkasını",
-    "bekin",
-    "darp",
-    "doğan",
-    "iddialarına",
-    "kavganın",
-    "partisi'ndeki",
-    "perde",
-    "refah",
-    "verdi",
-    "yanıt",
-    "yeniden"
-   ],
-   "score": 5.62
-  },
   "vt:7ae0718278f6": {
    "at": 1798278334.745626,
    "toks": [
@@ -14947,6 +14933,66 @@
     "সীমান্"
    ],
    "score": 6.37
+  },
+  "0a5cb9593a5b": {
+   "at": 1798451006.7366188,
+   "toks": [
+    "acces",
+    "advanced",
+    "ai",
+    "amid",
+    "bill",
+    "call",
+    "china",
+    "chip",
+    "donald",
+    "erroneou",
+    "export",
+    "it",
+    "opposing",
+    "part",
+    "reject",
+    "remark",
+    "restricting",
+    "taiwan",
+    "tension",
+    "trump",
+    "while"
+   ],
+   "score": 5.98
+  },
+  "vt:e927ed288e9f": {
+   "at": 1798451006.7366188,
+   "toks": [
+    "ऑफ",
+    "ओवर",
+    "टर",
+    "पलट",
+    "बन",
+    "भव",
+    "यर",
+    "यव",
+    "रन",
+    "रस",
+    "सर"
+   ],
+   "score": 6.32
+  },
+  "vt:9974ba02094e": {
+   "at": 1798451006.7366188,
+   "toks": [
+    "ekattortv",
+    "hasina",
+    "petrapoleborder",
+    "উল্লাস",
+    "ফির",
+    "বেনাপোল",
+    "যাওয়া",
+    "শেখ",
+    "স্থানীয়",
+    "হাসিনা"
+   ],
+   "score": 6.13
   }
  },
  "wiki": {
@@ -14969,18 +15015,6 @@
   ]
  },
  "us_posted": {
-  "us:35592d1fead8": {
-   "at": 1798278035.1431165,
-   "toks": [
-    "english",
-    "irl",
-    "korea",
-    "south",
-    "stream",
-    "subtitle"
-   ],
-   "score": 8.38
-  },
   "us:4343d644ee40": {
    "at": 1798281348.5057538,
    "toks": [
