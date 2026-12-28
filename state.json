@@ -137,7 +137,6 @@
   "576e97bd75bb": 2,
   "ab7cbea5d3ee": 2,
   "afa66f732e72": 2,
-  "67ddc57b0f1e": 2,
   "2a834c769983": 3,
   "02a954c16ec7": 3,
   "868e0aaf2061": 2,
@@ -16072,6 +16071,40 @@
     "मच",
     "मह",
     "हर"
+   ],
+   "score": 5.62
+  },
+  "vt:aec81bb56fe7": {
+   "at": 1798501471.056547,
+   "toks": [
+    "amato",
+    "américa",
+    "ana",
+    "die",
+    "ex",
+    "gabriela",
+    "julián",
+    "quiñone",
+    "striker",
+    "wife"
+   ],
+   "score": 5.73
+  },
+  "vt:4bc7d972de1c": {
+   "at": 1798501471.056547,
+   "toks": [
+    "combat",
+    "compensation",
+    "injurie",
+    "law",
+    "medically",
+    "related",
+    "retired",
+    "retirement",
+    "sign",
+    "trump",
+    "upping",
+    "veteran"
    ],
    "score": 5.62
   }
