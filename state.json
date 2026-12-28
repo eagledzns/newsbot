@@ -90,6 +90,7 @@
   "5e23c9b61d55": 3,
   "04c58b256792": 2,
   "58c27bc63add": 2,
+  "54ab830abb49": 2,
   "2a834c769983": 2,
   "67ddc57b0f1e": 2,
   "385fce247241": 2,
@@ -97,53 +98,9 @@
   "df296128d50a": 2,
   "3bcb17547db5": 2,
   "0375ea18da8b": 2,
-  "359849be3295": 2,
   "82982c209cd6": 2
  },
  "posted": {
-  "2438f1c339d2": {
-   "at": 1798274735.1092582,
-   "toks": [
-    "কাশ্মীর",
-    "ছেলে",
-    "জম্মু",
-    "তুষারধস",
-    "নিখোঁজ",
-    "নিহত",
-    "মা",
-    "শিশু"
-   ],
-   "score": 5.72
-  },
-  "vt:a753537ccb19": {
-   "at": 1798274735.1092582,
-   "toks": [
-    "ekattortv",
-    "mirzaabba",
-    "short",
-    "আবদু",
-    "আব্বাস",
-    "জানাজায়",
-    "মির্জা",
-    "রব"
-   ],
-   "score": 6.05
-  },
-  "vt:67445bc3d23a": {
-   "at": 1798274735.1092582,
-   "toks": [
-    "annesi",
-    "baysal",
-    "baysal'ın",
-    "canan",
-    "deniz",
-    "hayatını",
-    "kaybetti",
-    "oyuncu",
-    "ve"
-   ],
-   "score": 5.62
-  },
   "vt:6f5e4f41f2d2": {
    "at": 1798275034.8501015,
    "toks": [
@@ -14888,6 +14845,76 @@
     "which"
    ],
    "score": 6.32
+  },
+  "d577ee101ff0": {
+   "at": 1798447707.466063,
+   "toks": [
+    "'illegal'",
+    "andy",
+    "burnham",
+    "condemn",
+    "cuba",
+    "donald",
+    "labour",
+    "left",
+    "mp",
+    "strike",
+    "trump",
+    "urge",
+    "wing"
+   ],
+   "score": 6.06
+  },
+  "66738d65184d": {
+   "at": 1798447707.466063,
+   "toks": [
+    "ambassador",
+    "completely",
+    "condemn",
+    "criminal",
+    "cuba",
+    "illegal",
+    "spain",
+    "strike",
+    "us"
+   ],
+   "score": 5.53
+  },
+  "vt:ef25a99d4894": {
+   "at": 1798447707.466063,
+   "toks": [
+    "activist",
+    "awami",
+    "dead",
+    "dispersal",
+    "hasina",
+    "hurt",
+    "league",
+    "return",
+    "sheikh",
+    "violent"
+   ],
+   "score": 6.44
+  },
+  "vt:8b5ed3cbeeea": {
+   "at": 1798447707.466063,
+   "toks": [
+    "africa",
+    "ahead",
+    "bedingham",
+    "championship",
+    "david",
+    "england",
+    "fight",
+    "icc",
+    "lower",
+    "move",
+    "order",
+    "south",
+    "test",
+    "world"
+   ],
+   "score": 6.41
   }
  },
  "wiki": {
