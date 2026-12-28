@@ -130,55 +130,23 @@
   "2e2ea952bb40": 7,
   "cf2aa59c0921": 5,
   "3a50232d9d7b": 3,
-  "089c2345b740": 2,
   "af784b9b7c7d": 2,
   "345b06c2421b": 2,
+  "089c2345b740": 2,
   "a2c3233f6eaa": 2,
-  "ab7cbea5d3ee": 2,
+  "0375ea18da8b": 2,
   "5dca04ab0241": 2,
+  "ab7cbea5d3ee": 2,
   "afa66f732e72": 2,
-  "67ddc57b0f1e": 2,
   "3bfd97963372": 3,
+  "67ddc57b0f1e": 2,
   "2a834c769983": 3,
   "02a954c16ec7": 3,
   "97eb624baf27": 2,
   "868e0aaf2061": 2,
-  "8f47ff12edc8": 2,
-  "0375ea18da8b": 2
+  "8f47ff12edc8": 2
  },
  "posted": {
-  "vt:505f4eb465d7": {
-   "at": 1798322538.7158418,
-   "toks": [
-    "ekattortv",
-    "narshingdi",
-    "recycling",
-    "অকটেন",
-    "গ্যাস",
-    "জৈব",
-    "তৈরি",
-    "বর্জ্য",
-    "সা"
-   ],
-   "score": 6.04
-  },
-  "vt:f78fcbe27fa8": {
-   "at": 1798322538.7158418,
-   "toks": [
-    "إعدام",
-    "إلى",
-    "الرأي",
-    "العام",
-    "العرب",
-    "جنات",
-    "حين",
-    "رقمية",
-    "فرقة",
-    "محمد",
-    "يتحو"
-   ],
-   "score": 5.62
-  },
   "vt:13d462033389": {
    "at": 1798322837.607448,
    "toks": [
@@ -15980,6 +15948,25 @@
     "যত"
    ],
    "score": 6.04
+  },
+  "vt:6831bcce9bae": {
+   "at": 1798495470.6481934,
+   "toks": [
+    "al",
+    "condolencia",
+    "de",
+    "delantero",
+    "esposa",
+    "fallece",
+    "julian",
+    "julián",
+    "la",
+    "manda",
+    "mexicano",
+    "qadisiya",
+    "quiñone"
+   ],
+   "score": 6.41
   }
  },
  "wiki": {
@@ -17832,6 +17819,25 @@
     "us"
    ],
    "score": 6.64
+  },
+  "us:6831bcce9bae": {
+   "at": 1798495470.6481934,
+   "toks": [
+    "al",
+    "condolencia",
+    "de",
+    "delantero",
+    "esposa",
+    "fallece",
+    "julian",
+    "julián",
+    "la",
+    "manda",
+    "mexicano",
+    "qadisiya",
+    "quiñone"
+   ],
+   "score": 6.03
   }
  }
 }
