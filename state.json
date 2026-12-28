@@ -79,13 +79,13 @@
   "5e23c9b61d55": 3,
   "04c58b256792": 2,
   "58c27bc63add": 2,
+  "83567cda29bd": 2,
   "8b700307913f": 2,
   "67ddc57b0f1e": 2,
   "2a834c769983": 2,
   "e235c75739f9": 2,
   "64e4f6298dd8": 3,
   "385fce247241": 2,
-  "83567cda29bd": 2,
   "0375ea18da8b": 2,
   "359849be3295": 2,
   "741f669dbaf4": 2,
@@ -93,59 +93,6 @@
   "82982c209cd6": 2
  },
  "posted": {
-  "19822fe0c6dc": {
-   "at": 1798272335.667421,
-   "toks": [
-    "bbcnew",
-    "between",
-    "cuba",
-    "escalating",
-    "high",
-    "now",
-    "right",
-    "tension",
-    "us",
-    "why"
-   ],
-   "score": 6.7
-  },
-  "vt:f8f321cf624a": {
-   "at": 1798272335.667421,
-   "toks": [
-    "bright",
-    "christma",
-    "danny",
-    "dyer",
-    "eastender",
-    "first",
-    "kellie",
-    "look",
-    "return",
-    "reveal",
-    "two",
-    "walford",
-    "week"
-   ],
-   "score": 6.59
-  },
-  "vt:7cd41ed5ea2f": {
-   "at": 1798272335.667421,
-   "toks": [
-    "awami",
-    "bhanga",
-    "blockade",
-    "ekattor",
-    "league",
-    "tv",
-    "অবস্থান",
-    "জেলা",
-    "বন্ধ",
-    "ভাঙ্গায়",
-    "যোগাযোগ",
-    "লীগ"
-   ],
-   "score": 6.06
-  },
   "vt:2dd0692ccbad": {
    "at": 1798272635.0013006,
    "toks": [
@@ -14906,6 +14853,38 @@
     "হাসিনা"
    ],
    "score": 6.71
+  },
+  "vt:49d1bb177230": {
+   "at": 1798445306.6296659,
+   "toks": [
+    "benapole",
+    "independent",
+    "tv",
+    "আইনশৃঙ্খলা",
+    "নিয়ন্ত্রণ",
+    "পরিস্থিতি",
+    "বেনাপোল",
+    "মোতায়েন",
+    "সেনা"
+   ],
+   "score": 6.4
+  },
+  "vt:0f48dab1ddfa": {
+   "at": 1798445306.6296659,
+   "toks": [
+    "agency",
+    "ban",
+    "bbc",
+    "continue",
+    "environment",
+    "hosepipe",
+    "into",
+    "may",
+    "new",
+    "summer",
+    "warn"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
