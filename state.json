@@ -84,51 +84,37 @@
    "title": "India Imposes Countervailing Five-Year Duty on Bangladeshi Jute",
    "desc": "India imposes a five-year countervailing duty of up to $140.04 per tonne on Bangladeshi jute products, adding to existing anti-dumping charges.",
    "ts": 1798452605
+  },
+  "https://www.nutshelltoday.com/article/ousted-leader-return-thaksin-hasina-history": {
+   "title": "When an ousted leader wants to return",
+   "desc": "An opinion piece examining what Thaksin’s return may reveal about the prospects of an ousted leader like Hasina returning to power.",
+   "ts": 1798442699
+  },
+  "https://www.nutshelltoday.com/article/intersectional-climate-vulnerability-bangladesh": {
+   "title": "The Problem With How We Talk About Women And Climate Change",
+   "desc": "Bangladesh’s climate discourse must look beyond women’s vulnerability to include transgender, Indigenous, Dalit and other marginalised communities.",
+   "ts": 1798443128
   }
  },
  "coverage": {
   "2e2ea952bb40": 6,
   "1989cc5a1fab": 3,
-  "54ab830abb49": 3,
   "a316a16053b6": 2,
+  "5a54a65fe882": 2,
   "af784b9b7c7d": 2,
   "67ddc57b0f1e": 2,
+  "54ab830abb49": 2,
   "c959db8fd2b8": 2,
   "5964d5336bfd": 2,
   "cbeb7b254ad8": 2,
   "5e23c9b61d55": 3,
   "7916432d4c07": 2,
   "2a834c769983": 2,
-  "e235c75739f9": 3,
+  "e235c75739f9": 2,
   "0375ea18da8b": 2,
   "df296128d50a": 2
  },
  "posted": {
-  "74be4bf47888": {
-   "at": 1798280148.1994524,
-   "toks": [
-    "channel",
-    "dbc",
-    "new",
-    "আইনমন্ত্রী",
-    "কিংবা",
-    "কেট",
-    "খু",
-    "গাছ",
-    "গোপালগঞ্জ",
-    "ঘটানো",
-    "নাশকতা",
-    "পতন",
-    "পরিবর্তন",
-    "মানুষ",
-    "যাব",
-    "রাস্তা",
-    "সরকা",
-    "সরকার",
-    "হত্যা"
-   ],
-   "score": 5.62
-  },
   "4fd2f2daecd5": {
    "at": 1798280447.5665698,
    "toks": [
@@ -15135,6 +15121,39 @@
     "winner"
    ],
    "score": 6.03
+  },
+  "vt:509d2216087f": {
+   "at": 1798453107.550055,
+   "toks": [
+    "'nokta",
+    "atış'",
+    "duyurdu",
+    "düzenlendiğini",
+    "haber",
+    "küba'ya",
+    "saldırı",
+    "trump"
+   ],
+   "score": 6.59
+  },
+  "vt:0b49ad65d121": {
+   "at": 1798453107.550055,
+   "toks": [
+    "awami",
+    "ekattor",
+    "hasina",
+    "leage",
+    "sheikh",
+    "tv",
+    "দেশ",
+    "নাটক",
+    "পলাতক",
+    "ফেরা",
+    "শেখ",
+    "সমাপ্তি",
+    "হাসিনা"
+   ],
+   "score": 6.16
   }
  },
  "wiki": {
