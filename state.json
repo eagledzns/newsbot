@@ -133,6 +133,7 @@
   "089c2345b740": 2,
   "af784b9b7c7d": 2,
   "345b06c2421b": 2,
+  "a2c3233f6eaa": 2,
   "ab7cbea5d3ee": 2,
   "5dca04ab0241": 2,
   "afa66f732e72": 2,
@@ -17814,6 +17815,19 @@
     "rule"
    ],
    "score": 6.03
+  },
+  "us:8ed0a3f6a6eb": {
+   "at": 1798494570.5105813,
+   "toks": [
+    "cuba",
+    "lago",
+    "mar",
+    "official",
+    "top",
+    "trump",
+    "us"
+   ],
+   "score": 6.64
   }
  }
 }
