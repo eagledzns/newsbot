@@ -134,6 +134,7 @@
   "af784b9b7c7d": 2,
   "345b06c2421b": 2,
   "089c2345b740": 2,
+  "0375ea18da8b": 2,
   "5dca04ab0241": 2,
   "576e97bd75bb": 2,
   "ab7cbea5d3ee": 2,
@@ -143,8 +144,7 @@
   "02a954c16ec7": 3,
   "97eb624baf27": 2,
   "868e0aaf2061": 2,
-  "8f47ff12edc8": 2,
-  "0375ea18da8b": 2
+  "8f47ff12edc8": 2
  },
  "posted": {
   "vt:aba8981629b9": {
@@ -15943,6 +15943,43 @@
     "stewart",
     "wedding",
     "why"
+   ],
+   "score": 5.62
+  },
+  "vt:888ebca9f091": {
+   "at": 1798497270.78715,
+   "toks": [
+    "dbc",
+    "new",
+    "আল",
+    "আসব",
+    "ছিল",
+    "দেখাব",
+    "পরিকল্পনা",
+    "বর্ডার",
+    "বিশ্ব",
+    "মামুন",
+    "মিডিয়া",
+    "রাসেল",
+    "হাসিনা"
+   ],
+   "score": 6.04
+  },
+  "vt:7f98663507dc": {
+   "at": 1798497270.78715,
+   "toks": [
+    "administration",
+    "ask",
+    "court",
+    "dispute",
+    "funding",
+    "homelessnes",
+    "intervene",
+    "overhaul",
+    "program",
+    "scotu",
+    "supreme",
+    "trump"
    ],
    "score": 5.62
   }
