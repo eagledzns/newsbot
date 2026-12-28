@@ -59,6 +59,11 @@
    "title": "Iran Wants to Deepen Ties With Bangladesh After US–Israel Condemnation",
    "desc": "Iran seeks stronger economic, cultural and scientific ties with Bangladesh after Dhaka condemned US and Israeli strikes, Iranian media reports.",
    "ts": 1798441780
+  },
+  "https://www.nutshelltoday.com/article/bangladesh-clashes-hasina-attempted-return": {
+   "title": "What happened in Bangladesh on the eve and morning of Hasina’s attempted return?",
+   "desc": "Bangladesh clashes killed eight and injured 54 as Sheikh Hasina’s attempted return failed; India issued a security advisory for citizens.",
+   "ts": 1798445919
   }
  },
  "coverage": {
@@ -66,6 +71,7 @@
   "491601fc63c3": 2,
   "d675413e9fb9": 2,
   "3c7dfd5a48ca": 2,
+  "af784b9b7c7d": 2,
   "9fdfa05281fd": 3,
   "4cfddbbb02be": 2,
   "67ddc57b0f1e": 3,
@@ -89,44 +95,9 @@
   "83567cda29bd": 2,
   "0375ea18da8b": 2,
   "359849be3295": 2,
-  "2462fb84a19e": 2,
   "82982c209cd6": 2
  },
  "posted": {
-  "vt:13c5da35fae8": {
-   "at": 1798273235.1506968,
-   "toks": [
-    "bgb",
-    "border",
-    "security",
-    "জোরদা",
-    "টহল",
-    "দেশ",
-    "নিরাপত্তা",
-    "বাড়ানো",
-    "বিজিবি",
-    "সব",
-    "সীমান্",
-    "হয়েছ"
-   ],
-   "score": 6.09
-  },
-  "vt:9d8d3bb6183a": {
-   "at": 1798273235.1506968,
-   "toks": [
-    "africa",
-    "england",
-    "icc",
-    "joe",
-    "ollie",
-    "ranking",
-    "robinson",
-    "root",
-    "south",
-    "top"
-   ],
-   "score": 6.04
-  },
   "vt:8b5ed3cbeeea": {
    "at": 1798273535.3284168,
    "toks": [
@@ -14866,6 +14837,38 @@
     "হাসিনা"
    ],
    "score": 6.16
+  },
+  "vt:163f9075c5a5": {
+   "at": 1798446207.3931487,
+   "toks": [
+    "channel",
+    "hasina",
+    "sheikh",
+    "আম",
+    "উদ্দিন",
+    "চাই",
+    "জীবিত",
+    "দেখ",
+    "বাংলাদেশ",
+    "সেকেন্ড",
+    "সেলিম",
+    "হাসিনা"
+   ],
+   "score": 6.32
+  },
+  "vt:7b2930c320cc": {
+   "at": 1798446207.3931487,
+   "toks": [
+    "channel",
+    "অভিযান",
+    "আইনশৃঙ্খলা",
+    "চেকপোস্ট",
+    "জোরদা",
+    "টহল",
+    "বিশেষ",
+    "রক্ষা"
+   ],
+   "score": 6.31
   }
  },
  "wiki": {
