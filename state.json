@@ -67,10 +67,11 @@
   }
  },
  "coverage": {
-  "b75b96447546": 6,
+  "1989cc5a1fab": 4,
+  "2e2ea952bb40": 4,
   "491601fc63c3": 2,
-  "d675413e9fb9": 2,
   "3c7dfd5a48ca": 2,
+  "d675413e9fb9": 2,
   "af784b9b7c7d": 2,
   "9fdfa05281fd": 3,
   "4cfddbbb02be": 2,
@@ -98,38 +99,6 @@
   "82982c209cd6": 2
  },
  "posted": {
-  "vt:8b5ed3cbeeea": {
-   "at": 1798273535.3284168,
-   "toks": [
-    "bedingham",
-    "chair",
-    "david",
-    "de",
-    "game",
-    "go",
-    "merry",
-    "musical",
-    "round",
-    "selection",
-    "zorzi"
-   ],
-   "score": 6.04
-  },
-  "vt:d2cdd923f880": {
-   "at": 1798273535.3284168,
-   "toks": [
-    "arm",
-    "bust",
-    "forest",
-    "fraud",
-    "illegal",
-    "passport",
-    "police",
-    "unit",
-    "uttarakhand"
-   ],
-   "score": 5.73
-  },
   "vt:f175e09ccd29": {
    "at": 1798273834.9514878,
    "toks": [
@@ -14869,6 +14838,64 @@
     "রক্ষা"
    ],
    "score": 6.31
+  },
+  "ba1ccfd8f6a4": {
+   "at": 1798446506.9877636,
+   "toks": [
+    "'precision",
+    "america",
+    "announce",
+    "attack",
+    "cuba",
+    "fighter",
+    "ha",
+    "havana",
+    "jet",
+    "launched",
+    "live",
+    "strike'",
+    "trump",
+    "update",
+    "us"
+   ],
+   "score": 7.9
+  },
+  "vt:cd62f7e90bfa": {
+   "at": 1798446506.9877636,
+   "toks": [
+    "jamuna",
+    "minister",
+    "state",
+    "tv",
+    "খেলায়",
+    "নতুন",
+    "নিমজ্জিত",
+    "প্রতিমন্ত্রী",
+    "রক্ত",
+    "সড়ক",
+    "হাসিনা",
+    "হোলি",
+    "হয়েছেন"
+   ],
+   "score": 6.22
+  },
+  "vt:4e11ff0ef7b6": {
+   "at": 1798446506.9877636,
+   "toks": [
+    "border",
+    "ekattor",
+    "hasina",
+    "sheikh",
+    "tv",
+    "ছেড়েছেন",
+    "ধাওয়া",
+    "মুখ",
+    "শেখ",
+    "সাজাপ্রাপ্ত",
+    "সীমান্ত",
+    "হাসিনা"
+   ],
+   "score": 6.15
   }
  },
  "wiki": {
