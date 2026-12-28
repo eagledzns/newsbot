@@ -57,20 +57,21 @@
   }
  },
  "coverage": {
-  "491601fc63c3": 3,
+  "491601fc63c3": 2,
+  "909edd627267": 3,
   "fd84a8fcded7": 3,
   "76b9964f8a44": 4,
-  "e8a769f5c0b1": 2,
+  "09d5562183c8": 2,
   "afaa9c3e4009": 2,
   "67ddc57b0f1e": 2,
   "a95627dfbf6b": 2,
   "a8a5dc336a2b": 2,
   "385fce247241": 2,
   "0375ea18da8b": 3,
+  "df296128d50a": 2,
   "83567cda29bd": 2,
   "5e23c9b61d55": 2,
   "359849be3295": 2,
-  "64e4f6298dd8": 3,
   "741f669dbaf4": 2,
   "2462fb84a19e": 2,
   "c9929aa75178": 2,
@@ -14414,6 +14415,43 @@
     "why"
    ],
    "score": 6.03
+  },
+  "vt:388bf4402632": {
+   "at": 1798434208.0638676,
+   "toks": [
+    "t20i",
+    "अय",
+    "आख",
+    "इत",
+    "ईयर",
+    "एक",
+    "डर",
+    "तन",
+    "बन",
+    "यर",
+    "यस",
+    "रच",
+    "रत",
+    "वर",
+    "सबस"
+   ],
+   "score": 7.13
+  },
+  "vt:e778fdd3b7a9": {
+   "at": 1798434208.0638676,
+   "toks": [
+    "3rd",
+    "carted",
+    "cowboy",
+    "defender",
+    "jag",
+    "nfl",
+    "off",
+    "round",
+    "standing",
+    "vs"
+   ],
+   "score": 6.59
   }
  },
  "wiki": {
@@ -16027,6 +16065,59 @@
     "yaxel"
    ],
    "score": 6.6
+  },
+  "us:7e96b883921a": {
+   "at": 1798434208.0638676,
+   "toks": [
+    "cowboy",
+    "dak",
+    "finish",
+    "got",
+    "gotta",
+    "have",
+    "it",
+    "jaguar",
+    "one",
+    "play",
+    "vs",
+    "week",
+    "what",
+    "wild",
+    "ya"
+   ],
+   "score": 7.39
+  },
+  "us:e778fdd3b7a9": {
+   "at": 1798434208.0638676,
+   "toks": [
+    "3rd",
+    "carted",
+    "cowboy",
+    "defender",
+    "jag",
+    "nfl",
+    "off",
+    "round",
+    "standing",
+    "vs"
+   ],
+   "score": 6.59
+  },
+  "us:be80746b9167": {
+   "at": 1798434208.0638676,
+   "toks": [
+    "agent",
+    "biggest",
+    "bust",
+    "called",
+    "dobbin",
+    "eagle",
+    "ex",
+    "free",
+    "nfl",
+    "starter"
+   ],
+   "score": 6.03
   }
  }
 }
