@@ -133,6 +133,7 @@
   "089c2345b740": 2,
   "af784b9b7c7d": 2,
   "345b06c2421b": 2,
+  "ab7cbea5d3ee": 2,
   "5dca04ab0241": 2,
   "afa66f732e72": 2,
   "67ddc57b0f1e": 2,
@@ -145,21 +146,6 @@
   "0375ea18da8b": 2
  },
  "posted": {
-  "vt:4c453bd9c1a0": {
-   "at": 1798321037.815536,
-   "toks": [
-    "anytime",
-    "christma",
-    "friday",
-    "gesicki",
-    "mike",
-    "nfl",
-    "pick",
-    "prop",
-    "touchdown"
-   ],
-   "score": 6.32
-  },
   "vt:055326928ca4": {
    "at": 1798322237.927583,
    "toks": [
@@ -15954,21 +15940,6 @@
   ]
  },
  "us_posted": {
-  "us:4c453bd9c1a0": {
-   "at": 1798321037.815536,
-   "toks": [
-    "anytime",
-    "christma",
-    "friday",
-    "gesicki",
-    "mike",
-    "nfl",
-    "pick",
-    "prop",
-    "touchdown"
-   ],
-   "score": 6.32
-  },
   "us:055326928ca4": {
    "at": 1798322237.927583,
    "toks": [
