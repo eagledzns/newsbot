@@ -59,17 +59,18 @@
  "coverage": {
   "fd84a8fcded7": 3,
   "909edd627267": 3,
-  "491601fc63c3": 2,
   "76b9964f8a44": 4,
   "72cccafbc9c5": 2,
-  "67ddc57b0f1e": 2,
   "273ee76c282f": 2,
+  "67ddc57b0f1e": 2,
   "1cb8146cb1ab": 2,
   "09d5562183c8": 2,
   "c9929aa75178": 3,
   "83567cda29bd": 2,
   "afaa9c3e4009": 2,
+  "149c4e1931bf": 2,
   "a8a5dc336a2b": 2,
+  "a9b4830b685a": 2,
   "385fce247241": 2,
   "0375ea18da8b": 3,
   "5e23c9b61d55": 2,
@@ -83,48 +84,6 @@
   "82982c209cd6": 2
  },
  "posted": {
-  "vt:4a3f3dc1d01a": {
-   "at": 1798265735.557251,
-   "toks": [
-    "'gerçekten",
-    "'sabır'",
-    "ailemde",
-    "benim",
-    "bir",
-    "de",
-    "emekli",
-    "emekliler",
-    "emeklilere",
-    "konjonktür",
-    "maaşı",
-    "teşekkürü",
-    "var'",
-    "zor",
-    "şimşek'ten"
-   ],
-   "score": 6.59
-  },
-  "vt:ee1f11803029": {
-   "at": 1798265735.557251,
-   "toks": [
-    "'जय",
-    "अभ",
-    "अल",
-    "आर",
-    "एन",
-    "ऐश",
-    "कम",
-    "कर'",
-    "चन",
-    "जय",
-    "पर",
-    "बच",
-    "वर",
-    "शन",
-    "सलव"
-   ],
-   "score": 5.62
-  },
   "vt:46b7c2420bf7": {
    "at": 1798266035.2816548,
    "toks": [
@@ -14664,6 +14623,34 @@
     "sheikh"
    ],
    "score": 6.08
+  },
+  "vt:a2d73a6caa19": {
+   "at": 1798438707.485049,
+   "toks": [
+    "arrive",
+    "bangladesh",
+    "border",
+    "exile",
+    "hasina",
+    "moment",
+    "petrapole",
+    "return",
+    "sheikh",
+    "year"
+   ],
+   "score": 6.12
+  },
+  "vt:1ea297185055": {
+   "at": 1798438707.485049,
+   "toks": [
+    "altında",
+    "en",
+    "gümüş",
+    "kötü",
+    "tablosu",
+    "yılın"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
