@@ -69,6 +69,11 @@
    "title": "BGB to Become BDR Again After 15 Years",
    "desc": "Bangladesh plans to restore the border guard force’s former name, Bangladesh Rifles (BDR), and introduce a new uniform after 15 years.",
    "ts": 1798447134
+  },
+  "https://www.nutshelltoday.com/article/trump-cuba-strike-havana-port-retaliation-warning": {
+   "title": "Trump Strikes Cuba, Warns Against Retaliation",
+   "desc": "Trump says the US struck a military site in Havana and warns Cuba of a larger attack if it retaliates, with no independent damage evidence released.",
+   "ts": 1798447923
   }
  },
  "coverage": {
@@ -77,13 +82,12 @@
   "491601fc63c3": 2,
   "3c7dfd5a48ca": 2,
   "d675413e9fb9": 2,
+  "0b381962f6e3": 2,
   "9fdfa05281fd": 3,
   "af784b9b7c7d": 2,
   "4cfddbbb02be": 2,
   "cbeb7b254ad8": 2,
-  "afaa9c3e4009": 2,
   "273ee76c282f": 2,
-  "99bcb031cf62": 2,
   "f5f6fb7cc2ad": 2,
   "5448616aae47": 2,
   "7916432d4c07": 2,
@@ -93,50 +97,13 @@
   "54ab830abb49": 2,
   "2a834c769983": 2,
   "67ddc57b0f1e": 2,
-  "385fce247241": 2,
   "e235c75739f9": 2,
+  "385fce247241": 2,
   "df296128d50a": 2,
-  "3bcb17547db5": 2,
   "0375ea18da8b": 2,
   "82982c209cd6": 2
  },
  "posted": {
-  "vt:6f5e4f41f2d2": {
-   "at": 1798275034.8501015,
-   "toks": [
-    "december",
-    "jamuna",
-    "pm",
-    "tv",
-    "কার্যক্রম",
-    "দুপুর",
-    "নিষিদ্ধ",
-    "বাংলাদেশ",
-    "ভাঙ্গায়",
-    "লীগ",
-    "সহিংসতা"
-   ],
-   "score": 6.7
-  },
-  "vt:ad9e9ac2ed38": {
-   "at": 1798275034.8501015,
-   "toks": [
-    "'gaddar'",
-    "'naraaz'",
-    "act",
-    "akhilesh",
-    "amid",
-    "balancing",
-    "election",
-    "gandhi",
-    "live",
-    "rahul",
-    "row",
-    "up",
-    "yadav"
-   ],
-   "score": 6.14
-  },
   "vt:43dd0d1945ae": {
    "at": 1798275335.3835022,
    "toks": [
@@ -14915,6 +14882,62 @@
     "world"
    ],
    "score": 6.41
+  },
+  "5a54a65fe882": {
+   "at": 1798448007.2830062,
+   "toks": [
+    "amid",
+    "citizen",
+    "cuba",
+    "island",
+    "it",
+    "precaution",
+    "russia",
+    "strike",
+    "take",
+    "urge",
+    "us"
+   ],
+   "score": 5.54
+  },
+  "vt:0a8aeda75529": {
+   "at": 1798448007.2830062,
+   "toks": [
+    "bnp",
+    "hasina",
+    "jamuna",
+    "khulna",
+    "tv",
+    "আসুক",
+    "কার্যক",
+    "দেশ",
+    "ফাঁসি",
+    "ফির",
+    "বকুল",
+    "শান্তি",
+    "হাসিনা",
+    "হুইপ",
+    "হোক"
+   ],
+   "score": 6.45
+  },
+  "vt:76ba8303e0ae": {
+   "at": 1798448007.2830062,
+   "toks": [
+    "jamunatv",
+    "new",
+    "আড়াই",
+    "করেছেন",
+    "দেখিয়",
+    "নতুন",
+    "নাটক",
+    "বছ",
+    "মুখ",
+    "শুরু",
+    "শেখ",
+    "হাসিনা"
+   ],
+   "score": 6.2
   }
  },
  "wiki": {
