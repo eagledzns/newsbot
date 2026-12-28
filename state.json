@@ -127,30 +127,30 @@
   }
  },
  "coverage": {
-  "6c33242840b6": 8,
   "2e2ea952bb40": 11,
+  "6c33242840b6": 8,
   "63fb8e0a5cd7": 9,
   "cf2aa59c0921": 5,
-  "1d3591dc098a": 2,
   "3a50232d9d7b": 5,
+  "1d3591dc098a": 2,
   "488caaf91759": 2,
   "6ccf8a178756": 6,
   "345b06c2421b": 2,
   "dce288a8ec09": 3,
-  "3f3f20a5ee8b": 3,
   "34b537d3250a": 7,
   "fdffc2878b3b": 2,
-  "decea10a8c5d": 2,
   "ffb4295c254f": 2,
+  "decea10a8c5d": 2,
   "22d87f8cc535": 2,
   "2847a7c1129a": 2,
   "68ccbf54e36d": 2,
   "4ced167ece4c": 3,
   "17725ab79e14": 4,
   "b1e046dcadeb": 4,
+  "3f3f20a5ee8b": 3,
   "e819b8b80995": 2,
-  "fbfc47871a58": 4,
   "50764d07cc5e": 5,
+  "7f012eaee4ed": 2,
   "226a6243ce7e": 4,
   "1af80c5beffc": 4,
   "e235c75739f9": 4,
@@ -168,11 +168,11 @@
   "de96bb912fd2": 3,
   "1d890d926815": 2,
   "2a834c769983": 3,
+  "6fcac99ea66a": 3,
   "02a954c16ec7": 3,
   "97eb624baf27": 2,
   "70eca2214f39": 2,
   "f4ef5ed5ff3f": 2,
-  "fe427f2e3481": 2,
   "ee59a9b630c1": 2,
   "ddc05272eef3": 2,
   "8082271ccdfe": 2,
@@ -180,13 +180,13 @@
   "7b7c642b9fff": 2,
   "27295b6b2162": 2,
   "bcd0c1bcae8c": 2,
+  "9534d40ed8cd": 3,
   "630d3790682a": 3,
   "06b8d542995d": 2,
-  "1fe841981820": 2,
   "65d65dbd1215": 2,
+  "39ca216dad45": 2,
   "78f26a0f540b": 2,
   "e7a29181c0b3": 2,
-  "39ca216dad45": 2,
   "276cc02ffa81": 2,
   "b7a0c8b4969f": 3,
   "72aae0bedfb1": 2,
@@ -196,16 +196,16 @@
   "824dd4c8d772": 4,
   "44ebdf06f840": 2,
   "471a2414f028": 2,
+  "6f624f37b1c0": 2,
   "2589a14902f7": 2,
-  "5e23c9b61d55": 3,
-  "0be1eec6a694": 2,
   "a1c888f4afeb": 2,
-  "9534d40ed8cd": 2,
+  "0be1eec6a694": 2,
   "30f456dc109a": 2,
   "0a5cb9593a5b": 2,
-  "ae1fdcaa4d66": 2,
+  "5e23c9b61d55": 3,
   "58cd7153fcd8": 2,
   "c1217560ee40": 2,
+  "ae1fdcaa4d66": 2,
   "df2375773dce": 2,
   "cee02e3d495e": 2,
   "7961a2f3d489": 2,
@@ -225,51 +225,14 @@
   "1425fe65f387": 3,
   "c72804bf9fe0": 3,
   "03ecd26618cd": 2,
-  "a3185637c03f": 2,
   "13a5784270dd": 2,
+  "a3185637c03f": 2,
   "24c43c2d8bbe": 2,
   "ec3d22409d84": 2,
   "5035660baf4c": 2,
   "7354475659a6": 2
  },
  "posted": {
-  "vt:436335dd325d": {
-   "at": 1798316760.1935108,
-   "toks": [
-    "bengal",
-    "daily",
-    "debriefing",
-    "injury",
-    "lion",
-    "los",
-    "norseman",
-    "postgame",
-    "report",
-    "roundtable",
-    "viking",
-    "week"
-   ],
-   "score": 6.32
-  },
-  "vt:722249d1900f": {
-   "at": 1798316760.1935108,
-   "toks": [
-    "arm",
-    "call",
-    "life",
-    "midwife",
-    "old",
-    "plenty",
-    "prequel",
-    "prove",
-    "show",
-    "sister",
-    "there",
-    "wartime",
-    "yet"
-   ],
-   "score": 5.62
-  },
   "vt:c9e89ca1cc0e": {
    "at": 1798317059.5613334,
    "toks": [
@@ -16095,24 +16058,6 @@
   ]
  },
  "us_posted": {
-  "us:436335dd325d": {
-   "at": 1798316760.1935108,
-   "toks": [
-    "bengal",
-    "daily",
-    "debriefing",
-    "injury",
-    "lion",
-    "los",
-    "norseman",
-    "postgame",
-    "report",
-    "roundtable",
-    "viking",
-    "week"
-   ],
-   "score": 6.32
-  },
   "us:0b97b92c6151": {
    "at": 1798318338.7009554,
    "toks": [
@@ -17958,6 +17903,21 @@
     "waltz"
    ],
    "score": 7.2
+  },
+  "us:dab8832eb457": {
+   "at": 1798489743.135323,
+   "toks": [
+    "demar",
+    "derozan",
+    "discussing",
+    "future",
+    "not",
+    "nugget",
+    "released",
+    "reportedly",
+    "side"
+   ],
+   "score": 7.18
   }
  }
 }
