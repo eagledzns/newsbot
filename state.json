@@ -86,10 +86,9 @@
   "1989cc5a1fab": 3,
   "3c7dfd5a48ca": 2,
   "af784b9b7c7d": 2,
-  "491601fc63c3": 2,
   "a316a16053b6": 2,
-  "54ab830abb49": 3,
   "67ddc57b0f1e": 2,
+  "54ab830abb49": 3,
   "ef33724d83fb": 2,
   "c959db8fd2b8": 2,
   "5964d5336bfd": 2,
@@ -103,41 +102,6 @@
   "df296128d50a": 2
  },
  "posted": {
-  "vt:eb9d298d666e": {
-   "at": 1798278948.4673226,
-   "toks": [
-    "'tea'",
-    "chai",
-    "congres",
-    "editor",
-    "election",
-    "inside",
-    "live",
-    "ndtv",
-    "seat",
-    "sharing",
-    "sp",
-    "stop",
-    "talk",
-    "up"
-   ],
-   "score": 6.32
-  },
-  "vt:d5df59fa6994": {
-   "at": 1798278948.4673226,
-   "toks": [
-    "bgb",
-    "ekattor",
-    "faridpur",
-    "tv",
-    "ফরিদপুর",
-    "বিজিবি",
-    "ভাঙ্গায়",
-    "লক্ষ্য",
-    "হা'ম'লা"
-   ],
-   "score": 6.1
-  },
   "vt:2e89526b73d3": {
    "at": 1798279248.6703336,
    "toks": [
@@ -15051,6 +15015,37 @@
     "সম্পত্তি"
    ],
    "score": 6.04
+  },
+  "vt:1725c3611ad8": {
+   "at": 1798451907.3802536,
+   "toks": [
+    "arrive",
+    "bangladesh",
+    "border",
+    "crossing",
+    "hasina",
+    "india",
+    "ousted",
+    "pm"
+   ],
+   "score": 6.33
+  },
+  "vt:456734bc7065": {
+   "at": 1798451907.3802536,
+   "toks": [
+    "asif",
+    "ekattor",
+    "hasina",
+    "mahmud",
+    "tv",
+    "আসিফ",
+    "কথা",
+    "ফিরলেন",
+    "মাহমু",
+    "মিল",
+    "হাসিনা"
+   ],
+   "score": 6.1
   }
  },
  "wiki": {
