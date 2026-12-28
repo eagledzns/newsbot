@@ -136,6 +136,7 @@
   "089c2345b740": 2,
   "0375ea18da8b": 2,
   "5dca04ab0241": 2,
+  "576e97bd75bb": 2,
   "ab7cbea5d3ee": 2,
   "afa66f732e72": 2,
   "67ddc57b0f1e": 2,
@@ -15943,6 +15944,37 @@
     "war"
    ],
    "score": 6.14
+  },
+  "vt:12495d1a320f": {
+   "at": 1798496670.9938323,
+   "toks": [
+    "al",
+    "announce",
+    "death",
+    "julián",
+    "qadsiah",
+    "quiñone",
+    "wife"
+   ],
+   "score": 5.62
+  },
+  "vt:9da49675a5fb": {
+   "at": 1798496670.9938323,
+   "toks": [
+    "agree",
+    "amid",
+    "chief",
+    "contract",
+    "detail",
+    "justin",
+    "nfl",
+    "playoff",
+    "race",
+    "reid",
+    "reveal",
+    "rumor"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
