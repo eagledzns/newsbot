@@ -54,33 +54,38 @@
    "title": "Christmas Night in Dhaka",
    "desc": "A photo story captures Christmas celebrations, prayer and shared hope at Holy Rosary Church and St Mary’s Cathedral in Dhaka.",
    "ts": 1798376718
+  },
+  "https://www.nutshelltoday.com/article/iran-bangladesh-ties-after-strikes-condemnation": {
+   "title": "Iran Wants to Deepen Ties With Bangladesh After US–Israel Condemnation",
+   "desc": "Iran seeks stronger economic, cultural and scientific ties with Bangladesh after Dhaka condemned US and Israeli strikes, Iranian media reports.",
+   "ts": 1798441780
   }
  },
  "coverage": {
-  "bebb30604542": 2,
-  "a9b4830b685a": 2,
   "fd84a8fcded7": 4,
+  "bebb30604542": 2,
   "4cfddbbb02be": 2,
-  "273ee76c282f": 2,
   "149c4e1931bf": 2,
+  "6c88acc80948": 2,
   "afaa9c3e4009": 2,
   "6dbdc7c16d59": 2,
+  "491601fc63c3": 2,
   "5448616aae47": 2,
-  "bbab1c26ac0b": 2,
-  "8b700307913f": 2,
-  "83567cda29bd": 2,
-  "67ddc57b0f1e": 2,
   "76b9964f8a44": 4,
+  "83567cda29bd": 2,
+  "273ee76c282f": 2,
+  "67ddc57b0f1e": 2,
   "a8a5dc336a2b": 2,
   "385fce247241": 2,
   "0375ea18da8b": 3,
-  "df296128d50a": 2,
   "5e23c9b61d55": 2,
   "359849be3295": 2,
+  "2b897403254b": 2,
   "741f669dbaf4": 2,
   "2462fb84a19e": 2,
   "75d72032c5f1": 2,
   "40e0959289ec": 2,
+  "df296128d50a": 2,
   "82982c209cd6": 2
  },
  "posted": {
@@ -14697,6 +14702,24 @@
     "रत"
    ],
    "score": 6.03
+  },
+  "vt:2046bd4b1832": {
+   "at": 1798442006.7569191,
+   "toks": [
+    "pm",
+    "rahman",
+    "tarique",
+    "অংশ",
+    "দল",
+    "নিয়েছেন",
+    "নেতা",
+    "নেতৃত্ব",
+    "প্রধানমন্ত্রী",
+    "বৈঠক",
+    "রাজনৈতিক",
+    "সর্বদলী"
+   ],
+   "score": 6.12
   }
  },
  "wiki": {
