@@ -129,16 +129,15 @@
  "coverage": {
   "2e2ea952bb40": 7,
   "cf2aa59c0921": 5,
+  "3bfd97963372": 4,
   "3a50232d9d7b": 3,
   "af784b9b7c7d": 2,
   "345b06c2421b": 2,
   "089c2345b740": 2,
-  "a2c3233f6eaa": 2,
   "5dca04ab0241": 2,
   "ab7cbea5d3ee": 2,
   "afa66f732e72": 2,
   "67ddc57b0f1e": 2,
-  "3bfd97963372": 3,
   "2a834c769983": 3,
   "02a954c16ec7": 3,
   "97eb624baf27": 2,
@@ -147,26 +146,6 @@
   "0375ea18da8b": 2
  },
  "posted": {
-  "vt:387900971674": {
-   "at": 1798323138.017925,
-   "toks": [
-    "ary",
-    "dar",
-    "dare",
-    "december",
-    "digital",
-    "drama",
-    "episode",
-    "fan",
-    "gift",
-    "munawar",
-    "nijaat",
-    "sheheryar",
-    "surprise",
-    "tease"
-   ],
-   "score": 6.03
-  },
   "vt:ce2d47c429c4": {
    "at": 1798323438.3908067,
    "toks": [
@@ -15958,6 +15937,27 @@
     "vídeo"
    ],
    "score": 5.73
+  },
+  "3bfd97963372": {
+   "at": 1798496071.3620656,
+   "toks": [
+    "death",
+    "fire",
+    "gaza",
+    "genocidal",
+    "health",
+    "hit",
+    "israel",
+    "israeli",
+    "killed",
+    "ministry",
+    "more",
+    "palestinian",
+    "reache",
+    "toll",
+    "war"
+   ],
+   "score": 6.14
   }
  },
  "wiki": {
