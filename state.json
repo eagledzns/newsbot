@@ -147,42 +147,6 @@
   "0375ea18da8b": 2
  },
  "posted": {
-  "vt:055326928ca4": {
-   "at": 1798322237.927583,
-   "toks": [
-    "announcer",
-    "christma",
-    "day",
-    "fox",
-    "full",
-    "game",
-    "list",
-    "netflix",
-    "nfl",
-    "plu",
-    "who"
-   ],
-   "score": 6.32
-  },
-  "vt:4c5676042857": {
-   "at": 1798322237.927583,
-   "toks": [
-    "anthony",
-    "around",
-    "colt",
-    "go",
-    "habit",
-    "have",
-    "improved",
-    "qb",
-    "reportedly",
-    "richardson",
-    "starter",
-    "thi",
-    "work"
-   ],
-   "score": 5.62
-  },
   "vt:505f4eb465d7": {
    "at": 1798322538.7158418,
    "toks": [
@@ -16002,6 +15966,20 @@
     "wind"
    ],
    "score": 5.62
+  },
+  "vt:d2f5b70d33d3": {
+   "at": 1798495171.35977,
+   "toks": [
+    "channel",
+    "december",
+    "muktobak",
+    "গর্জ",
+    "তত",
+    "বর্ষ",
+    "মুক্তবাক",
+    "যত"
+   ],
+   "score": 6.04
   }
  },
  "wiki": {
@@ -16024,23 +16002,6 @@
   ]
  },
  "us_posted": {
-  "us:055326928ca4": {
-   "at": 1798322237.927583,
-   "toks": [
-    "announcer",
-    "christma",
-    "day",
-    "fox",
-    "full",
-    "game",
-    "list",
-    "netflix",
-    "nfl",
-    "plu",
-    "who"
-   ],
-   "score": 6.32
-  },
   "us:4c5676042857": {
    "at": 1798322837.607448,
    "toks": [
