@@ -140,43 +140,11 @@
   "2a834c769983": 3,
   "02a954c16ec7": 3,
   "97eb624baf27": 2,
-  "e235c75739f9": 2,
   "868e0aaf2061": 2,
   "8f47ff12edc8": 2,
   "0375ea18da8b": 2
  },
  "posted": {
-  "vt:25f72e9134cb": {
-   "at": 1798320438.2167375,
-   "toks": [
-    "celebrity",
-    "christma",
-    "confession",
-    "mcguinnes",
-    "out",
-    "paddy",
-    "spilling"
-   ],
-   "score": 5.62
-  },
-  "vt:f73750f0001c": {
-   "at": 1798320438.2167375,
-   "toks": [
-    "attack",
-    "bank",
-    "breach",
-    "cyber",
-    "data",
-    "filing",
-    "fund",
-    "halt",
-    "india",
-    "reveal",
-    "temporary",
-    "transfer"
-   ],
-   "score": 5.62
-  },
   "60f9aa7f231f": {
    "at": 1798320737.6045501,
    "toks": [
@@ -15982,6 +15950,24 @@
     "হলো"
    ],
    "score": 6.54
+  },
+  "vt:3369fabc88cb": {
+   "at": 1798493371.715933,
+   "toks": [
+    "bask",
+    "başkanı",
+    "emeklilerine",
+    "emeklisine",
+    "gerektiğini",
+    "memur",
+    "savundu",
+    "seyyanen",
+    "yansıtılması",
+    "zam",
+    "zammın",
+    "öğretici"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -16004,21 +15990,6 @@
   ]
  },
  "us_posted": {
-  "us:8865a3ec2df9": {
-   "at": 1798320438.2167375,
-   "toks": [
-    "alongside",
-    "bronny",
-    "cup",
-    "him",
-    "now",
-    "old",
-    "playing",
-    "taking",
-    "year"
-   ],
-   "score": 7.21
-  },
   "us:4c453bd9c1a0": {
    "at": 1798321037.815536,
    "toks": [
