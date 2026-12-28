@@ -134,45 +134,19 @@
   "345b06c2421b": 2,
   "089c2345b740": 2,
   "a2c3233f6eaa": 2,
-  "0375ea18da8b": 2,
   "5dca04ab0241": 2,
   "ab7cbea5d3ee": 2,
   "afa66f732e72": 2,
-  "3bfd97963372": 3,
   "67ddc57b0f1e": 2,
+  "3bfd97963372": 3,
   "2a834c769983": 3,
   "02a954c16ec7": 3,
   "97eb624baf27": 2,
   "868e0aaf2061": 2,
-  "8f47ff12edc8": 2
+  "8f47ff12edc8": 2,
+  "0375ea18da8b": 2
  },
  "posted": {
-  "vt:13d462033389": {
-   "at": 1798322837.607448,
-   "toks": [
-    "christma",
-    "city",
-    "com",
-    "decision",
-    "donnarumma",
-    "equaliser",
-    "gary",
-    "gift",
-    "goal",
-    "goalkeeper",
-    "howler",
-    "india",
-    "late",
-    "latest",
-    "man",
-    "manchester",
-    "maresca",
-    "neville",
-    "newcastle",
-    "question"
-   ],
-   "score": 6.41
-  },
   "vt:387900971674": {
    "at": 1798323138.017925,
    "toks": [
@@ -15967,6 +15941,23 @@
     "quiñone"
    ],
    "score": 6.41
+  },
+  "vt:fe306f4c3de6": {
+   "at": 1798495771.3113785,
+   "toks": [
+    "de",
+    "dragão",
+    "fc",
+    "ferver",
+    "inaugura",
+    "marcador",
+    "no",
+    "porto",
+    "pé",
+    "samu",
+    "vídeo"
+   ],
+   "score": 5.73
   }
  },
  "wiki": {
@@ -15989,25 +15980,6 @@
   ]
  },
  "us_posted": {
-  "us:4c5676042857": {
-   "at": 1798322837.607448,
-   "toks": [
-    "anthony",
-    "around",
-    "colt",
-    "go",
-    "habit",
-    "have",
-    "improved",
-    "qb",
-    "reportedly",
-    "richardson",
-    "starter",
-    "thi",
-    "work"
-   ],
-   "score": 6.03
-  },
   "us:587aa0de323c": {
    "at": 1798327638.1292193,
    "toks": [
