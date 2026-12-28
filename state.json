@@ -79,16 +79,20 @@
    "title": "Trump Calls Taiwan Part of China Amid Tensions Over AI Chip Exports",
    "desc": "Donald Trump calls Taiwan part of China while opposing a bill restricting China’s access to advanced AI chips.",
    "ts": 1798450939
+  },
+  "https://www.nutshelltoday.com/article/india-countervailing-duty-bangladeshi-jute": {
+   "title": "India Imposes Countervailing Five-Year Duty on Bangladeshi Jute",
+   "desc": "India imposes a five-year countervailing duty of up to $140.04 per tonne on Bangladeshi jute products, adding to existing anti-dumping charges.",
+   "ts": 1798452605
   }
  },
  "coverage": {
   "2e2ea952bb40": 6,
   "1989cc5a1fab": 3,
-  "3c7dfd5a48ca": 2,
+  "54ab830abb49": 3,
   "a316a16053b6": 2,
   "af784b9b7c7d": 2,
   "67ddc57b0f1e": 2,
-  "54ab830abb49": 2,
   "c959db8fd2b8": 2,
   "5964d5336bfd": 2,
   "cbeb7b254ad8": 2,
@@ -100,41 +104,6 @@
   "df296128d50a": 2
  },
  "posted": {
-  "vt:0fd2bf20eb32": {
-   "at": 1798279848.6364348,
-   "toks": [
-    "blockade",
-    "ekattor",
-    "gopalganj",
-    "road",
-    "tv",
-    "গোপালগঞ্জ",
-    "ফিরল",
-    "বাঁধ",
-    "বালু",
-    "সড়"
-   ],
-   "score": 6.16
-  },
-  "vt:08ccf569b24a": {
-   "at": 1798279848.6364348,
-   "toks": [
-    "bangladesh",
-    "border",
-    "ekattor",
-    "guard",
-    "political",
-    "tv",
-    "unrest",
-    "ণ্ডব",
-    "তা",
-    "পুলিশ",
-    "বিজিবি",
-    "মলা",
-    "হা"
-   ],
-   "score": 6.14
-  },
   "74be4bf47888": {
    "at": 1798280148.1994524,
    "toks": [
@@ -15128,6 +15097,44 @@
     "হলো"
    ],
    "score": 6.14
+  },
+  "vt:b8feba19bfe2": {
+   "at": 1798452807.1771295,
+   "toks": [
+    "dbc",
+    "new",
+    "জনতা",
+    "পিছু",
+    "প্রতিরোধ",
+    "বাধ্য",
+    "মুখ",
+    "লক্ষ",
+    "শেখ",
+    "সারজিস",
+    "হট",
+    "হাসিনা"
+   ],
+   "score": 6.09
+  },
+  "vt:aad7fb91c29c": {
+   "at": 1798452807.1771295,
+   "toks": [
+    "bt86",
+    "claim",
+    "december",
+    "how",
+    "karunya",
+    "kerala",
+    "kr",
+    "list",
+    "lottery",
+    "prize",
+    "result",
+    "saturday",
+    "weekly",
+    "winner"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
