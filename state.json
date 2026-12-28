@@ -58,25 +58,25 @@
  },
  "coverage": {
   "491601fc63c3": 3,
-  "30f53ac9ab0f": 3,
   "fd84a8fcded7": 3,
   "76b9964f8a44": 4,
   "e8a769f5c0b1": 2,
+  "afaa9c3e4009": 2,
   "67ddc57b0f1e": 2,
+  "a95627dfbf6b": 2,
   "a8a5dc336a2b": 2,
   "385fce247241": 2,
   "0375ea18da8b": 3,
-  "df296128d50a": 2,
   "83567cda29bd": 2,
   "5e23c9b61d55": 2,
   "359849be3295": 2,
+  "64e4f6298dd8": 3,
   "741f669dbaf4": 2,
   "2462fb84a19e": 2,
   "c9929aa75178": 2,
   "75d72032c5f1": 2,
   "8a0d99a049d3": 2,
   "40e0959289ec": 2,
-  "f8da183be1bc": 2,
   "82982c209cd6": 2
  },
  "posted": {
@@ -14384,6 +14384,36 @@
     "সংগঠন"
    ],
    "score": 6.07
+  },
+  "vt:5ae3935bce00": {
+   "at": 1798433907.8290346,
+   "toks": [
+    "আওয়ামী",
+    "কলকাতা",
+    "গাড়িবহ",
+    "দি",
+    "নেতাকর্মী",
+    "পেট্রাপোল",
+    "রওনা",
+    "লীগ",
+    "হেলিকপ্টা",
+    "হয়েছ"
+   ],
+   "score": 6.03
+  },
+  "vt:aa3eb072669c": {
+   "at": 1798433907.8290346,
+   "toks": [
+    "coach",
+    "fired",
+    "game",
+    "hiller",
+    "jim",
+    "leaf",
+    "maple",
+    "why"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -15954,6 +15984,49 @@
     "why"
    ],
    "score": 6.03
+  },
+  "us:6da49ea96eca": {
+   "at": 1798433907.8290346,
+   "toks": [
+    "49er",
+    "can",
+    "chief",
+    "city",
+    "ending",
+    "finally",
+    "francisco",
+    "game",
+    "highlight",
+    "kansa",
+    "nfl",
+    "overcome",
+    "san",
+    "season",
+    "vs",
+    "week"
+   ],
+   "score": 8.71
+  },
+  "us:28f4decbb98d": {
+   "at": 1798433907.8290346,
+   "toks": [
+    "ball",
+    "kerr",
+    "lamelo",
+    "steve",
+    "tattled"
+   ],
+   "score": 7.44
+  },
+  "us:e82a371b653f": {
+   "at": 1798433907.8290346,
+   "toks": [
+    "almost",
+    "game",
+    "threw",
+    "yaxel"
+   ],
+   "score": 6.6
   }
  }
 }
