@@ -57,20 +57,19 @@
   }
  },
  "coverage": {
-  "491601fc63c3": 2,
+  "fd84a8fcded7": 3,
   "273ee76c282f": 2,
   "909edd627267": 3,
-  "fd84a8fcded7": 3,
-  "67ddc57b0f1e": 2,
+  "a9b4830b685a": 2,
+  "76b9964f8a44": 4,
   "09d5562183c8": 2,
   "c9929aa75178": 3,
   "afaa9c3e4009": 2,
   "1cb8146cb1ab": 2,
-  "76b9964f8a44": 4,
+  "64e4f6298dd8": 3,
   "a8a5dc336a2b": 2,
   "385fce247241": 2,
   "0375ea18da8b": 3,
-  "df296128d50a": 2,
   "83567cda29bd": 2,
   "5e23c9b61d55": 2,
   "359849be3295": 2,
@@ -82,21 +81,6 @@
   "82982c209cd6": 2
  },
  "posted": {
-  "vt:e7e7f026c87b": {
-   "at": 1798263934.978423,
-   "toks": [
-    "inshort",
-    "इल",
-    "और",
-    "पर",
-    "फन",
-    "बर",
-    "मन",
-    "यह",
-    "सन"
-   ],
-   "score": 6.32
-  },
   "504341652910": {
    "at": 1798264235.506951,
    "toks": [
@@ -14611,6 +14595,68 @@
     "submit"
    ],
    "score": 5.62
+  },
+  "fd84a8fcded7": {
+   "at": 1798436907.0412238,
+   "toks": [
+    "ai",
+    "become",
+    "bill",
+    "but",
+    "china",
+    "chip",
+    "control",
+    "export",
+    "he",
+    "hi",
+    "it",
+    "law",
+    "let",
+    "limit",
+    "not",
+    "put",
+    "sign",
+    "signature",
+    "that",
+    "tight",
+    "trump",
+    "us",
+    "will",
+    "without"
+   ],
+   "score": 5.54
+  },
+  "vt:35851ee12e9b": {
+   "at": 1798436907.0412238,
+   "toks": [
+    "border",
+    "hasina",
+    "helicopter",
+    "kolkata",
+    "live",
+    "petrapole",
+    "sheikh",
+    "source",
+    "take",
+    "will"
+   ],
+   "score": 6.49
+  },
+  "vt:11a6d915e93a": {
+   "at": 1798436907.0412238,
+   "toks": [
+    "airport",
+    "bangladesh",
+    "border",
+    "first",
+    "hasina",
+    "india",
+    "live",
+    "sheikh",
+    "update",
+    "visual"
+   ],
+   "score": 6.11
   }
  },
  "wiki": {
