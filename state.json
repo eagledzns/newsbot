@@ -61,18 +61,20 @@
   "8dca88355f87": 2,
   "491601fc63c3": 2,
   "0375ea18da8b": 4,
-  "82982c209cd6": 3,
   "e679a7b0acb0": 4,
   "1e191400eb2d": 3,
+  "82982c209cd6": 3,
+  "cadcc57cbed8": 5,
+  "fd84a8fcded7": 2,
   "e0fc5accccad": 8,
   "42b7378e0b25": 2,
   "cb0ca1d16e18": 6,
+  "c9929aa75178": 4,
   "09d5562183c8": 2,
   "a8b66fdb57a6": 7,
   "359849be3295": 2,
   "e046da33e538": 2,
   "5e2f4dcba738": 5,
-  "cadcc57cbed8": 4,
   "df296128d50a": 2,
   "64e4f6298dd8": 2,
   "243407a1cf8a": 3,
@@ -84,7 +86,6 @@
   "dd897d7533e9": 2,
   "302421bac5cf": 2,
   "f0518dc85bec": 3,
-  "c9929aa75178": 3,
   "3cbcb47c0a89": 4,
   "f98791f4a1c9": 4,
   "741f669dbaf4": 2,
@@ -107,8 +108,8 @@
   "13a5784270dd": 2,
   "349f22b5140f": 2,
   "de1272b295bc": 2,
-  "86211676bd55": 3,
   "1f5daac75793": 3,
+  "86211676bd55": 3,
   "f6d021131ff1": 2,
   "38c2025efc12": 2,
   "500642670c4f": 2,
@@ -122,7 +123,6 @@
   "38e4d1ebe7d1": 2,
   "299e120d9e4f": 2,
   "85d1ebeab238": 2,
-  "abddd44fe172": 2,
   "90fb9c582132": 2,
   "2cfbcff6e84e": 2,
   "d4317532d509": 2,
@@ -141,8 +141,8 @@
   "ad807d211527": 2,
   "24e40aca6ac6": 5,
   "2bff990e8c90": 3,
-  "f7fad3a85a61": 3,
   "3584f4fb3b8f": 2,
+  "f7fad3a85a61": 3,
   "f1e663ec9d18": 2,
   "4aa9278f4ac1": 2,
   "d713da3abf8a": 2,
@@ -160,37 +160,16 @@
   "6b1cf50fa6eb": 2,
   "e8282b5ea2ec": 5,
   "867ca100dfb5": 2,
-  "f429e1176b82": 2,
+  "7562738967ec": 2,
   "a2a5225eef48": 2,
   "67b6f48cf45f": 2,
   "6dd6b3ef47b6": 2,
+  "abddd44fe172": 2,
   "1850136a9393": 2,
   "4962f4746c63": 2,
   "31069db464db": 2
  },
  "posted": {
-  "vt:db581dc97ab5": {
-   "at": 1798248017.4409037,
-   "toks": [
-    "battle",
-    "bronco",
-    "caleb",
-    "contender",
-    "jordan",
-    "love",
-    "mega",
-    "nfl",
-    "panther",
-    "preview",
-    "ram",
-    "seahawk",
-    "seed",
-    "standing",
-    "vs",
-    "week"
-   ],
-   "score": 6.59
-  },
   "vt:d7c49bd7ffc5": {
    "at": 1798248316.7791579,
    "toks": [
@@ -13856,6 +13835,21 @@
     "বেনাপোল"
    ],
    "score": 6.14
+  },
+  "vt:cc6d08ab5722": {
+   "at": 1798420974.030993,
+   "toks": [
+    "city",
+    "column",
+    "donnarumma",
+    "enzo",
+    "manchester",
+    "maresca",
+    "problem",
+    "puli",
+    "tony"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -13906,28 +13900,6 @@
   ]
  },
  "us_posted": {
-  "us:db581dc97ab5": {
-   "at": 1798248017.4409037,
-   "toks": [
-    "battle",
-    "bronco",
-    "caleb",
-    "contender",
-    "jordan",
-    "love",
-    "mega",
-    "nfl",
-    "panther",
-    "preview",
-    "ram",
-    "seahawk",
-    "seed",
-    "standing",
-    "vs",
-    "week"
-   ],
-   "score": 6.59
-  },
   "us:4e75e5f4cde3": {
    "at": 1798248316.7791579,
    "toks": [
