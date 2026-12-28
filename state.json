@@ -133,6 +133,7 @@
   "af784b9b7c7d": 2,
   "345b06c2421b": 2,
   "089c2345b740": 2,
+  "08f6b3f325f4": 2,
   "5dca04ab0241": 2,
   "576e97bd75bb": 2,
   "ab7cbea5d3ee": 2,
@@ -143,23 +144,6 @@
   "8f47ff12edc8": 2
  },
  "posted": {
-  "vt:849c829d658b": {
-   "at": 1798328837.8876002,
-   "toks": [
-    "be",
-    "bomb",
-    "coast",
-    "could",
-    "cyclone",
-    "east",
-    "flooding",
-    "high",
-    "nor'easter",
-    "storm",
-    "wind"
-   ],
-   "score": 6.32
-  },
   "vt:54e53fc6709d": {
    "at": 1798329438.4866736,
    "toks": [
@@ -16107,6 +16091,44 @@
     "veteran"
    ],
    "score": 5.62
+  },
+  "vt:a038c99a29af": {
+   "at": 1798501770.8433225,
+   "toks": [
+    "beau",
+    "dart",
+    "exact",
+    "greave",
+    "littler",
+    "luke",
+    "playing",
+    "result",
+    "start",
+    "time",
+    "today",
+    "what"
+   ],
+   "score": 5.62
+  },
+  "vt:acc723a449c4": {
+   "at": 1798501770.8433225,
+   "toks": [
+    "أعراض",
+    "الحالات",
+    "الصحة",
+    "بالتوجه",
+    "توجد",
+    "حصرية",
+    "في",
+    "كورونا",
+    "لا",
+    "لفيروس",
+    "للطبيب",
+    "هذه",
+    "وأنصح",
+    "وزير"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -16129,23 +16151,6 @@
   ]
  },
  "us_posted": {
-  "us:849c829d658b": {
-   "at": 1798328837.8876002,
-   "toks": [
-    "be",
-    "bomb",
-    "coast",
-    "could",
-    "cyclone",
-    "east",
-    "flooding",
-    "high",
-    "nor'easter",
-    "storm",
-    "wind"
-   ],
-   "score": 6.32
-  },
   "us:46dafb3b1a5b": {
    "at": 1798329438.4866736,
    "toks": [
