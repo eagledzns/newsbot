@@ -57,36 +57,39 @@
   }
  },
  "coverage": {
+  "e6feee6726df": 2,
   "e0fc5accccad": 8,
-  "0375ea18da8b": 5,
-  "76b9964f8a44": 6,
   "491601fc63c3": 2,
+  "76b9964f8a44": 6,
+  "0375ea18da8b": 5,
+  "a9fd75d18957": 2,
+  "85946968d366": 4,
+  "fd84a8fcded7": 2,
   "5e1a423725a3": 6,
   "6c33242840b6": 2,
+  "8d459e6f8884": 2,
   "3b595902fc9e": 2,
   "7ffec7c8d679": 3,
   "385fce247241": 2,
-  "fd84a8fcded7": 2,
+  "35cb6ae7c3a8": 2,
   "c42cbaa5ba11": 2,
   "c9929aa75178": 4,
   "1921c70ee11d": 2,
-  "17555ee662ae": 2,
   "e679a7b0acb0": 2,
   "f98791f4a1c9": 4,
   "cb0ca1d16e18": 6,
   "f7fad3a85a61": 3,
-  "d9a68d39ad3e": 2,
-  "38c2025efc12": 3,
   "587edf408bc3": 2,
   "302421bac5cf": 3,
-  "cfe362f261e2": 2,
   "c53f56d9160c": 3,
   "4298a5ccec8a": 3,
   "359849be3295": 2,
   "d022ab138424": 2,
   "b6ae55b3ab5f": 2,
-  "1f5daac75793": 6,
+  "f0518dc85bec": 4,
   "df296128d50a": 2,
+  "1f5daac75793": 6,
+  "243407a1cf8a": 3,
   "36cb25df9d04": 2,
   "fe9ed63bb207": 5,
   "42b7378e0b25": 2,
@@ -97,20 +100,17 @@
   "3cbcb47c0a89": 3,
   "2462fb84a19e": 2,
   "bd1b2a087110": 3,
-  "1793eebfbaee": 3,
-  "85946968d366": 3,
   "870cc67b8ae1": 3,
   "068d6ee1a51c": 4,
   "898ba7c13498": 3,
-  "243407a1cf8a": 2,
   "75d72032c5f1": 2,
   "8cf34ae41092": 2,
   "160d6df4ffb5": 2,
   "8a0d99a049d3": 2,
   "f8b86043da2e": 3,
-  "f92622c42bd4": 2,
   "86211676bd55": 3,
   "f6d021131ff1": 2,
+  "134c84366cf7": 2,
   "5de0fd051fba": 2,
   "6dd6b3ef47b6": 2,
   "f2952bc3e032": 2,
@@ -118,13 +118,11 @@
   "fc175caf4362": 2,
   "b4b9a8436b59": 5,
   "1896bd345aea": 2,
-  "9864dfd8a49a": 2,
   "38e4d1ebe7d1": 2,
   "299e120d9e4f": 2,
   "8fc2fb326800": 2,
   "f8da183be1bc": 2,
   "e046da33e538": 2,
-  "c8626dc8de6f": 2,
   "465a6061bb24": 2,
   "90fb9c582132": 2,
   "2cfbcff6e84e": 2,
@@ -136,7 +134,6 @@
   "0685bd09e240": 2,
   "f77588b55858": 2,
   "0c02ad356b0c": 3,
-  "8d459e6f8884": 2,
   "183e0369b975": 2,
   "13a5784270dd": 2,
   "1ef11e50842f": 2,
@@ -147,8 +144,8 @@
   "023de798a283": 2,
   "24e40aca6ac6": 5,
   "3a8ed0fe8a01": 2,
-  "3584f4fb3b8f": 2,
   "1ba752462209": 3,
+  "3584f4fb3b8f": 2,
   "c7d997cbb3a3": 2,
   "f1e663ec9d18": 2,
   "d713da3abf8a": 2,
@@ -168,21 +165,6 @@
   "4962f4746c63": 2
  },
  "posted": {
-  "vt:13106a7fa7e7": {
-   "at": 1798256716.7700424,
-   "toks": [
-    "coach",
-    "harbaugh",
-    "john",
-    "jsn",
-    "point",
-    "postgame",
-    "presser",
-    "quote",
-    "takeaway"
-   ],
-   "score": 5.62
-  },
   "vt:6297d9b1b202": {
    "at": 1798258517.4106355,
    "toks": [
@@ -14177,52 +14159,51 @@
     "voiced"
    ],
    "score": 5.62
+  },
+  "vt:b17cc41f29ae": {
+   "at": 1798429673.9183593,
+   "toks": [
+    "arrested",
+    "california",
+    "camp",
+    "french",
+    "injured",
+    "shooting",
+    "sikh",
+    "suspect",
+    "temple"
+   ],
+   "score": 5.62
+  },
+  "vt:b752c08aa177": {
+   "at": 1798429673.9183593,
+   "toks": [
+    "aralık",
+    "bugün",
+    "da",
+    "diyarbakır",
+    "durumu",
+    "hava"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
    {
-    "title": "অটল বিহারী বাজপেয়ী",
-    "views": 2210,
-    "ratio": 2.6,
-    "lang": "bn",
-    "link": "https://bn.wikipedia.org/wiki/অটল_বিহারী_বাজপেয়ী"
-   },
-   {
-    "title": "বড়দিন",
-    "views": 1540,
-    "ratio": 2.7,
-    "lang": "bn",
-    "link": "https://bn.wikipedia.org/wiki/বড়দিন"
-   },
-   {
-    "title": "Boxing Day",
-    "views": 159207,
-    "ratio": 4.2,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Boxing_Day"
-   },
-   {
-    "title": "Zakk Wylde",
-    "views": 123245,
+    "title": "Beau Greaves",
+    "views": 125964,
     "ratio": 10,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Zakk_Wylde"
+    "link": "https://en.wikipedia.org/wiki/Beau_Greaves"
    },
    {
-    "title": "Dominic McLaughlin",
-    "views": 118825,
-    "ratio": 9.0,
+    "title": "2027 PDC World Darts Championship",
+    "views": 102214,
+    "ratio": 4.0,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
-   },
-   {
-    "title": "USS Hershel \"Woody\" Williams",
-    "views": 101469,
-    "ratio": 10,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/USS_Hershel_\"Woody\"_Williams"
+    "link": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
    }
   ]
  },
@@ -15733,6 +15714,24 @@
     "we"
    ],
    "score": 7.94
+  },
+  "us:7823396eb5cd": {
+   "at": 1798429673.9183593,
+   "toks": [
+    "beau",
+    "greave"
+   ],
+   "score": 7.94
+  },
+  "us:621dccfa1b91": {
+   "at": 1798429673.9183593,
+   "toks": [
+    "championship",
+    "dart",
+    "pdc",
+    "world"
+   ],
+   "score": 7.31
   }
  }
 }
