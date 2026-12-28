@@ -16033,6 +16033,48 @@
     "সরাসরি"
    ],
    "score": 6.67
+  },
+  "vt:09928d817f4d": {
+   "at": 1798500270.719513,
+   "toks": [
+    "ante",
+    "ataque",
+    "bukele",
+    "cubano",
+    "el",
+    "en",
+    "exilio",
+    "isla",
+    "la",
+    "le",
+    "mano",
+    "meter",
+    "miami",
+    "nayib",
+    "rendido",
+    "trump",
+    "va"
+   ],
+   "score": 6.32
+  },
+  "vt:eaaa0f40ae77": {
+   "at": 1798500270.719513,
+   "toks": [
+    "calculation",
+    "epfo",
+    "money",
+    "pf",
+    "एफ",
+    "कटत",
+    "कर",
+    "गण",
+    "तन",
+    "भव",
+    "मच",
+    "मह",
+    "हर"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -17933,6 +17975,29 @@
     "near"
    ],
    "score": 6.03
+  },
+  "us:09928d817f4d": {
+   "at": 1798500270.719513,
+   "toks": [
+    "ante",
+    "ataque",
+    "bukele",
+    "cubano",
+    "el",
+    "en",
+    "exilio",
+    "isla",
+    "la",
+    "le",
+    "mano",
+    "meter",
+    "miami",
+    "nayib",
+    "rendido",
+    "trump",
+    "va"
+   ],
+   "score": 6.32
   }
  }
 }
