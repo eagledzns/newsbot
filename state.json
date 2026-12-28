@@ -57,19 +57,19 @@
   }
  },
  "coverage": {
-  "a8b66fdb57a6": 8,
   "f58ca8e121ee": 5,
-  "8dca88355f87": 2,
+  "a8b66fdb57a6": 8,
   "76b9964f8a44": 6,
+  "8dca88355f87": 2,
   "491601fc63c3": 2,
   "e679a7b0acb0": 4,
   "0375ea18da8b": 4,
   "1e191400eb2d": 3,
   "82982c209cd6": 3,
   "fd84a8fcded7": 2,
-  "e0fc5accccad": 8,
   "42b7378e0b25": 2,
   "cb0ca1d16e18": 6,
+  "e0fc5accccad": 8,
   "09d5562183c8": 2,
   "359849be3295": 2,
   "c9929aa75178": 4,
@@ -78,12 +78,13 @@
   "df296128d50a": 2,
   "c8ab58bf7e42": 2,
   "64e4f6298dd8": 2,
-  "243407a1cf8a": 3,
   "5e1a423725a3": 3,
+  "243407a1cf8a": 3,
   "80d60430f144": 4,
-  "36cb25df9d04": 2,
-  "fe9ed63bb207": 5,
   "1f5daac75793": 3,
+  "36cb25df9d04": 2,
+  "f7a99a297be9": 2,
+  "fe9ed63bb207": 5,
   "83567cda29bd": 2,
   "dd897d7533e9": 2,
   "302421bac5cf": 2,
@@ -96,8 +97,8 @@
   "b88f62cf4f15": 3,
   "bd1b2a087110": 3,
   "870cc67b8ae1": 3,
-  "068d6ee1a51c": 4,
   "4266c31a2ef7": 3,
+  "068d6ee1a51c": 4,
   "898ba7c13498": 3,
   "bd1e3e16c119": 2,
   "75d72032c5f1": 2,
@@ -122,6 +123,7 @@
   "38e4d1ebe7d1": 2,
   "299e120d9e4f": 2,
   "85d1ebeab238": 2,
+  "ea1c72033ff7": 2,
   "c8626dc8de6f": 2,
   "e046da33e538": 2,
   "abddd44fe172": 2,
@@ -132,7 +134,6 @@
   "cc5b143aad19": 2,
   "0685bd09e240": 2,
   "0c02ad356b0c": 3,
-  "6071c95ee469": 2,
   "1ef11e50842f": 2,
   "7ffec7c8d679": 2,
   "80294710cec7": 2,
@@ -164,25 +165,12 @@
   "e8282b5ea2ec": 5,
   "867ca100dfb5": 2,
   "7562738967ec": 2,
-  "a2a5225eef48": 2,
   "67b6f48cf45f": 2,
   "6dd6b3ef47b6": 2,
   "1850136a9393": 2,
   "4962f4746c63": 2
  },
  "posted": {
-  "vt:81befd71454f": {
-   "at": 1798248616.4994972,
-   "toks": [
-    "anthony",
-    "edward",
-    "january",
-    "knee",
-    "return",
-    "targeting"
-   ],
-   "score": 5.62
-  },
   "vt:d481ed2e5106": {
    "at": 1798248917.2218912,
    "toks": [
@@ -13846,6 +13834,45 @@
     "tradition"
    ],
    "score": 5.62
+  },
+  "vt:936957680740": {
+   "at": 1798421574.54397,
+   "toks": [
+    "cleared",
+    "cowboy",
+    "football",
+    "hunter",
+    "injury",
+    "jaguar",
+    "lawrence",
+    "night",
+    "questionable",
+    "report",
+    "sunday",
+    "travi",
+    "trevor",
+    "vs"
+   ],
+   "score": 6.32
+  },
+  "vt:d7fdf1f5da25": {
+   "at": 1798421574.54397,
+   "toks": [
+    "awami",
+    "channel",
+    "kolkata",
+    "league",
+    "আওয়ামী",
+    "কনভয়",
+    "দিল",
+    "নিউটাউন",
+    "পথ",
+    "পেট্রাপোল",
+    "রওনা",
+    "লীগ",
+    "সীমান্ত"
+   ],
+   "score": 6.09
   }
  },
  "wiki": {
@@ -15396,6 +15423,26 @@
     "win"
    ],
    "score": 6.59
+  },
+  "us:936957680740": {
+   "at": 1798421574.54397,
+   "toks": [
+    "cleared",
+    "cowboy",
+    "football",
+    "hunter",
+    "injury",
+    "jaguar",
+    "lawrence",
+    "night",
+    "questionable",
+    "report",
+    "sunday",
+    "travi",
+    "trevor",
+    "vs"
+   ],
+   "score": 6.32
   }
  }
 }
