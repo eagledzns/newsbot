@@ -134,7 +134,6 @@
   "af784b9b7c7d": 2,
   "345b06c2421b": 2,
   "089c2345b740": 2,
-  "0375ea18da8b": 2,
   "5dca04ab0241": 2,
   "576e97bd75bb": 2,
   "ab7cbea5d3ee": 2,
@@ -144,53 +143,10 @@
   "02a954c16ec7": 3,
   "97eb624baf27": 2,
   "868e0aaf2061": 2,
-  "8f47ff12edc8": 2
+  "8f47ff12edc8": 2,
+  "0375ea18da8b": 2
  },
  "posted": {
-  "vt:f669be40bf6c": {
-   "at": 1798324038.0880003,
-   "toks": [
-    "aishwarya",
-    "amitabh",
-    "bachchan",
-    "black",
-    "bollywood",
-    "coolest",
-    "function",
-    "glam",
-    "golden",
-    "hour",
-    "kapoor",
-    "kareena",
-    "rai",
-    "school",
-    "set",
-    "what",
-    "who",
-    "wore"
-   ],
-   "score": 5.73
-  },
-  "vt:2632698fa9cf": {
-   "at": 1798324038.0880003,
-   "toks": [
-    "'he",
-    "all",
-    "carmichael",
-    "deserve",
-    "eagles'",
-    "ertz",
-    "harold",
-    "it'",
-    "nick",
-    "reception",
-    "record",
-    "sirianni",
-    "time",
-    "zach"
-   ],
-   "score": 5.62
-  },
   "vt:aba8981629b9": {
    "at": 1798324938.14127,
    "toks": [
@@ -15973,6 +15929,20 @@
     "reid",
     "reveal",
     "rumor"
+   ],
+   "score": 5.62
+  },
+  "vt:7df799676e50": {
+   "at": 1798496970.707737,
+   "toks": [
+    "fake",
+    "ian",
+    "mckellen",
+    "officiated",
+    "patrick",
+    "stewart",
+    "wedding",
+    "why"
    ],
    "score": 5.62
   }
