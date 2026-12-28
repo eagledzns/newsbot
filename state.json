@@ -64,6 +64,11 @@
    "title": "What happened in Bangladesh on the eve and morning of Hasina’s attempted return?",
    "desc": "Bangladesh clashes killed eight and injured 54 as Sheikh Hasina’s attempted return failed; India issued a security advisory for citizens.",
    "ts": 1798445919
+  },
+  "https://www.nutshelltoday.com/article/bdr-name-restoration-new-uniform": {
+   "title": "BGB to Become BDR Again After 15 Years",
+   "desc": "Bangladesh plans to restore the border guard force’s former name, Bangladesh Rifles (BDR), and introduce a new uniform after 15 years.",
+   "ts": 1798447134
   }
  },
  "coverage": {
@@ -79,7 +84,6 @@
   "afaa9c3e4009": 2,
   "273ee76c282f": 2,
   "99bcb031cf62": 2,
-  "a8a5dc336a2b": 2,
   "f5f6fb7cc2ad": 2,
   "5448616aae47": 2,
   "7916432d4c07": 2,
@@ -97,41 +101,6 @@
   "82982c209cd6": 2
  },
  "posted": {
-  "vt:ccaa9f7b8804": {
-   "at": 1798274435.4906282,
-   "toks": [
-    "border",
-    "security",
-    "কাউ",
-    "চেকপোস্ট",
-    "ঢুক",
-    "দেওয়া",
-    "পুলিশ",
-    "প্রবেশপথ",
-    "বিভিন্ন",
-    "যশোর",
-    "সীমান্ত"
-   ],
-   "score": 6.04
-  },
-  "vt:a9982b9aad6c": {
-   "at": 1798274435.4906282,
-   "toks": [
-    "atkinson",
-    "championship",
-    "close",
-    "england",
-    "gu",
-    "icc",
-    "johannesburg",
-    "root",
-    "succes",
-    "test",
-    "ton",
-    "world"
-   ],
-   "score": 5.73
-  },
   "2438f1c339d2": {
    "at": 1798274735.1092582,
    "toks": [
@@ -14890,6 +14859,35 @@
     "হাসিনা"
    ],
    "score": 6.54
+  },
+  "vt:cec2db5ae6cc": {
+   "at": 1798447407.3923929,
+   "toks": [
+    "channel",
+    "ঘির",
+    "ঘোষণা",
+    "ফেরা",
+    "বৈঠক",
+    "যমুনা",
+    "শেখ",
+    "সর্বদলী",
+    "হাসিনা"
+   ],
+   "score": 6.46
+  },
+  "vt:adc140949f8e": {
+   "at": 1798447407.3923929,
+   "toks": [
+    "boxing",
+    "day",
+    "norfolk",
+    "open",
+    "shop",
+    "supermarket",
+    "today",
+    "which"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -16526,6 +16524,19 @@
     "tomlin"
    ],
    "score": 6.03
+  },
+  "us:bac6db47c256": {
+   "at": 1798447407.3923929,
+   "toks": [
+    "against",
+    "cuba",
+    "launche",
+    "precision",
+    "president",
+    "strike",
+    "trump"
+   ],
+   "score": 7.39
   }
  }
 }
