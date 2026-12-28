@@ -58,68 +58,33 @@
  },
  "coverage": {
   "fd84a8fcded7": 4,
-  "3c7dfd5a48ca": 2,
-  "bebb30604542": 2,
   "4cfddbbb02be": 2,
+  "bebb30604542": 2,
+  "149c4e1931bf": 2,
   "afaa9c3e4009": 2,
   "6dbdc7c16d59": 2,
   "5448616aae47": 2,
-  "491601fc63c3": 2,
   "bbab1c26ac0b": 2,
-  "76b9964f8a44": 4,
-  "273ee76c282f": 2,
-  "67ddc57b0f1e": 2,
-  "09d5562183c8": 2,
-  "83567cda29bd": 2,
-  "a8a5dc336a2b": 2,
+  "491601fc63c3": 2,
   "385fce247241": 2,
+  "83567cda29bd": 2,
+  "67ddc57b0f1e": 2,
+  "273ee76c282f": 2,
+  "76b9964f8a44": 4,
+  "a8a5dc336a2b": 2,
   "0375ea18da8b": 3,
   "5e23c9b61d55": 2,
   "359849be3295": 2,
   "2b897403254b": 2,
-  "64e4f6298dd8": 3,
   "741f669dbaf4": 2,
   "2462fb84a19e": 2,
   "75d72032c5f1": 2,
   "8a0d99a049d3": 2,
   "40e0959289ec": 2,
+  "df296128d50a": 2,
   "82982c209cd6": 2
  },
  "posted": {
-  "vt:69251f0348a8": {
-   "at": 1798268135.5530143,
-   "toks": [
-    "against",
-    "being",
-    "christma",
-    "curry",
-    "elbow",
-    "game",
-    "hurt",
-    "night",
-    "nugget",
-    "questionable",
-    "start",
-    "stephen"
-   ],
-   "score": 6.03
-  },
-  "vt:ac276fe9cc21": {
-   "at": 1798268135.5530143,
-   "toks": [
-    "bumpy",
-    "damage",
-    "flooding",
-    "holiday",
-    "leave",
-    "ride",
-    "storm",
-    "traveler",
-    "winter",
-    "天氣"
-   ],
-   "score": 5.62
-  },
   "vt:43bb2011d068": {
    "at": 1798269334.7471328,
    "toks": [
@@ -14669,6 +14634,18 @@
     "लक"
    ],
    "score": 5.62
+  },
+  "vt:ca02a30b15a4": {
+   "at": 1798441107.0459206,
+   "toks": [
+    "dakika",
+    "deprem",
+    "korkutan",
+    "son",
+    "van",
+    "van'da"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14691,24 +14668,6 @@
   ]
  },
  "us_posted": {
-  "us:69251f0348a8": {
-   "at": 1798268135.5530143,
-   "toks": [
-    "against",
-    "being",
-    "christma",
-    "curry",
-    "elbow",
-    "game",
-    "hurt",
-    "night",
-    "nugget",
-    "questionable",
-    "start",
-    "stephen"
-   ],
-   "score": 6.03
-  },
   "us:48bc54205ec3": {
    "at": 1798274135.079107,
    "toks": [
