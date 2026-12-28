@@ -130,9 +130,9 @@
   "2e2ea952bb40": 7,
   "cf2aa59c0921": 5,
   "3a50232d9d7b": 3,
+  "089c2345b740": 2,
   "af784b9b7c7d": 2,
   "345b06c2421b": 2,
-  "089c2345b740": 2,
   "5dca04ab0241": 2,
   "afa66f732e72": 2,
   "67ddc57b0f1e": 2,
@@ -145,64 +145,6 @@
   "0375ea18da8b": 2
  },
  "posted": {
-  "60f9aa7f231f": {
-   "at": 1798320737.6045501,
-   "toks": [
-    "abuse",
-    "domestic",
-    "hand",
-    "life",
-    "pregnant",
-    "save",
-    "saved",
-    "signal",
-    "that",
-    "uk",
-    "victim",
-    "viral"
-   ],
-   "score": 5.58
-  },
-  "vt:bba005627271": {
-   "at": 1798320737.6045501,
-   "toks": [
-    "army",
-    "beirut",
-    "breaking",
-    "chief",
-    "hezbollah",
-    "israel",
-    "it",
-    "near",
-    "new",
-    "staff",
-    "targeted"
-   ],
-   "score": 6.08
-  },
-  "vt:be17f9715ae5": {
-   "at": 1798320737.6045501,
-   "toks": [
-    "اشتراكات",
-    "الاجتماعي",
-    "الاستجابة",
-    "التدرج",
-    "التقاعد",
-    "الدستور",
-    "السريع",
-    "الضمان",
-    "المبكر",
-    "المستثنين",
-    "حتسب",
-    "داخل",
-    "في",
-    "كيف",
-    "لغير",
-    "مركز",
-    "من"
-   ],
-   "score": 5.62
-  },
   "vt:4c453bd9c1a0": {
    "at": 1798321037.815536,
    "toks": [
@@ -15968,6 +15910,28 @@
     "öğretici"
    ],
    "score": 5.62
+  },
+  "089c2345b740": {
+   "at": 1798493671.3103786,
+   "toks": [
+    "acknowledged",
+    "confirm",
+    "crossed",
+    "entered",
+    "finland",
+    "incursion",
+    "into",
+    "kill",
+    "last",
+    "missile",
+    "putin",
+    "russian",
+    "strike",
+    "stubb",
+    "ukraine",
+    "week"
+   ],
+   "score": 5.76
   }
  },
  "wiki": {
