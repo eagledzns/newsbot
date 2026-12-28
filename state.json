@@ -147,24 +147,6 @@
   "0375ea18da8b": 2
  },
  "posted": {
-  "vt:aba8981629b9": {
-   "at": 1798324938.14127,
-   "toks": [
-    "attack",
-    "bank",
-    "banking",
-    "cyber",
-    "cyberattack",
-    "hacker",
-    "how",
-    "india",
-    "money",
-    "targeting",
-    "under",
-    "your"
-   ],
-   "score": 5.62
-  },
   "vt:733454bc0936": {
    "at": 1798325838.3481824,
    "toks": [
@@ -17832,6 +17814,36 @@
     "mexicano",
     "qadisiya",
     "quiñone"
+   ],
+   "score": 6.03
+  },
+  "us:2d2ba76d675b": {
+   "at": 1798497870.7783427,
+   "toks": [
+    "cuban",
+    "defiant",
+    "die",
+    "fight",
+    "govt",
+    "here'",
+    "leader",
+    "take",
+    "tone",
+    "will"
+   ],
+   "score": 6.8
+  },
+  "us:874a21a8cda1": {
+   "at": 1798497870.7783427,
+   "toks": [
+    "al",
+    "confirm",
+    "death",
+    "julián",
+    "qadsiah",
+    "quiñone",
+    "quiñones'",
+    "wife"
    ],
    "score": 6.03
   }
