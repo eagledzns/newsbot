@@ -128,7 +128,6 @@
  },
  "coverage": {
   "cf2aa59c0921": 8,
-  "0c01fe62adff": 2,
   "3a50232d9d7b": 4,
   "3bfd97963372": 6,
   "31cfc5adfdb8": 2,
@@ -148,35 +147,6 @@
   "2a834c769983": 2
  },
  "posted": {
-  "vt:a19a1828e779": {
-   "at": 1798345951.5503774,
-   "toks": [
-    "ऊस"
-   ],
-   "score": 6.32
-  },
-  "vt:c8664c7eea46": {
-   "at": 1798345951.5503774,
-   "toks": [
-    "'we're",
-    "berth",
-    "can",
-    "christma",
-    "day",
-    "how",
-    "make",
-    "now'",
-    "playoff",
-    "ram",
-    "relish",
-    "right",
-    "roll",
-    "seahawk",
-    "verge",
-    "win"
-   ],
-   "score": 5.62
-  },
   "vt:d94e9e62eb2d": {
    "at": 1798346251.9810615,
    "toks": [
@@ -16310,6 +16280,45 @@
     "লীগ"
    ],
    "score": 6.72
+  },
+  "vt:40e296c4de55": {
+   "at": 1798518906.6173334,
+   "toks": [
+    "closer",
+    "dolphin",
+    "east",
+    "hook",
+    "hurt",
+    "int",
+    "late",
+    "mccarthy",
+    "mike",
+    "momentou",
+    "nfc",
+    "no",
+    "pick",
+    "play",
+    "pushed",
+    "slow",
+    "standing",
+    "steeler",
+    "week"
+   ],
+   "score": 6.32
+  },
+  "vt:3e4136803bca": {
+   "at": 1798518906.6173334,
+   "toks": [
+    "agree",
+    "commander",
+    "jauan",
+    "jenning",
+    "practice",
+    "schedule",
+    "sign",
+    "squad"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -18480,6 +18489,31 @@
     "why"
    ],
    "score": 6.59
+  },
+  "us:40e296c4de55": {
+   "at": 1798518906.6173334,
+   "toks": [
+    "closer",
+    "dolphin",
+    "east",
+    "hook",
+    "hurt",
+    "int",
+    "late",
+    "mccarthy",
+    "mike",
+    "momentou",
+    "nfc",
+    "no",
+    "pick",
+    "play",
+    "pushed",
+    "slow",
+    "standing",
+    "steeler",
+    "week"
+   ],
+   "score": 6.32
   }
  }
 }
