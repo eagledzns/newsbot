@@ -128,47 +128,32 @@
  },
  "coverage": {
   "cf2aa59c0921": 8,
+  "a2c3233f6eaa": 4,
   "3a50232d9d7b": 4,
   "ab7cbea5d3ee": 3,
-  "a2c3233f6eaa": 3,
   "3bfd97963372": 5,
   "c3d6d8f19ac7": 3,
-  "31cfc5adfdb8": 2,
   "d0f57292e0e9": 2,
   "bb476e38326d": 2,
-  "5777a0d20245": 2,
   "dd7157d9d17f": 2,
   "b646120a8c28": 2,
   "08f6b3f325f4": 3,
   "140d0e92354f": 2,
   "e5a6ffb2f5a5": 2,
+  "31cfc5adfdb8": 2,
   "7b966b6a3f3a": 2,
   "b4d6eb3e036b": 2,
+  "5777a0d20245": 2,
   "df19b67b1138": 2,
-  "ad58a1b0e459": 2,
   "a9e4809364d5": 2,
   "af784b9b7c7d": 2,
+  "ad58a1b0e459": 2,
   "5dca04ab0241": 2,
   "576e97bd75bb": 2,
   "02a954c16ec7": 2,
   "2a834c769983": 2
  },
  "posted": {
-  "vt:2831351b798d": {
-   "at": 1798351651.7286859,
-   "toks": [
-    "aralık",
-    "attı",
-    "atıldı",
-    "cumartesi",
-    "danilo",
-    "kaşık",
-    "kime",
-    "masterchef",
-    "şef"
-   ],
-   "score": 5.62
-  },
   "d5144516508e": {
    "at": 1798351951.6341898,
    "toks": [
@@ -16565,6 +16550,23 @@
     "সংঘা"
    ],
    "score": 6.22
+  },
+  "vt:941967d6cc2f": {
+   "at": 1798524605.855083,
+   "toks": [
+    "anyone",
+    "dec",
+    "did",
+    "jackpot",
+    "last",
+    "lottery",
+    "night",
+    "number",
+    "powerball",
+    "win",
+    "winning"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -18753,6 +18755,19 @@
     "reportedly"
    ],
    "score": 6.32
+  },
+  "us:417dc4bfef10": {
+   "at": 1798524605.855083,
+   "toks": [
+    "cuba",
+    "moment",
+    "see",
+    "strike",
+    "that",
+    "us",
+    "video"
+   ],
+   "score": 7.75
   }
  }
 }
