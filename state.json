@@ -130,38 +130,23 @@
   "cf2aa59c0921": 8,
   "3a50232d9d7b": 4,
   "3bfd97963372": 6,
+  "31cfc5adfdb8": 2,
   "bb476e38326d": 2,
   "a2c3233f6eaa": 2,
-  "31cfc5adfdb8": 2,
   "7b966b6a3f3a": 2,
   "b4d6eb3e036b": 2,
   "df19b67b1138": 2,
   "67ddc57b0f1e": 2,
   "af784b9b7c7d": 2,
   "08f6b3f325f4": 2,
-  "5dca04ab0241": 2,
   "ab7cbea5d3ee": 2,
+  "5dca04ab0241": 2,
   "576e97bd75bb": 2,
   "afa66f732e72": 2,
   "02a954c16ec7": 2,
   "2a834c769983": 2
  },
  "posted": {
-  "vt:1d63546c981e": {
-   "at": 1798346552.2115042,
-   "toks": [
-    "been",
-    "costly",
-    "immune",
-    "inbox",
-    "mistake",
-    "nfl",
-    "nobody",
-    "standing",
-    "viking"
-   ],
-   "score": 6.59
-  },
   "e99bd226dd17": {
    "at": 1798347452.274449,
    "toks": [
@@ -16330,6 +16315,42 @@
     "সৃষ্"
    ],
    "score": 6.3
+  },
+  "vt:46195369fc18": {
+   "at": 1798519506.1655955,
+   "toks": [
+    "bangladesh",
+    "bin",
+    "captain",
+    "cricket",
+    "dad",
+    "edge",
+    "ex",
+    "held",
+    "hi",
+    "mashrafe",
+    "mortaza"
+   ],
+   "score": 5.73
+  },
+  "vt:dbffc5a3aef0": {
+   "at": 1798519506.1655955,
+   "toks": [
+    "against",
+    "another",
+    "cody",
+    "come",
+    "injury",
+    "lose",
+    "player",
+    "rally",
+    "short",
+    "up",
+    "warrior",
+    "william",
+    "wolve"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
