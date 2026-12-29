@@ -16096,6 +16096,26 @@
     "wasted"
    ],
    "score": 6.03
+  },
+  "vt:b7ee1c5e108a": {
+   "at": 1798503870.858989,
+   "toks": [
+    "analysi",
+    "attack",
+    "bluff",
+    "cuba",
+    "fox",
+    "he",
+    "hi",
+    "hope",
+    "new",
+    "now",
+    "pinning",
+    "play",
+    "putin",
+    "trump"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -18041,6 +18061,26 @@
     "wasted"
    ],
    "score": 6.03
+  },
+  "us:b7ee1c5e108a": {
+   "at": 1798503870.858989,
+   "toks": [
+    "analysi",
+    "attack",
+    "bluff",
+    "cuba",
+    "fox",
+    "he",
+    "hi",
+    "hope",
+    "new",
+    "now",
+    "pinning",
+    "play",
+    "putin",
+    "trump"
+   ],
+   "score": 6.32
   }
  }
 }
