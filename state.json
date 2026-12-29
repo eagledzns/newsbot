@@ -144,41 +144,6 @@
   "8f47ff12edc8": 2
  },
  "posted": {
-  "vt:8140a5093850": {
-   "at": 1798330038.3370192,
-   "toks": [
-    "'dirty'",
-    "bear",
-    "call",
-    "franklin",
-    "injured",
-    "kyle",
-    "lb",
-    "monangai",
-    "out",
-    "packer",
-    "play",
-    "rb",
-    "that",
-    "zaire"
-   ],
-   "score": 5.62
-  },
-  "vt:276120c7ad67": {
-   "at": 1798330038.3370192,
-   "toks": [
-    "best",
-    "classic",
-    "instant",
-    "mes",
-    "movie",
-    "original",
-    "sequel",
-    "sexist",
-    "wa"
-   ],
-   "score": 5.62
-  },
   "vt:a0be32f49467": {
    "at": 1798330337.680038,
    "toks": [
@@ -16130,6 +16095,23 @@
     "she",
     "team",
     "trump"
+   ],
+   "score": 6.03
+  },
+  "vt:228f96be4b06": {
+   "at": 1798502971.0657356,
+   "toks": [
+    "about",
+    "defense",
+    "inactive",
+    "lion",
+    "macdonald",
+    "mike",
+    "run",
+    "seahawks'",
+    "stout",
+    "talk",
+    "today"
    ],
    "score": 6.03
   }
