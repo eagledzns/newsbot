@@ -127,23 +127,24 @@
   }
  },
  "coverage": {
-  "3a50232d9d7b": 4,
   "cf2aa59c0921": 8,
-  "8df7bb7ffc33": 2,
+  "3a50232d9d7b": 4,
+  "23c155b1d649": 2,
   "3bfd97963372": 6,
-  "31cfc5adfdb8": 2,
-  "a2c3233f6eaa": 2,
+  "8df7bb7ffc33": 2,
   "bb476e38326d": 2,
-  "ca75d7d4298c": 2,
+  "a2c3233f6eaa": 2,
+  "e5a6ffb2f5a5": 2,
+  "31cfc5adfdb8": 2,
   "7b966b6a3f3a": 2,
   "b4d6eb3e036b": 2,
   "df19b67b1138": 2,
   "67ddc57b0f1e": 2,
   "af784b9b7c7d": 2,
   "08f6b3f325f4": 2,
+  "ab7cbea5d3ee": 2,
   "5dca04ab0241": 2,
   "576e97bd75bb": 2,
-  "ab7cbea5d3ee": 2,
   "afa66f732e72": 2,
   "02a954c16ec7": 2,
   "2a834c769983": 2
@@ -16447,22 +16448,6 @@
   ]
  },
  "us_posted": {
-  "us:1d63546c981e": {
-   "at": 1798347152.4341812,
-   "toks": [
-    "bear",
-    "chase",
-    "lion",
-    "los",
-    "narrow",
-    "nfc",
-    "nfl",
-    "north",
-    "standing",
-    "viking"
-   ],
-   "score": 6.59
-  },
   "us:61119d2bfbc8": {
    "at": 1798348951.9395006,
    "toks": [
@@ -18583,6 +18568,23 @@
     "standing",
     "steeler",
     "week"
+   ],
+   "score": 6.32
+  },
+  "us:90495756ccbe": {
+   "at": 1798520106.408657,
+   "toks": [
+    "changed",
+    "giant",
+    "mccarthy",
+    "nfl",
+    "no",
+    "season",
+    "standing",
+    "storie",
+    "top",
+    "trade",
+    "york"
    ],
    "score": 6.32
   }
