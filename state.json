@@ -144,13 +144,6 @@
   "8f47ff12edc8": 2
  },
  "posted": {
-  "vt:87f1a4400768": {
-   "at": 1798329738.0111806,
-   "toks": [
-    "বড়দিন"
-   ],
-   "score": 5.8
-  },
   "vt:8140a5093850": {
    "at": 1798330038.3370192,
    "toks": [
@@ -16109,6 +16102,36 @@
     "স্থলবন্দর"
    ],
    "score": 6.63
+  },
+  "vt:02b9bb114115": {
+   "at": 1798502670.981019,
+   "toks": [
+    "but",
+    "chow",
+    "dog",
+    "there",
+    "vatican",
+    "well"
+   ],
+   "score": 6.32
+  },
+  "vt:7aca98081208": {
+   "at": 1798502670.981019,
+   "toks": [
+    "attorney",
+    "conviction",
+    "elizabeth",
+    "former",
+    "holme",
+    "include",
+    "legal",
+    "overturn",
+    "seek",
+    "she",
+    "team",
+    "trump"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -17987,6 +18010,53 @@
     "va"
    ],
    "score": 6.32
+  },
+  "us:02b9bb114115": {
+   "at": 1798502670.981019,
+   "toks": [
+    "but",
+    "chow",
+    "dog",
+    "there",
+    "vatican",
+    "well"
+   ],
+   "score": 6.32
+  },
+  "us:7aca98081208": {
+   "at": 1798502670.981019,
+   "toks": [
+    "attorney",
+    "conviction",
+    "elizabeth",
+    "former",
+    "holme",
+    "include",
+    "legal",
+    "overturn",
+    "seek",
+    "she",
+    "team",
+    "trump"
+   ],
+   "score": 6.03
+  },
+  "us:228f96be4b06": {
+   "at": 1798502670.981019,
+   "toks": [
+    "about",
+    "defense",
+    "inactive",
+    "lion",
+    "macdonald",
+    "mike",
+    "run",
+    "seahawks'",
+    "stout",
+    "talk",
+    "today"
+   ],
+   "score": 6.03
   }
  }
 }
