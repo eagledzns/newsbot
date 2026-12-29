@@ -141,50 +141,14 @@
   "67ddc57b0f1e": 2,
   "af784b9b7c7d": 2,
   "08f6b3f325f4": 2,
-  "ab7cbea5d3ee": 2,
   "5dca04ab0241": 2,
+  "ab7cbea5d3ee": 2,
   "576e97bd75bb": 2,
   "afa66f732e72": 2,
   "02a954c16ec7": 2,
   "2a834c769983": 2
  },
  "posted": {
-  "vt:653c7ae08a88": {
-   "at": 1798348352.166633,
-   "toks": [
-    "can",
-    "elf",
-    "escape",
-    "even",
-    "john",
-    "mulaney",
-    "munn",
-    "not",
-    "olivia",
-    "shelf"
-   ],
-   "score": 5.62
-  },
-  "vt:69ee0b957573": {
-   "at": 1798348352.166633,
-   "toks": [
-    "bahar",
-    "bitti",
-    "geliyor",
-    "hazırlıklı",
-    "kar",
-    "li",
-    "meteoroloji",
-    "olun",
-    "peş",
-    "peşe",
-    "sağanak",
-    "uyardı",
-    "ve",
-    "yalancı"
-   ],
-   "score": 5.62
-  },
   "e8689f1ec2ae": {
    "at": 1798348951.9395006,
    "toks": [
@@ -16434,6 +16398,23 @@
     "হোসেন"
    ],
    "score": 6.08
+  },
+  "vt:9cacd109ffd3": {
+   "at": 1798521305.9922082,
+   "toks": [
+    "awami",
+    "b'desh",
+    "bangladesh",
+    "border",
+    "crisi",
+    "demolished",
+    "hasina",
+    "league",
+    "live",
+    "office",
+    "sheikh"
+   ],
+   "score": 6.04
   }
  },
  "wiki": {
