@@ -130,48 +130,23 @@
   "cf2aa59c0921": 8,
   "3a50232d9d7b": 4,
   "3bfd97963372": 6,
-  "31cfc5adfdb8": 2,
   "bb476e38326d": 2,
   "a2c3233f6eaa": 2,
+  "31cfc5adfdb8": 2,
   "7b966b6a3f3a": 2,
   "b4d6eb3e036b": 2,
   "df19b67b1138": 2,
   "67ddc57b0f1e": 2,
   "af784b9b7c7d": 2,
   "08f6b3f325f4": 2,
-  "ab7cbea5d3ee": 2,
   "5dca04ab0241": 2,
+  "ab7cbea5d3ee": 2,
   "576e97bd75bb": 2,
   "afa66f732e72": 2,
   "02a954c16ec7": 2,
   "2a834c769983": 2
  },
  "posted": {
-  "vt:d94e9e62eb2d": {
-   "at": 1798346251.9810615,
-   "toks": [
-    "dec",
-    "last",
-    "night",
-    "number",
-    "powerball",
-    "today",
-    "winning"
-   ],
-   "score": 5.62
-  },
-  "vt:8ad09c5b079e": {
-   "at": 1798346251.9810615,
-   "toks": [
-    "akaryakıt",
-    "benzine",
-    "fiyatları",
-    "geldi",
-    "güncel",
-    "zam"
-   ],
-   "score": 5.62
-  },
   "vt:1d63546c981e": {
    "at": 1798346552.2115042,
    "toks": [
@@ -16319,6 +16294,42 @@
     "squad"
    ],
    "score": 6.03
+  },
+  "vt:32f3eb4a6e6d": {
+   "at": 1798519206.4948657,
+   "toks": [
+    "benapole",
+    "hasina",
+    "jamuna",
+    "sheikh",
+    "tv",
+    "ছিল",
+    "প্রস্তুত",
+    "প্রিজন",
+    "বেনাপোল",
+    "ভ্যান",
+    "শেখ",
+    "স্পেশাল",
+    "হাসিনা"
+   ],
+   "score": 6.52
+  },
+  "vt:0fb64cf4f073": {
+   "at": 1798519206.4948657,
+   "toks": [
+    "'দেশজুড়",
+    "am",
+    "december",
+    "jamuna",
+    "new",
+    "tv",
+    "করেছ",
+    "নৈরাজ্য",
+    "লীগ'",
+    "সন্ত্রাস",
+    "সৃষ্"
+   ],
+   "score": 6.3
   }
  },
  "wiki": {
