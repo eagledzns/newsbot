@@ -144,25 +144,6 @@
   "8f47ff12edc8": 2
  },
  "posted": {
-  "vt:a0be32f49467": {
-   "at": 1798330337.680038,
-   "toks": [
-    "أمير",
-    "الاعتداءات",
-    "الحوثية",
-    "الرياض",
-    "السعودية",
-    "تدين",
-    "تضامنها",
-    "دول",
-    "مع",
-    "منطقة",
-    "نائب",
-    "وتؤكد",
-    "ومنظمات"
-   ],
-   "score": 5.62
-  },
   "vt:80b0b4eb068a": {
    "at": 1798330638.5204744,
    "toks": [
@@ -16114,6 +16095,26 @@
     "today"
    ],
    "score": 6.03
+  },
+  "vt:74bc3e27aaa9": {
+   "at": 1798503271.1609461,
+   "toks": [
+    "actor",
+    "auto",
+    "definition",
+    "gonna",
+    "grand",
+    "he",
+    "it",
+    "me",
+    "not",
+    "play",
+    "that",
+    "theft",
+    "time",
+    "wasted"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -18037,6 +18038,26 @@
     "stout",
     "talk",
     "today"
+   ],
+   "score": 6.03
+  },
+  "us:74bc3e27aaa9": {
+   "at": 1798503271.1609461,
+   "toks": [
+    "actor",
+    "auto",
+    "definition",
+    "gonna",
+    "grand",
+    "he",
+    "it",
+    "me",
+    "not",
+    "play",
+    "that",
+    "theft",
+    "time",
+    "wasted"
    ],
    "score": 6.03
   }
