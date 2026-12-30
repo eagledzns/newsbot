@@ -209,11 +209,13 @@
   "a2619e20c441": 6,
   "402f1d93b745": 5,
   "2d589152af10": 3,
+  "4478a63ca0df": 2,
   "5cd698929c51": 2,
-  "b7d43888f6a4": 2,
   "b3ea7286821e": 4,
+  "b7d43888f6a4": 2,
   "bde8405b4b00": 2,
   "644675caf35e": 2,
+  "b17337c6e24c": 3,
   "97f0268ee0f8": 3,
   "13bf7213d63b": 2,
   "fc6e82989563": 2,
@@ -249,6 +251,7 @@
   "1086b55b519f": 2,
   "f29efae16913": 3,
   "ffbdfd10c36d": 2,
+  "d5870925eae5": 2,
   "df54181706c4": 2,
   "9d1d574c3968": 2,
   "d3a81d56e238": 2,
@@ -269,63 +272,19 @@
   "8a5b56bfee4f": 2,
   "9888f24f5727": 2,
   "ee9c6d8033b4": 2,
-  "ed9ca71749a1": 2,
   "2efa07051806": 3,
   "a65aabeff415": 2,
   "5473feebc4b4": 2,
   "481d6b0eb719": 4,
   "25454947f50e": 2,
   "bb6c86e7ccb2": 3,
-  "475f7dc2c1e6": 2,
   "fcddbb1a9024": 3,
+  "475f7dc2c1e6": 2,
   "c1d29c170b00": 2,
   "1e72e3f8c898": 2,
   "be98aaaa4bff": 2
  },
  "posted": {
-  "vt:73e8f4076099": {
-   "at": 1798494870.699291,
-   "toks": [
-    "foligno",
-    "game",
-    "goal",
-    "golden",
-    "knight",
-    "lead",
-    "live",
-    "marcu",
-    "matinee",
-    "mn",
-    "rare",
-    "thank",
-    "wild"
-   ],
-   "score": 5.62
-  },
-  "vt:b4b63b0c03c2": {
-   "at": 1798494870.699291,
-   "toks": [
-    "another",
-    "brace",
-    "bring",
-    "damaging",
-    "day",
-    "easter",
-    "england",
-    "grid",
-    "just",
-    "more",
-    "national",
-    "nor",
-    "outage",
-    "power",
-    "powerful",
-    "rain",
-    "storm",
-    "wind"
-   ],
-   "score": 5.62
-  },
   "vt:d2f5b70d33d3": {
    "at": 1798495171.35977,
    "toks": [
@@ -14171,6 +14130,49 @@
     "saruna",
     "çok",
     "önemli"
+   ],
+   "score": 5.62
+  },
+  "vt:10cc4a946507": {
+   "at": 1798667838.5908897,
+   "toks": [
+    "active",
+    "byd",
+    "china",
+    "company",
+    "elon",
+    "ev",
+    "ha",
+    "it",
+    "laughed",
+    "many",
+    "musk",
+    "now",
+    "outsell",
+    "patent",
+    "tesla",
+    "time"
+   ],
+   "score": 5.62
+  },
+  "vt:9caf8acb0cab": {
+   "at": 1798667838.5908897,
+   "toks": [
+    "baiju",
+    "biggest",
+    "biz",
+    "collect",
+    "crore",
+    "day",
+    "irandu",
+    "mamitha",
+    "movie",
+    "rs",
+    "score",
+    "single",
+    "vaanam",
+    "vishal",
+    "vishnu"
    ],
    "score": 5.62
   }
