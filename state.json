@@ -15,11 +15,6 @@
    "desc": "Pakistan revoked Al Jazeera’s operating permission after objecting to its coverage of the Reko Diq mine attack, raising press freedom concerns.",
    "ts": 1798365453
   },
-  "https://www.nutshelltoday.com/article/dhaka-public-spaces-reclaim-access-management": {
-   "title": "What if Dhaka could reclaim its public spaces?",
-   "desc": "Dhaka can reclaim public spaces by protecting parks, opening playgrounds, improving management and ensuring safe, affordable access for all residents.",
-   "ts": 1798361268
-  },
   "https://www.nutshelltoday.com/article/washington-think-tank-indian-interference-bangladesh": {
    "title": "Washington Think Tank Warns of Indian Interference in Bangladesh",
    "desc": "Washington think tank The Bengal Council warns alleged Indian interference, disinformation and drone disputes are straining Bangladesh’s democratic transition.",
@@ -202,21 +197,21 @@
   }
  },
  "coverage": {
+  "4f382b95f495": 5,
   "34304cd2906b": 4,
+  "94142fc5b45c": 4,
   "d44baae9efdf": 3,
   "389627c4f7e3": 5,
   "3f4d926a8119": 3,
-  "8b6d06ecf939": 2,
-  "94142fc5b45c": 3,
-  "094de5ea2b6b": 4,
-  "e31449494913": 3,
-  "c1d29c170b00": 4,
+  "5c01bd17119e": 2,
   "bb6c86e7ccb2": 5,
   "6c52f3706e6d": 4,
+  "094de5ea2b6b": 4,
   "7c1e73abb3b6": 4,
   "96ff00cc0586": 3,
   "f9572150c92f": 2,
   "3eaa1e50d247": 3,
+  "e31449494913": 2,
   "06bf37deb393": 3,
   "81ca5c18a217": 2,
   "53d14f0e6e19": 2,
@@ -225,11 +220,11 @@
   "e07f6293e2e9": 2,
   "407000b6bd33": 3,
   "dd2d6335ee6d": 4,
-  "df122b5f99cc": 2,
   "2b16f20a9dfa": 2,
+  "df122b5f99cc": 2,
   "a7c616107cda": 3,
-  "042f9f94f3b8": 4,
   "7689720e9a21": 2,
+  "042f9f94f3b8": 4,
   "a485b448cedd": 3,
   "ee784cd30d0a": 2,
   "0deded63a09e": 2,
@@ -246,21 +241,20 @@
   "3992fd2e3dc9": 2,
   "21be9c1775df": 2,
   "c7b67865e648": 2,
-  "855f6ce7f6eb": 2,
   "1cf364241798": 5,
+  "855f6ce7f6eb": 2,
   "b3ea7286821e": 2,
   "fb5490360132": 2,
   "027afc13955d": 2,
-  "8b7a4449a023": 2,
   "e51dd9c508cb": 5,
-  "bc2d2e63092b": 3,
+  "8b7a4449a023": 2,
   "3a7f77ffaf56": 2,
   "c1d9a1bef41e": 3,
   "90e28a053d66": 4,
   "6f27d20297d1": 2,
-  "614cb99f19ee": 2,
   "08b63d7ddb31": 2,
   "078447a18c5c": 2,
+  "bc2d2e63092b": 2,
   "4af4375bfe17": 2,
   "6dfccd78b0ee": 2,
   "448cc79e8517": 2,
@@ -280,12 +274,14 @@
   "836694d5e013": 2,
   "e89f4a1e917c": 2,
   "5d3cde21d9ad": 2,
+  "856c888a437d": 2,
   "50cd43bba596": 3,
   "65fb78f9b960": 4,
   "263d40241b57": 2,
   "c51433baca92": 2,
   "65dff4bfe17f": 4,
   "2b1bad53b0fe": 2,
+  "c9d68d5f4bbc": 3,
   "a4e643671ca9": 2,
   "fccb7eab4e74": 2,
   "fca583d72477": 2,
@@ -296,14 +292,13 @@
   "9778198ba781": 2,
   "32c118cafacf": 2,
   "7bc893dde0b6": 2,
-  "4f382b95f495": 2,
   "5d8eb21b2b96": 2,
   "23b21da5f88a": 2,
   "a3ba0b080a15": 2,
   "4492b6938329": 2,
   "9680585395ea": 3,
+  "dd3fc314b874": 2,
   "7fa8c32f491a": 2,
-  "c9d68d5f4bbc": 2,
   "680276c64bc7": 3,
   "92727be8c741": 2,
   "d516f7b9d0bc": 2,
@@ -311,76 +306,6 @@
   "9d460e672541": 2
  },
  "posted": {
-  "d577ee101ff0": {
-   "at": 1798447707.466063,
-   "toks": [
-    "'illegal'",
-    "andy",
-    "burnham",
-    "condemn",
-    "cuba",
-    "donald",
-    "labour",
-    "left",
-    "mp",
-    "strike",
-    "trump",
-    "urge",
-    "wing"
-   ],
-   "score": 6.06
-  },
-  "66738d65184d": {
-   "at": 1798447707.466063,
-   "toks": [
-    "ambassador",
-    "completely",
-    "condemn",
-    "criminal",
-    "cuba",
-    "illegal",
-    "spain",
-    "strike",
-    "us"
-   ],
-   "score": 5.53
-  },
-  "vt:ef25a99d4894": {
-   "at": 1798447707.466063,
-   "toks": [
-    "activist",
-    "awami",
-    "dead",
-    "dispersal",
-    "hasina",
-    "hurt",
-    "league",
-    "return",
-    "sheikh",
-    "violent"
-   ],
-   "score": 6.44
-  },
-  "vt:8b5ed3cbeeea": {
-   "at": 1798447707.466063,
-   "toks": [
-    "africa",
-    "ahead",
-    "bedingham",
-    "championship",
-    "david",
-    "england",
-    "fight",
-    "icc",
-    "lower",
-    "move",
-    "order",
-    "south",
-    "test",
-    "world"
-   ],
-   "score": 6.41
-  },
   "5a54a65fe882": {
    "at": 1798448007.2830062,
    "toks": [
@@ -15424,6 +15349,46 @@
     "শক্তি"
    ],
    "score": 6.12
+  },
+  "vt:efd1a4bbeee3": {
+   "at": 1798620697.6142917,
+   "toks": [
+    "amir",
+    "babla",
+    "jamaat",
+    "jamuna",
+    "police",
+    "si",
+    "tv",
+    "আমি",
+    "এসআই",
+    "জামায়াত",
+    "নিহত",
+    "বাবলা",
+    "বাড়ি"
+   ],
+   "score": 6.2
+  },
+  "vt:334cc11fc196": {
+   "at": 1798620697.6142917,
+   "toks": [
+    "channel",
+    "ইচ্ছ",
+    "এতিম",
+    "কথা",
+    "করত",
+    "খাইছ",
+    "চড়",
+    "টাকা",
+    "নু",
+    "পেল",
+    "প্রতিমন্ত্রী",
+    "মা'র",
+    "মের",
+    "শুনল",
+    "সামন"
+   ],
+   "score": 6.09
   }
  },
  "wiki": {
