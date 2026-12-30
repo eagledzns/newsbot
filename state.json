@@ -201,9 +201,9 @@
   "7ff573bdf751": 5,
   "070f59bd1f81": 2,
   "e5023be8d6b7": 2,
+  "a2619e20c441": 7,
   "eca76b37772a": 5,
   "7c1e73abb3b6": 2,
-  "a2619e20c441": 7,
   "9e37d2aa1526": 2,
   "12b1b0cfc570": 3,
   "6cc6bf80541a": 4,
@@ -213,6 +213,7 @@
   "6e4eee043384": 3,
   "dc764c50a609": 2,
   "402f1d93b745": 5,
+  "f264b27bc27f": 2,
   "cebb9fa3a604": 2,
   "2d589152af10": 3,
   "d410ae00e3d9": 2,
@@ -261,8 +262,8 @@
   "d3a81d56e238": 2,
   "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
-  "bb6c86e7ccb2": 4,
   "8b13dd5ef83e": 2,
+  "bb6c86e7ccb2": 4,
   "752e7c385191": 2,
   "baa742cca232": 2,
   "ff3f90cc5d0e": 2,
@@ -14181,6 +14182,27 @@
     "slate",
     "strong",
     "utah"
+   ],
+   "score": 5.62
+  },
+  "vt:810e4d744b56": {
+   "at": 1798672365.3420484,
+   "toks": [
+    "back",
+    "call",
+    "carol",
+    "clap",
+    "him",
+    "joyce",
+    "mom",
+    "oate",
+    "olivia",
+    "rogen",
+    "seth",
+    "thoroughly",
+    "unattractive",
+    "wilde",
+    "writer"
    ],
    "score": 5.62
   }
