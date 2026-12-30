@@ -197,13 +197,13 @@
   }
  },
  "coverage": {
-  "e6e234a7f11e": 6,
+  "e6e234a7f11e": 8,
   "7ff573bdf751": 5,
   "7c1e73abb3b6": 3,
-  "a485b448cedd": 4,
   "e5023be8d6b7": 2,
   "12b1b0cfc570": 4,
   "9e37d2aa1526": 2,
+  "eca76b37772a": 3,
   "5ad8f4ee6e71": 4,
   "6cc6bf80541a": 4,
   "481d6b0eb719": 4,
@@ -220,13 +220,12 @@
   "b3ea7286821e": 4,
   "afe0742b3b4b": 2,
   "dfd5263ff51d": 3,
+  "8740ebc91ec5": 2,
   "bde8405b4b00": 2,
   "644675caf35e": 2,
   "475f7dc2c1e6": 2,
-  "b17337c6e24c": 3,
   "97f0268ee0f8": 3,
   "8da59b68227c": 2,
-  "a577ba3c159b": 3,
   "fc6e82989563": 2,
   "7bbb74646a7d": 3,
   "7b710a4960cf": 2,
@@ -234,10 +233,12 @@
   "4439cc8db176": 2,
   "2d9bbede716e": 3,
   "9786b23be42b": 2,
+  "279bc82a6a66": 2,
   "f6cecaafad07": 3,
   "0e410a8c1560": 3,
   "6998fb2ce089": 2,
   "444df8a1d952": 2,
+  "f31877ca7f77": 2,
   "9ea929f02576": 2,
   "bc8c004081c2": 2,
   "5021498afaf6": 3,
@@ -251,10 +252,9 @@
   "b023c03e2e65": 2,
   "7cad3cc90338": 2,
   "11315d2679d9": 2,
-  "bb6c86e7ccb2": 4,
   "1086b55b519f": 2,
-  "f29efae16913": 3,
   "ffbdfd10c36d": 2,
+  "f29efae16913": 3,
   "d5870925eae5": 2,
   "df54181706c4": 2,
   "9d1d574c3968": 2,
@@ -276,50 +276,15 @@
   "8a5b56bfee4f": 2,
   "9888f24f5727": 2,
   "ee9c6d8033b4": 2,
+  "ed9ca71749a1": 2,
   "5473feebc4b4": 2,
   "25454947f50e": 2,
+  "bb6c86e7ccb2": 3,
   "fcddbb1a9024": 3,
   "c1d29c170b00": 2,
   "be98aaaa4bff": 2
  },
  "posted": {
-  "vt:888ebca9f091": {
-   "at": 1798497270.78715,
-   "toks": [
-    "dbc",
-    "new",
-    "আল",
-    "আসব",
-    "ছিল",
-    "দেখাব",
-    "পরিকল্পনা",
-    "বর্ডার",
-    "বিশ্ব",
-    "মামুন",
-    "মিডিয়া",
-    "রাসেল",
-    "হাসিনা"
-   ],
-   "score": 6.04
-  },
-  "vt:7f98663507dc": {
-   "at": 1798497270.78715,
-   "toks": [
-    "administration",
-    "ask",
-    "court",
-    "dispute",
-    "funding",
-    "homelessnes",
-    "intervene",
-    "overhaul",
-    "program",
-    "scotu",
-    "supreme",
-    "trump"
-   ],
-   "score": 5.62
-  },
   "vt:4a4eb0d9c022": {
    "at": 1798498470.541621,
    "toks": [
@@ -14187,6 +14152,40 @@
     "won"
    ],
    "score": 5.62
+  },
+  "vt:ec0f7e941f50": {
+   "at": 1798670238.6805155,
+   "toks": [
+    "dec",
+    "final",
+    "league",
+    "premier",
+    "rice",
+    "score",
+    "stat",
+    "temple"
+   ],
+   "score": 6.32
+  },
+  "vt:7d070670f660": {
+   "at": 1798670238.6805155,
+   "toks": [
+    "acca",
+    "anderson",
+    "back",
+    "bet",
+    "big",
+    "championship",
+    "chisnall",
+    "dart",
+    "day",
+    "gurney",
+    "stat",
+    "tip",
+    "wednesday",
+    "world"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -16080,6 +16079,20 @@
     "today"
    ],
    "score": 6.03
+  },
+  "us:ec0f7e941f50": {
+   "at": 1798670238.6805155,
+   "toks": [
+    "dec",
+    "final",
+    "league",
+    "premier",
+    "rice",
+    "score",
+    "stat",
+    "temple"
+   ],
+   "score": 6.32
   }
  }
 }
