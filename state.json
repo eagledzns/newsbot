@@ -199,22 +199,24 @@
  "coverage": {
   "7ff573bdf751": 5,
   "f264b27bc27f": 3,
+  "448cc79e8517": 2,
+  "e5023be8d6b7": 2,
   "6cc6bf80541a": 4,
   "9f31ed1a810a": 7,
   "1d91120ceb0a": 3,
   "db6bcf80a8a0": 2,
   "5cd698929c51": 2,
-  "ea0f78367b63": 4,
   "df50cf735495": 7,
   "6e4eee043384": 2,
   "560b68dbeabb": 5,
   "13bf7213d63b": 2,
   "2efa07051806": 4,
   "ca82479b830e": 2,
+  "f6cecaafad07": 3,
   "806d9d0acc82": 2,
+  "ab134601faa6": 3,
   "2a330dc0d672": 3,
   "dfd5263ff51d": 3,
-  "e5023be8d6b7": 2,
   "932f69d3c705": 3,
   "f8810bf4caaa": 5,
   "baa742cca232": 2,
@@ -227,7 +229,7 @@
   "ec4259c8b9b8": 2,
   "9a3381c1a6ce": 3,
   "2d9bbede716e": 3,
-  "a2114e0e86c4": 2,
+  "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
   "ca3dfe3e1e94": 2,
   "752e7c385191": 2,
@@ -262,6 +264,7 @@
   "4439cc8db176": 2,
   "d8b6e5638684": 2,
   "a577ba3c159b": 2,
+  "5473feebc4b4": 2,
   "5a213f594db4": 2,
   "481d6b0eb719": 3,
   "25454947f50e": 2,
@@ -269,69 +272,14 @@
   "908be7eceb65": 2,
   "a2619e20c441": 3,
   "fcddbb1a9024": 3,
-  "5473feebc4b4": 2,
   "be98aaaa4bff": 3,
   "c1d29c170b00": 2,
   "1e72e3f8c898": 2,
   "c53f146de599": 2,
-  "f157649555a3": 2,
-  "d5870925eae5": 2
+  "d5870925eae5": 2,
+  "f157649555a3": 2
  },
  "posted": {
-  "31cfc5adfdb8": {
-   "at": 1798487343.5632555,
-   "toks": [
-    "'regime",
-    "'we",
-    "all",
-    "change'",
-    "cuba",
-    "go",
-    "interest",
-    "may",
-    "national",
-    "possible",
-    "strike",
-    "trump",
-    "way'"
-   ],
-   "score": 5.8
-  },
-  "vt:c607c19a2c76": {
-   "at": 1798487343.5632555,
-   "toks": [
-    "dbc",
-    "new",
-    "আবারও",
-    "আমা",
-    "চলব",
-    "নাসিরুদ্দিন",
-    "পাটওয়ারী",
-    "ফিরেছি",
-    "লড়াই",
-    "হাসপাতাল"
-   ],
-   "score": 6.06
-  },
-  "vt:bee124be7cf5": {
-   "at": 1798487343.5632555,
-   "toks": [
-    "bevo",
-    "bowl",
-    "cfp",
-    "forest",
-    "live",
-    "make",
-    "mascot",
-    "quarterfinal",
-    "rose",
-    "texas'",
-    "trip",
-    "vs",
-    "wake"
-   ],
-   "score": 5.62
-  },
   "vt:e54699cae2ad": {
    "at": 1798487942.8819458,
    "toks": [
@@ -14231,6 +14179,59 @@
     "xabi"
    ],
    "score": 6.41
+  },
+  "448cc79e8517": {
+   "at": 1798660338.2662163,
+   "toks": [
+    "aldi",
+    "cole",
+    "dan",
+    "day",
+    "eve",
+    "guide",
+    "hour",
+    "kmart",
+    "know",
+    "murphy",
+    "open",
+    "start",
+    "trading",
+    "what",
+    "woolworth",
+    "year",
+    "your"
+   ],
+   "score": 6.71
+  },
+  "vt:24dbccbf6805": {
+   "at": 1798660338.2662163,
+   "toks": [
+    "do",
+    "january",
+    "man",
+    "marcu",
+    "rashford",
+    "should",
+    "utd",
+    "what"
+   ],
+   "score": 5.73
+  },
+  "vt:03c0b743773c": {
+   "at": 1798660338.2662163,
+   "toks": [
+    "arsenal",
+    "fulham",
+    "league",
+    "live",
+    "manchester",
+    "more",
+    "premier",
+    "schedule",
+    "sunderland",
+    "united"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14260,20 +14261,6 @@
   ]
  },
  "us_posted": {
-  "us:cf03f1ed72f8": {
-   "at": 1798487343.5632555,
-   "toks": [
-    "conference",
-    "congres",
-    "cuba",
-    "first",
-    "member",
-    "pres",
-    "reaction",
-    "trump"
-   ],
-   "score": 7.85
-  },
   "us:64965508f7ff": {
    "at": 1798487643.6520557,
    "toks": [
