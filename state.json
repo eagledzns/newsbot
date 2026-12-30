@@ -192,37 +192,35 @@
   }
  },
  "coverage": {
-  "2d124a76ab2b": 5,
   "9d510c590f5e": 2,
+  "71f658bb63e5": 4,
+  "2d124a76ab2b": 4,
   "9087e64f073b": 2,
+  "7257f36cf0b4": 6,
   "6d16168e5d3c": 2,
   "82435d2e2888": 5,
-  "06f5e460d5be": 2,
+  "8826cfe47e4a": 2,
   "f125e31fee41": 3,
   "4d12742ba8e9": 4,
   "16dec0fc5d12": 2,
-  "7257f36cf0b4": 4,
-  "f2a8811d3050": 5,
+  "f402f823f61f": 6,
   "34304cd2906b": 4,
-  "71f658bb63e5": 4,
   "6832f1439e81": 2,
-  "f61ec4df86a2": 3,
+  "f2a8811d3050": 4,
   "c8aae4bc3d7f": 2,
-  "802c6bec4a7d": 4,
-  "61a7cd447c85": 3,
   "3341eec8a81e": 4,
+  "725bb2b17b86": 6,
   "448cc79e8517": 2,
-  "8826cfe47e4a": 2,
-  "b6cfefafb880": 2,
+  "7cd2a64a0c1f": 2,
   "6291a7f1f4c8": 2,
   "a6ed899f387d": 2,
-  "adfd8cf7de62": 3,
-  "fb50fe3925ec": 2,
-  "725bb2b17b86": 5,
+  "8f44646fcb79": 2,
   "8915ec63a411": 3,
   "042f9f94f3b8": 5,
   "4f382b95f495": 6,
+  "b6cfefafb880": 2,
   "72bddc61d3ad": 7,
+  "c1d9a1bef41e": 2,
   "836694d5e013": 4,
   "81ca5c18a217": 3,
   "d8b6e5638684": 2,
@@ -231,31 +229,30 @@
   "a398b36f41d5": 2,
   "1237f6507b1b": 2,
   "1c6ca6c0bade": 2,
-  "641e9f9b8cd4": 2,
-  "f402f823f61f": 6,
+  "a3ba0b080a15": 3,
+  "4cb35ec06842": 2,
   "f34e806c43fc": 3,
   "d516f7b9d0bc": 3,
   "5a213f594db4": 2,
   "7bc893dde0b6": 3,
+  "adfd8cf7de62": 3,
   "856c888a437d": 2,
   "576e97bd75bb": 2,
   "e89f4a1e917c": 2,
-  "65fb78f9b960": 4,
   "50cd43bba596": 3,
+  "65fb78f9b960": 4,
   "68d2e31e5878": 3,
   "4f780e68b816": 5,
-  "3d4da3d9a066": 2,
   "9778198ba781": 3,
   "263d40241b57": 2,
-  "98af231eefed": 2,
   "89cbc1d4f404": 2,
+  "98af231eefed": 2,
   "65dff4bfe17f": 4,
   "90e28a053d66": 3,
   "a7c616107cda": 2,
-  "2b1bad53b0fe": 2,
-  "afa74fb09a4a": 3,
   "eb07aa6bc32f": 2,
   "a4e643671ca9": 2,
+  "fccb7eab4e74": 2,
   "fca583d72477": 2,
   "4342f1da9cb3": 2,
   "104f430f87d8": 2,
@@ -264,15 +261,14 @@
   "1f3e1ccd4971": 3,
   "7f679737854d": 3,
   "9680585395ea": 5,
-  "c9d68d5f4bbc": 3,
-  "3eaa1e50d247": 3,
   "bf0e65523f68": 2,
   "3e5b66314d06": 2,
   "5d8eb21b2b96": 2,
   "e5b0192692ca": 2,
   "23b21da5f88a": 2,
+  "3eaa1e50d247": 3,
   "9ac7e130302e": 2,
-  "a3ba0b080a15": 2,
+  "c9d68d5f4bbc": 2,
   "4492b6938329": 2,
   "aee1f3e98c72": 4,
   "06bf37deb393": 2,
@@ -281,36 +277,22 @@
   "7fa8c32f491a": 2,
   "76fce55ff8f0": 2,
   "18629ef0fc47": 2,
+  "680276c64bc7": 4,
   "408d35fed3ab": 2,
   "0a3d75ce72d3": 2,
   "06f4286f0d3f": 2,
   "9d460e672541": 2,
-  "92727be8c741": 2,
   "655f3d5da407": 2,
   "54d0e4099ad1": 2,
   "d675df08f718": 2,
   "65ab132703c8": 2,
   "c47d73ce55d1": 3,
-  "2bce091b7f14": 2,
   "ba0edde3c5bc": 3,
-  "571a270f47b3": 2
+  "2bce091b7f14": 2,
+  "571a270f47b3": 2,
+  "afa74fb09a4a": 2
  },
  "posted": {
-  "vt:4650ea869b3a": {
-   "at": 1798426674.0167809,
-   "toks": [
-    "अलर",
-    "डर",
-    "पर",
-    "पह",
-    "बल",
-    "रक",
-    "रव",
-    "लक",
-    "हस"
-   ],
-   "score": 6.04
-  },
   "vt:7f0daebf6162": {
    "at": 1798427274.480956,
    "toks": [
@@ -16091,59 +16073,50 @@
     "nasıl"
    ],
    "score": 5.62
+  },
+  "71f658bb63e5": {
+   "at": 1798599679.6615708,
+   "toks": [
+    "করেছেন",
+    "খালেদা",
+    "গড়তেই",
+    "জাতীয়তাবাদী",
+    "জিয়া",
+    "দেশ",
+    "নারী",
+    "প্রথম",
+    "প্রধানমন্ত্রী",
+    "বাতিঘ",
+    "বেগম",
+    "মৃত্যুবার্ষিকী",
+    "রাজনীতি"
+   ],
+   "score": 6.33
   }
  },
  "wiki": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
    {
-    "title": "Cuba",
-    "views": 288592,
-    "ratio": 6.5,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Cuba"
-   },
-   {
-    "title": "2026 United States attack on Cuba",
-    "views": 239004,
+    "title": "কিউবা",
+    "views": 989,
     "ratio": 10,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+    "lang": "bn",
+    "link": "https://bn.wikipedia.org/wiki/কিউবা"
    },
    {
-    "title": "Jarman Impey",
-    "views": 146666,
+    "title": "শেখ ফজলুল করিম সেলিম",
+    "views": 821,
     "ratio": 10,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Jarman_Impey"
+    "lang": "bn",
+    "link": "https://bn.wikipedia.org/wiki/শেখ_ফজলুল_করিম_সেলিম"
    },
    {
-    "title": "Miguel Díaz-Canel",
-    "views": 136104,
-    "ratio": 5.9,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Miguel_Díaz-Canel"
-   },
-   {
-    "title": "Fidel Castro",
-    "views": 121038,
-    "ratio": 5.8,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Fidel_Castro"
-   },
-   {
-    "title": "Marco Rubio",
-    "views": 116300,
+    "title": "National Payments Corporation of India",
+    "views": 324263,
     "ratio": 7.6,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Marco_Rubio"
-   },
-   {
-    "title": "Paul Anka",
-    "views": 101907,
-    "ratio": 10,
-    "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/Paul_Anka"
+    "link": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
    }
   ]
  },
@@ -18228,6 +18201,16 @@
     "no"
    ],
    "score": 6.98
+  },
+  "us:08760e91ca22": {
+   "at": 1798599679.6615708,
+   "toks": [
+    "corporation",
+    "india",
+    "national",
+    "payment"
+   ],
+   "score": 7.94
   }
  }
 }
