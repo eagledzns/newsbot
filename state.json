@@ -197,7 +197,7 @@
   }
  },
  "coverage": {
-  "7ff573bdf751": 5,
+  "7ff573bdf751": 6,
   "f264b27bc27f": 3,
   "448cc79e8517": 2,
   "e5023be8d6b7": 2,
@@ -207,30 +207,35 @@
   "1d91120ceb0a": 3,
   "db6bcf80a8a0": 2,
   "5cd698929c51": 2,
-  "57b6e835ef59": 4,
+  "e47a215e3d8f": 3,
   "6e4eee043384": 2,
   "560b68dbeabb": 5,
+  "098c84ae1ae9": 3,
   "13bf7213d63b": 2,
   "2efa07051806": 4,
+  "f8810bf4caaa": 5,
   "ca82479b830e": 2,
   "f6cecaafad07": 3,
+  "ab134601faa6": 3,
+  "9a3381c1a6ce": 3,
   "2a330dc0d672": 3,
   "dfd5263ff51d": 3,
   "265e65b86ec8": 2,
   "932f69d3c705": 3,
-  "f8810bf4caaa": 5,
   "baa742cca232": 2,
   "a1055dd9c20c": 2,
+  "57b6e835ef59": 2,
+  "b312076b09f4": 2,
   "b023c03e2e65": 2,
   "046bac5ff6f9": 3,
   "17e6e9ccda4c": 2,
-  "e47a215e3d8f": 2,
+  "ffbdfd10c36d": 2,
   "ec4259c8b9b8": 2,
-  "9a3381c1a6ce": 3,
   "2d9bbede716e": 3,
-  "818c8d7deed4": 2,
+  "9d1d574c3968": 2,
   "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
+  "4ad97cdd10bc": 2,
   "ca3dfe3e1e94": 2,
   "752e7c385191": 2,
   "7841c4d8a25b": 2,
@@ -238,19 +243,17 @@
   "235268da79d3": 2,
   "ddf64ac8f8d2": 2,
   "ff3f90cc5d0e": 2,
-  "6ae79d3ffeac": 4,
-  "12b1b0cfc570": 2,
+  "5ad8f4ee6e71": 3,
   "25fcf4b159e4": 2,
   "611da3ac9187": 2,
   "7bbb74646a7d": 3,
   "0a6d5243d5a4": 2,
   "0e410a8c1560": 3,
-  "098c84ae1ae9": 2,
   "ee9c6d8033b4": 2,
   "2d589152af10": 3,
   "7c1e73abb3b6": 3,
-  "d12ef2b9efbd": 2,
   "af0822e4fa27": 2,
+  "d12ef2b9efbd": 2,
   "d6135eca7e33": 2,
   "8a5b56bfee4f": 2,
   "9888f24f5727": 2,
@@ -258,11 +261,11 @@
   "8da59b68227c": 2,
   "b3ea7286821e": 3,
   "a65aabeff415": 2,
-  "481d6b0eb719": 4,
   "c5f7afaef4ac": 2,
   "4439cc8db176": 2,
   "a577ba3c159b": 2,
   "5473feebc4b4": 2,
+  "481d6b0eb719": 4,
   "5a213f594db4": 2,
   "25454947f50e": 2,
   "bb6c86e7ccb2": 3,
@@ -277,17 +280,6 @@
   "f645b3aa48e0": 2
  },
  "posted": {
-  "vt:6dee82519d38": {
-   "at": 1798488843.3212814,
-   "toks": [
-    "bölüm",
-    "fragman",
-    "pakize",
-    "uzak",
-    "şehir"
-   ],
-   "score": 5.62
-  },
   "eddf1bc3555a": {
    "at": 1798489143.5638313,
    "toks": [
@@ -14218,6 +14210,23 @@
     "utd"
    ],
    "score": 5.73
+  },
+  "vt:29adbe72d914": {
+   "at": 1798661838.3971422,
+   "toks": [
+    "arteta",
+    "avoid",
+    "dowman",
+    "hint",
+    "league",
+    "more",
+    "new",
+    "playing",
+    "pochettino",
+    "premier",
+    "table"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -16066,6 +16075,30 @@
     "trump"
    ],
    "score": 7.11
+  },
+  "us:69121a40a45c": {
+   "at": 1798661838.3971422,
+   "toks": [
+    "al",
+    "beat",
+    "chief",
+    "club",
+    "crystal",
+    "diriyah",
+    "dougie",
+    "forest",
+    "former",
+    "freedman",
+    "leave",
+    "man",
+    "nottingham",
+    "palace",
+    "push",
+    "saudi",
+    "transfer",
+    "utd"
+   ],
+   "score": 6.03
   }
  }
 }
