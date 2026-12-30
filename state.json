@@ -197,28 +197,29 @@
   }
  },
  "coverage": {
-  "e6e234a7f11e": 4,
-  "f264b27bc27f": 4,
+  "e6e234a7f11e": 3,
+  "afba626c7bb2": 2,
+  "f264b27bc27f": 3,
   "ee784cd30d0a": 2,
+  "5cd698929c51": 2,
   "63ef9ae1087b": 4,
   "adb6511862a6": 2,
   "1831f59fe05d": 2,
   "e5023be8d6b7": 2,
   "5e71b3c10921": 3,
+  "5bafb1305ac6": 3,
   "85af65d35641": 4,
-  "da118d7f2a9e": 3,
   "c993b1803540": 2,
+  "da118d7f2a9e": 3,
   "002351fc3e74": 2,
   "12b1b0cfc570": 3,
   "99ecc9f85009": 2,
   "402f1d93b745": 5,
   "912ee0588f1c": 3,
   "0e410a8c1560": 2,
-  "5bafb1305ac6": 2,
+  "734af111e8cb": 2,
   "3b40ecee9429": 4,
   "5d7b1f8ce660": 2,
-  "d92f68fb59da": 3,
-  "a47a0aa509ce": 3,
   "47d61388ac62": 2,
   "d5870925eae5": 2,
   "64e888070b37": 2,
@@ -226,22 +227,24 @@
   "5021498afaf6": 2,
   "16223693b4c8": 2,
   "5ad8f4ee6e71": 3,
-  "e51dd9c508cb": 4,
   "ac19152d408d": 2,
+  "e51dd9c508cb": 4,
   "d296c8df8b60": 2,
   "d9434f236134": 2,
   "258586c7970b": 2,
   "09a1dd5b7c58": 2,
-  "bc6bf8031168": 2,
   "7bbb74646a7d": 3,
+  "bc6bf8031168": 2,
   "0a6d5243d5a4": 2,
   "97f0268ee0f8": 2,
   "a54833586390": 2,
+  "098c84ae1ae9": 2,
   "c1d29c170b00": 3,
   "ddacd313f39e": 4,
+  "30a5c7b898d4": 2,
   "b7a824d23468": 2,
-  "53e07d61944e": 2,
   "d12ef2b9efbd": 2,
+  "53e07d61944e": 2,
   "1237f6507b1b": 2,
   "2d589152af10": 3,
   "b28308f894f6": 2,
@@ -253,15 +256,14 @@
   "dfd5263ff51d": 3,
   "be98aaaa4bff": 2,
   "9888f24f5727": 2,
-  "066d8d159217": 2,
   "8da59b68227c": 2,
   "094de5ea2b6b": 2,
   "f507bcc4db53": 2,
   "ff3f90cc5d0e": 2,
+  "13bf7213d63b": 3,
   "521f8c7bc49b": 3,
   "a577ba3c159b": 2,
   "d8b6e5638684": 2,
-  "bc2d2e63092b": 2,
   "f645b3aa48e0": 2,
   "896fdde4d345": 2,
   "5a213f594db4": 2,
@@ -285,66 +287,11 @@
   "dd3fc314b874": 2,
   "9e397fcb2404": 2,
   "e5d4a59c8063": 2,
-  "0abee15efff8": 2,
   "e7d5ea664d10": 2,
   "c9d68d5f4bbc": 2,
   "0b8995af1701": 2
  },
  "posted": {
-  "dbd4e78e97af": {
-   "at": 1798473243.2680924,
-   "toks": [
-    "dhaka",
-    "ekattor",
-    "tv",
-    "গ্রেপ্তা",
-    "ঘণ্টায়",
-    "জন",
-    "ঢাকায়",
-    "মাশরাফী",
-    "সংসদ",
-    "সদস্য",
-    "সাবেক"
-   ],
-   "score": 5.82
-  },
-  "vt:867b49543b19": {
-   "at": 1798473243.2680924,
-   "toks": [
-    "gandhi",
-    "live",
-    "lok",
-    "modi",
-    "opposition",
-    "parliament",
-    "pm",
-    "rahul",
-    "sabha",
-    "sansad",
-    "session",
-    "tv",
-    "vs",
-    "winter"
-   ],
-   "score": 6.82
-  },
-  "vt:ab7590859eae": {
-   "at": 1798473243.2680924,
-   "toks": [
-    "clash",
-    "jamuna",
-    "police",
-    "tv",
-    "কার্যালয়",
-    "জাতীয়",
-    "পার্টি",
-    "পুলিশ",
-    "বিক্ষোভকারী",
-    "সংঘর্ষ",
-    "সামন"
-   ],
-   "score": 6.66
-  },
   "39b78931271b": {
    "at": 1798474143.485776,
    "toks": [
@@ -14281,6 +14228,58 @@
     "প্রপ"
    ],
    "score": 6.1
+  },
+  "b4cb7e5606fb": {
+   "at": 1798646217.2597682,
+   "toks": [
+    "ahead",
+    "attorney",
+    "case",
+    "clancy",
+    "conference",
+    "court",
+    "head",
+    "lindsay",
+    "live",
+    "murder",
+    "plymouth",
+    "prepare",
+    "second",
+    "statu",
+    "superior",
+    "trial"
+   ],
+   "score": 5.55
+  },
+  "vt:9f62b8625f91": {
+   "at": 1798646217.2597682,
+   "toks": [
+    "füzelerden",
+    "macerası",
+    "saldırılara",
+    "siber",
+    "yapay",
+    "zekanın"
+   ],
+   "score": 6.03
+  },
+  "vt:9cd9d6fb3a8e": {
+   "at": 1798646217.2597682,
+   "toks": [
+    "advise",
+    "bradford",
+    "change",
+    "check",
+    "credit",
+    "dwp",
+    "payment",
+    "pension",
+    "pip",
+    "resident",
+    "universal",
+    "year"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -16214,6 +16213,22 @@
     "threat"
    ],
    "score": 6.84
+  },
+  "us:f5e9a9a3504a": {
+   "at": 1798646217.2597682,
+   "toks": [
+    "admiral",
+    "cuba",
+    "cuban",
+    "govt",
+    "latest",
+    "next",
+    "reaction",
+    "retired",
+    "unpack",
+    "what"
+   ],
+   "score": 8.3
   }
  }
 }
