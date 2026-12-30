@@ -197,7 +197,7 @@
   }
  },
  "coverage": {
-  "7ff573bdf751": 4,
+  "7ff573bdf751": 5,
   "f264b27bc27f": 3,
   "6cc6bf80541a": 4,
   "1d91120ceb0a": 3,
@@ -225,11 +225,10 @@
   "17e6e9ccda4c": 2,
   "e47a215e3d8f": 2,
   "ec4259c8b9b8": 2,
-  "9a3381c1a6ce": 3,
   "2d9bbede716e": 3,
+  "9a3381c1a6ce": 3,
   "a2114e0e86c4": 2,
   "54adb3117da9": 2,
-  "d3a81d56e238": 2,
   "2a5d0067cc4f": 2,
   "ca3dfe3e1e94": 2,
   "752e7c385191": 2,
@@ -248,14 +247,13 @@
   "b023c03e2e65": 2,
   "0a6d5243d5a4": 2,
   "0e410a8c1560": 3,
-  "c0495f5d897b": 2,
   "098c84ae1ae9": 2,
+  "c0495f5d897b": 2,
   "c14a5ff06f1f": 2,
   "ee9c6d8033b4": 2,
   "2d589152af10": 3,
   "7c1e73abb3b6": 3,
   "d12ef2b9efbd": 2,
-  "af0822e4fa27": 2,
   "d6135eca7e33": 2,
   "8a5b56bfee4f": 2,
   "9888f24f5727": 2,
@@ -281,49 +279,11 @@
   "c1d29c170b00": 2,
   "1e72e3f8c898": 2,
   "c53f146de599": 2,
-  "d5870925eae5": 2,
   "f157649555a3": 2,
+  "d5870925eae5": 2,
   "69c40b641606": 2
  },
  "posted": {
-  "vt:b5be6f0ba103": {
-   "at": 1798485843.1359491,
-   "toks": [
-    "betting",
-    "championship",
-    "dart",
-    "deller",
-    "evening",
-    "headline",
-    "humphrie",
-    "keith",
-    "luke",
-    "monday",
-    "prediction",
-    "ros",
-    "smith",
-    "tip",
-    "treble",
-    "world"
-   ],
-   "score": 6.03
-  },
-  "vt:81976223e601": {
-   "at": 1798485843.1359491,
-   "toks": [
-    "did",
-    "dollar",
-    "hit",
-    "million",
-    "millionaire",
-    "montana",
-    "six",
-    "ticket",
-    "winner",
-    "your"
-   ],
-   "score": 5.62
-  },
   "vt:ee9af9208fc6": {
    "at": 1798486142.949698,
    "toks": [
@@ -14173,6 +14133,40 @@
     "steal"
    ],
    "score": 6.18
+  },
+  "vt:daf4cd140732": {
+   "at": 1798658838.2982137,
+   "toks": [
+    "against",
+    "chelsea",
+    "ezenwata",
+    "fan",
+    "if",
+    "ipswich",
+    "lineup",
+    "must",
+    "preferred",
+    "strikerles",
+    "town",
+    "we"
+   ],
+   "score": 6.59
+  },
+  "vt:b5be6f0ba103": {
+   "at": 1798658838.2982137,
+   "toks": [
+    "betting",
+    "championship",
+    "dart",
+    "day",
+    "odd",
+    "prediction",
+    "ros",
+    "smith",
+    "tip",
+    "world"
+   ],
+   "score": 6.32
   }
  },
  "wiki": {
@@ -16051,6 +16045,24 @@
     "us"
    ],
    "score": 8.07
+  },
+  "us:daf4cd140732": {
+   "at": 1798658838.2982137,
+   "toks": [
+    "against",
+    "chelsea",
+    "ezenwata",
+    "fan",
+    "if",
+    "ipswich",
+    "lineup",
+    "must",
+    "preferred",
+    "strikerles",
+    "town",
+    "we"
+   ],
+   "score": 6.59
   }
  }
 }
