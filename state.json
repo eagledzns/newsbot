@@ -201,20 +201,19 @@
   "f264b27bc27f": 3,
   "448cc79e8517": 2,
   "e5023be8d6b7": 2,
+  "df50cf735495": 7,
   "6cc6bf80541a": 4,
   "9f31ed1a810a": 7,
   "1d91120ceb0a": 3,
   "db6bcf80a8a0": 2,
   "5cd698929c51": 2,
-  "df50cf735495": 7,
+  "b3da6ba4f2ba": 3,
   "6e4eee043384": 2,
   "560b68dbeabb": 5,
   "13bf7213d63b": 2,
   "2efa07051806": 4,
   "ca82479b830e": 2,
-  "f6cecaafad07": 3,
   "806d9d0acc82": 2,
-  "ab134601faa6": 3,
   "2a330dc0d672": 3,
   "dfd5263ff51d": 3,
   "932f69d3c705": 3,
@@ -223,12 +222,13 @@
   "a1055dd9c20c": 2,
   "66df67aa3f78": 2,
   "57b6e835ef59": 2,
+  "b023c03e2e65": 2,
   "046bac5ff6f9": 3,
   "17e6e9ccda4c": 2,
   "e47a215e3d8f": 2,
   "ec4259c8b9b8": 2,
-  "9a3381c1a6ce": 3,
   "2d9bbede716e": 3,
+  "9a3381c1a6ce": 3,
   "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
   "ca3dfe3e1e94": 2,
@@ -242,11 +242,9 @@
   "611da3ac9187": 2,
   "3d76136ae5df": 2,
   "7bbb74646a7d": 3,
-  "b023c03e2e65": 2,
   "0a6d5243d5a4": 2,
   "0e410a8c1560": 3,
   "098c84ae1ae9": 2,
-  "c14a5ff06f1f": 2,
   "ee9c6d8033b4": 2,
   "2d589152af10": 3,
   "7c1e73abb3b6": 3,
@@ -260,13 +258,14 @@
   "b3ea7286821e": 3,
   "6ae79d3ffeac": 2,
   "ff3f90cc5d0e": 2,
+  "481d6b0eb719": 4,
   "c5f7afaef4ac": 2,
   "4439cc8db176": 2,
   "d8b6e5638684": 2,
   "a577ba3c159b": 2,
   "5473feebc4b4": 2,
   "5a213f594db4": 2,
-  "481d6b0eb719": 3,
+  "475f7dc2c1e6": 3,
   "25454947f50e": 2,
   "bb6c86e7ccb2": 3,
   "908be7eceb65": 2,
@@ -275,9 +274,8 @@
   "be98aaaa4bff": 3,
   "c1d29c170b00": 2,
   "1e72e3f8c898": 2,
-  "c53f146de599": 2,
-  "d5870925eae5": 2,
-  "f157649555a3": 2
+  "f157649555a3": 2,
+  "d5870925eae5": 2
  },
  "posted": {
   "vt:e54699cae2ad": {
@@ -14232,6 +14230,42 @@
     "united"
    ],
    "score": 5.62
+  },
+  "vt:2265e0b46c19": {
+   "at": 1798660637.887205,
+   "toks": [
+    "ahead",
+    "aston",
+    "bold",
+    "claim",
+    "clash",
+    "emery",
+    "league",
+    "liverpool",
+    "make",
+    "premier",
+    "title",
+    "unai",
+    "villa"
+   ],
+   "score": 6.03
+  },
+  "vt:72622b7229d3": {
+   "at": 1798660637.887205,
+   "toks": [
+    "akışı",
+    "aralık",
+    "canlı",
+    "dizi",
+    "programları",
+    "spor",
+    "tarihli",
+    "trt",
+    "ve",
+    "yayın",
+    "yıldız"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14261,32 +14295,6 @@
   ]
  },
  "us_posted": {
-  "us:64965508f7ff": {
-   "at": 1798487643.6520557,
-   "toks": [
-    "'simply",
-    "drone",
-    "erupt",
-    "havana",
-    "intolerable'",
-    "offensive",
-    "rubio"
-   ],
-   "score": 6.94
-  },
-  "us:49bda3587409": {
-   "at": 1798487643.6520557,
-   "toks": [
-    "'primitive'",
-    "colonel",
-    "cuba",
-    "drone",
-    "explain",
-    "retired",
-    "why"
-   ],
-   "score": 6.74
-  },
   "us:5c8c5bcd7cf2": {
    "at": 1798489143.5638313,
    "toks": [
@@ -16093,6 +16101,19 @@
     "xabi"
    ],
    "score": 6.03
+  },
+  "us:9b3842197434": {
+   "at": 1798660637.887205,
+   "toks": [
+    "'effectively",
+    "action",
+    "cuba",
+    "fareed",
+    "justify",
+    "lied'",
+    "trump"
+   ],
+   "score": 7.11
   }
  }
 }
