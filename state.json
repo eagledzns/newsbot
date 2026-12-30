@@ -197,23 +197,27 @@
   }
  },
  "coverage": {
-  "7ff573bdf751": 6,
+  "7ff573bdf751": 5,
   "f264b27bc27f": 3,
-  "448cc79e8517": 2,
   "e5023be8d6b7": 2,
+  "448cc79e8517": 2,
   "6cc6bf80541a": 4,
-  "1d91120ceb0a": 3,
   "85af65d35641": 7,
+  "1d91120ceb0a": 3,
   "db6bcf80a8a0": 2,
   "5cd698929c51": 2,
   "c3a44c5041d7": 2,
   "df50cf735495": 6,
   "13bf7213d63b": 2,
-  "b7d43888f6a4": 2,
+  "b3da6ba4f2ba": 3,
   "6e4eee043384": 2,
+  "b7d43888f6a4": 2,
+  "7b710a4960cf": 2,
+  "307c05c90e5b": 2,
   "560b68dbeabb": 4,
+  "9786b23be42b": 2,
+  "d8ecfce0b334": 2,
   "ca82479b830e": 2,
-  "f6cecaafad07": 3,
   "0e410a8c1560": 3,
   "5021498afaf6": 3,
   "2a330dc0d672": 3,
@@ -239,6 +243,8 @@
   "2d9bbede716e": 3,
   "7dd8c398d505": 2,
   "9d1d574c3968": 2,
+  "54adb3117da9": 2,
+  "d3a81d56e238": 2,
   "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
   "8b13dd5ef83e": 2,
@@ -248,13 +254,14 @@
   "235268da79d3": 2,
   "ddf64ac8f8d2": 2,
   "ff3f90cc5d0e": 2,
+  "12b1b0cfc570": 2,
   "5ad8f4ee6e71": 3,
+  "d9434f236134": 2,
   "611da3ac9187": 2,
   "7bbb74646a7d": 3,
   "0a6d5243d5a4": 2,
   "ee9c6d8033b4": 2,
   "2d589152af10": 3,
-  "12b1b0cfc570": 2,
   "7c1e73abb3b6": 3,
   "d12ef2b9efbd": 2,
   "d6135eca7e33": 2,
@@ -272,51 +279,12 @@
   "25454947f50e": 2,
   "bb6c86e7ccb2": 3,
   "fcddbb1a9024": 3,
-  "475f7dc2c1e6": 2,
   "be98aaaa4bff": 3,
   "c1d29c170b00": 2,
   "1e72e3f8c898": 2,
   "f157649555a3": 2
  },
  "posted": {
-  "vt:271f13b0f9bc": {
-   "at": 1798490043.4414208,
-   "toks": [
-    "27th",
-    "championship",
-    "dart",
-    "day",
-    "december",
-    "humphrie",
-    "live",
-    "luke",
-    "order",
-    "play",
-    "preview",
-    "world"
-   ],
-   "score": 6.03
-  },
-  "vt:2bf02ee0711e": {
-   "at": 1798490043.4414208,
-   "toks": [
-    "age",
-    "beauty",
-    "christma",
-    "flout",
-    "kate",
-    "middleton",
-    "moment",
-    "old",
-    "princes",
-    "rare",
-    "rebelliou",
-    "royal",
-    "rule",
-    "surprise"
-   ],
-   "score": 5.62
-  },
   "vt:a1fe8fee1f00": {
    "at": 1798490343.6559126,
    "toks": [
@@ -14171,6 +14139,22 @@
     "table"
    ],
    "score": 6.32
+  },
+  "vt:2cd2088171b7": {
+   "at": 1798663038.5218537,
+   "toks": [
+    "channel",
+    "live",
+    "man",
+    "manchester",
+    "stream",
+    "sunderland",
+    "tv",
+    "united",
+    "vs",
+    "𝐒𝐓ream"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
