@@ -201,25 +201,24 @@
   "7ff573bdf751": 5,
   "070f59bd1f81": 2,
   "e5023be8d6b7": 2,
-  "a2619e20c441": 7,
   "eca76b37772a": 5,
   "7c1e73abb3b6": 2,
+  "a2619e20c441": 7,
   "9e37d2aa1526": 2,
   "12b1b0cfc570": 3,
-  "5ad8f4ee6e71": 4,
   "6cc6bf80541a": 4,
   "481d6b0eb719": 4,
   "13bf7213d63b": 4,
+  "3d76136ae5df": 3,
   "6e4eee043384": 3,
   "dc764c50a609": 2,
   "402f1d93b745": 5,
-  "f264b27bc27f": 2,
-  "2d589152af10": 3,
   "cebb9fa3a604": 2,
+  "2d589152af10": 3,
   "d410ae00e3d9": 2,
   "b3ea7286821e": 4,
-  "b7d43888f6a4": 2,
   "afe0742b3b4b": 2,
+  "b7d43888f6a4": 2,
   "dfd5263ff51d": 3,
   "8740ebc91ec5": 2,
   "475f7dc2c1e6": 2,
@@ -262,9 +261,8 @@
   "d3a81d56e238": 2,
   "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
-  "8b13dd5ef83e": 2,
-  "4ad97cdd10bc": 2,
   "bb6c86e7ccb2": 4,
+  "8b13dd5ef83e": 2,
   "752e7c385191": 2,
   "baa742cca232": 2,
   "ff3f90cc5d0e": 2,
@@ -286,45 +284,6 @@
   "be98aaaa4bff": 2
  },
  "posted": {
-  "vt:0a49fdc4038e": {
-   "at": 1798499071.28937,
-   "toks": [
-    "bdo",
-    "cm",
-    "sdm",
-    "आए",
-    "इतन",
-    "इल",
-    "कमल",
-    "कर",
-    "घबर",
-    "जन",
-    "टस",
-    "तर",
-    "नह",
-    "पर",
-    "रह"
-   ],
-   "score": 6.32
-  },
-  "vt:e5ce53bfd99a": {
-   "at": 1798499071.28937,
-   "toks": [
-    "bbcnew",
-    "could",
-    "cuban",
-    "find",
-    "get",
-    "hard",
-    "havana",
-    "information",
-    "it",
-    "strike",
-    "us",
-    "why"
-   ],
-   "score": 6.06
-  },
   "vt:5de9a9629255": {
    "at": 1798499670.8615887,
    "toks": [
@@ -14186,6 +14145,44 @@
     "স্বরাষ্ট্রমন্ত্রী"
    ],
    "score": 6.64
+  },
+  "vt:4919b9d9ce69": {
+   "at": 1798672065.853785,
+   "toks": [
+    "bbc",
+    "cuba",
+    "donald",
+    "drone",
+    "iran",
+    "new",
+    "suggest",
+    "supplied",
+    "trump"
+   ],
+   "score": 6.55
+  },
+  "vt:a788a9a3b8d3": {
+   "at": 1798672065.853785,
+   "toks": [
+    "bowl",
+    "cfp",
+    "college",
+    "dame",
+    "football",
+    "iowa",
+    "lead",
+    "miami",
+    "notre",
+    "odd",
+    "pick",
+    "playoff",
+    "prediction",
+    "schedule",
+    "slate",
+    "strong",
+    "utah"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
