@@ -10,11 +10,6 @@
    "desc": "Bangladesh plans more CCTV cameras, district drug-testing labs, cybercrime upgrades and recruitment of 10,000 constables and 4,000 sub-inspectors.",
    "ts": 1798360225
   },
-  "https://www.nutshelltoday.com/article/life-knows-nothing-of-years": {
-   "title": "Life knows nothing of years",
-   "desc": "A year-end reflection on unrest, elections, political desperation and fading memories in Bangladesh.",
-   "ts": 1798357565
-  },
   "https://www.nutshelltoday.com/article/bangladesh-pilot-digital-health-system-ehealth-cards": {
    "title": "Tk 470 Crore Plan for One Pilot Digital Health System",
    "desc": "Bangladesh plans a Tk 470.09 crore pilot digital health system to issue e-health cards to 1.64 crore people across six districts by 2029.",
@@ -213,21 +208,21 @@
  },
  "coverage": {
   "3f4d926a8119": 3,
-  "fcddbb1a9024": 6,
+  "4f382b95f495": 5,
+  "fcddbb1a9024": 5,
+  "3eaa1e50d247": 4,
   "3b6b7d52572e": 5,
-  "53d14f0e6e19": 3,
-  "481d6b0eb719": 5,
   "af072ac81c43": 5,
   "fc7c43dffce8": 3,
   "85af65d35641": 5,
-  "2ea1eaf52c3f": 2,
+  "06bf37deb393": 3,
   "f2a8811d3050": 6,
+  "481d6b0eb719": 5,
   "734af111e8cb": 2,
   "094de5ea2b6b": 4,
   "6832f1439e81": 2,
   "2b16f20a9dfa": 2,
-  "4f382b95f495": 4,
-  "3eaa1e50d247": 3,
+  "a7c616107cda": 3,
   "b6cfefafb880": 5,
   "042f9f94f3b8": 4,
   "ee784cd30d0a": 2,
@@ -237,18 +232,18 @@
   "475f7dc2c1e6": 3,
   "407000b6bd33": 2,
   "34304cd2906b": 4,
-  "896fdde4d345": 2,
+  "33c3139e116e": 2,
   "2825118f7e72": 2,
   "be98aaaa4bff": 3,
   "ddacd313f39e": 2,
   "9888f24f5727": 3,
   "5a213f594db4": 2,
-  "06bf37deb393": 3,
   "4993ad5e595a": 2,
+  "f61ec4df86a2": 2,
   "1e72e3f8c898": 2,
   "c7b67865e648": 2,
   "855f6ce7f6eb": 2,
-  "cc278dd51754": 2,
+  "2ea1eaf52c3f": 2,
   "331594cc781b": 2,
   "fb5490360132": 2,
   "1cf364241798": 4,
@@ -259,19 +254,21 @@
   "c1d9a1bef41e": 3,
   "08b63d7ddb31": 3,
   "90e28a053d66": 4,
+  "6f27d20297d1": 2,
   "8281e86ff5c1": 2,
+  "4439cc8db176": 2,
+  "4d12742ba8e9": 3,
   "7fbae6fc684a": 2,
   "bc2d2e63092b": 2,
-  "f61ec4df86a2": 2,
-  "55538cab1fbe": 2,
   "dd2d6335ee6d": 3,
   "1c6ca6c0bade": 3,
+  "448cc79e8517": 2,
   "5737d3f84a68": 2,
   "a12ff5c3a516": 2,
   "cb8a2185d86f": 3,
+  "322bc118a9ef": 2,
   "cad7d5621662": 2,
   "06f4286f0d3f": 2,
-  "4d12742ba8e9": 3,
   "3498a67541c9": 2,
   "8915ec63a411": 3,
   "d516f7b9d0bc": 3,
@@ -285,9 +282,7 @@
   "b907341dbf5e": 2,
   "aee1f3e98c72": 6,
   "adfd8cf7de62": 3,
-  "9ac7e130302e": 3,
   "e89f4a1e917c": 2,
-  "5d3cde21d9ad": 2,
   "50cd43bba596": 3,
   "65fb78f9b960": 4,
   "263d40241b57": 2,
@@ -303,6 +298,7 @@
   "7f679737854d": 3,
   "ff3b70d9b8cb": 2,
   "e0bc9554048a": 2,
+  "9ac7e130302e": 3,
   "9778198ba781": 2,
   "c9d68d5f4bbc": 3,
   "32c118cafacf": 2,
@@ -315,49 +311,11 @@
   "7fa8c32f491a": 2,
   "680276c64bc7": 4,
   "92727be8c741": 2,
-  "0664fad9ea43": 2,
   "d675df08f718": 2,
   "7370c380b5c9": 2,
   "9d460e672541": 2
  },
  "posted": {
-  "vt:1ab0a183841a": {
-   "at": 1798443806.6157854,
-   "toks": [
-    "benapole",
-    "somoy",
-    "tv",
-    "অনুপ্রবেশ",
-    "আ'লীগ",
-    "কঠো",
-    "কার্যক্রম",
-    "ঠেকা",
-    "নিরাপত্তা",
-    "নিষিদ্ধ",
-    "বেনাপোল",
-    "সীমান্"
-   ],
-   "score": 6.1
-  },
-  "vt:f1dcd732a36e": {
-   "at": 1798443806.6157854,
-   "toks": [
-    "hafiz",
-    "uddin",
-    "অরাজকতা",
-    "এলাকা",
-    "ঘুর",
-    "নির্লজ্জ",
-    "ফুলিয়",
-    "বুক",
-    "বেড়া",
-    "মতো",
-    "সীমান্ত",
-    "সৃষ্টিকারী",
-    "স্পিকা"
-   ],
-   "score": 6.04
-  },
   "50a8464a3042": {
    "at": 1798444106.988475,
    "toks": [
@@ -15508,6 +15466,43 @@
     "وتقارير"
    ],
    "score": 5.62
+  },
+  "vt:8f75813c5570": {
+   "at": 1798616797.0915363,
+   "toks": [
+    "74x",
+    "bse",
+    "but",
+    "defence",
+    "different",
+    "engineering",
+    "ipo",
+    "list",
+    "nse",
+    "premium",
+    "sagar",
+    "share",
+    "story",
+    "subscription",
+    "tell"
+   ],
+   "score": 5.62
+  },
+  "vt:14724226c074": {
+   "at": 1798616797.0915363,
+   "toks": [
+    "appeal",
+    "boost",
+    "budget",
+    "gulf",
+    "newspaper",
+    "property",
+    "sector",
+    "sharjah",
+    "srerd",
+    "today"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -17441,6 +17436,21 @@
     "wemby"
    ],
    "score": 6.32
+  },
+  "us:4c4311684121": {
+   "at": 1798616797.0915363,
+   "toks": [
+    "believe",
+    "bench",
+    "can't",
+    "cooper",
+    "did",
+    "flagg",
+    "just",
+    "mav",
+    "what"
+   ],
+   "score": 7.56
   }
  }
 }
