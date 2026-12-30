@@ -197,36 +197,37 @@
   }
  },
  "coverage": {
-  "7ff573bdf751": 5,
+  "7ff573bdf751": 4,
   "f264b27bc27f": 3,
   "6cc6bf80541a": 4,
   "1d91120ceb0a": 3,
   "db6bcf80a8a0": 2,
   "5cd698929c51": 2,
   "df50cf735495": 7,
-  "dfcc168bdadf": 3,
+  "13bf7213d63b": 2,
   "560b68dbeabb": 4,
   "2efa07051806": 4,
   "a3f0d6d04c4e": 5,
   "ca82479b830e": 2,
   "fcddbb1a9024": 4,
-  "9a3381c1a6ce": 3,
   "2a330dc0d672": 3,
   "dfd5263ff51d": 3,
   "e5023be8d6b7": 2,
+  "57b6e835ef59": 3,
   "932f69d3c705": 3,
   "f8810bf4caaa": 5,
   "752e7c385191": 3,
   "1831f59fe05d": 2,
   "a1055dd9c20c": 2,
+  "66df67aa3f78": 2,
   "046bac5ff6f9": 3,
   "17e6e9ccda4c": 2,
   "e47a215e3d8f": 2,
   "ec4259c8b9b8": 2,
+  "9a3381c1a6ce": 3,
   "2d9bbede716e": 3,
   "f6cecaafad07": 2,
   "a2114e0e86c4": 2,
-  "67d930aa3f68": 2,
   "54adb3117da9": 2,
   "d3a81d56e238": 2,
   "2a5d0067cc4f": 2,
@@ -238,32 +239,31 @@
   "baa742cca232": 2,
   "64e888070b37": 2,
   "ddf64ac8f8d2": 2,
+  "0e410a8c1560": 3,
   "d9434f236134": 2,
   "25fcf4b159e4": 2,
   "611da3ac9187": 2,
-  "f3bd68796269": 2,
   "3d76136ae5df": 2,
   "b023c03e2e65": 2,
   "7bbb74646a7d": 3,
   "0a6d5243d5a4": 2,
   "2d589152af10": 4,
-  "c0495f5d897b": 2,
   "098c84ae1ae9": 2,
+  "c0495f5d897b": 2,
   "c14a5ff06f1f": 2,
   "ee9c6d8033b4": 2,
-  "0e410a8c1560": 2,
   "7c1e73abb3b6": 3,
   "d12ef2b9efbd": 2,
+  "af0822e4fa27": 2,
   "b28308f894f6": 2,
   "d6135eca7e33": 2,
   "8a5b56bfee4f": 2,
   "9888f24f5727": 2,
   "ed9ca71749a1": 2,
-  "13bf7213d63b": 2,
+  "f645b3aa48e0": 3,
   "8da59b68227c": 2,
-  "b3ea7286821e": 3,
   "6ae79d3ffeac": 2,
-  "f507bcc4db53": 2,
+  "b3ea7286821e": 3,
   "ff3f90cc5d0e": 2,
   "c5f7afaef4ac": 2,
   "4439cc8db176": 2,
@@ -271,56 +271,21 @@
   "a577ba3c159b": 2,
   "5473feebc4b4": 2,
   "5a213f594db4": 2,
+  "1b396bb638b3": 3,
   "25454947f50e": 2,
   "481d6b0eb719": 3,
   "908be7eceb65": 2,
   "a2619e20c441": 3,
   "be98aaaa4bff": 3,
   "bb6c86e7ccb2": 2,
-  "28cd831c5598": 3,
   "c1d29c170b00": 2,
   "1e72e3f8c898": 2,
   "c53f146de599": 2,
-  "7c2c3511ce41": 2,
-  "b312076b09f4": 2,
-  "f157649555a3": 2,
   "d5870925eae5": 2,
-  "69c40b641606": 2,
-  "9e94fb360dd2": 2
+  "f157649555a3": 2,
+  "69c40b641606": 2
  },
  "posted": {
-  "vt:7c48104f3c32": {
-   "at": 1798484943.2711022,
-   "toks": [
-    "bangladesh",
-    "bbcnew",
-    "denied",
-    "entry",
-    "hasina",
-    "into",
-    "ousted",
-    "pm",
-    "she",
-    "sheikh",
-    "wa"
-   ],
-   "score": 6.05
-  },
-  "vt:be370ab3200d": {
-   "at": 1798484943.2711022,
-   "toks": [
-    "attempt",
-    "bangladesh",
-    "denied",
-    "entry",
-    "exile",
-    "first",
-    "hasina",
-    "sheikh",
-    "since"
-   ],
-   "score": 5.62
-  },
   "vt:e8975de9c6e7": {
    "at": 1798485243.5861328,
    "toks": [
@@ -14233,6 +14198,17 @@
     "vs"
    ],
    "score": 5.62
+  },
+  "vt:d9c7761c5ec9": {
+   "at": 1798657938.1150236,
+   "toks": [
+    "devrede",
+    "gülay",
+    "için",
+    "sefa",
+    "trabzonspor"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14262,20 +14238,6 @@
   ]
  },
  "us_posted": {
-  "us:fa07e2018098": {
-   "at": 1798484943.2711022,
-   "toks": [
-    "all",
-    "country",
-    "cuba",
-    "diplomat",
-    "fm",
-    "leave",
-    "ordering",
-    "us"
-   ],
-   "score": 8.48
-  },
   "us:3fb767157d5e": {
    "at": 1798487043.5976272,
    "toks": [
