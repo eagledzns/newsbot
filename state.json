@@ -208,17 +208,18 @@
   "13bf7213d63b": 2,
   "2efa07051806": 4,
   "a3f0d6d04c4e": 5,
+  "ea0f78367b63": 3,
   "ca82479b830e": 2,
   "fcddbb1a9024": 4,
   "2a330dc0d672": 3,
   "dfd5263ff51d": 3,
   "e5023be8d6b7": 2,
-  "57b6e835ef59": 3,
   "932f69d3c705": 3,
   "f8810bf4caaa": 5,
   "1831f59fe05d": 2,
   "a1055dd9c20c": 2,
   "66df67aa3f78": 2,
+  "57b6e835ef59": 2,
   "53ee30b40bc2": 2,
   "046bac5ff6f9": 3,
   "17e6e9ccda4c": 2,
@@ -226,7 +227,6 @@
   "ec4259c8b9b8": 2,
   "9a3381c1a6ce": 3,
   "2d9bbede716e": 3,
-  "f6cecaafad07": 2,
   "a2114e0e86c4": 2,
   "54adb3117da9": 2,
   "d3a81d56e238": 2,
@@ -244,8 +244,8 @@
   "25fcf4b159e4": 2,
   "611da3ac9187": 2,
   "3d76136ae5df": 2,
-  "b023c03e2e65": 2,
   "7bbb74646a7d": 3,
+  "b023c03e2e65": 2,
   "0a6d5243d5a4": 2,
   "0e410a8c1560": 3,
   "c0495f5d897b": 2,
@@ -267,7 +267,6 @@
   "ff3f90cc5d0e": 2,
   "c5f7afaef4ac": 2,
   "4439cc8db176": 2,
-  "bb6c86e7ccb2": 3,
   "d8b6e5638684": 2,
   "a577ba3c159b": 2,
   "5473feebc4b4": 2,
@@ -275,49 +274,18 @@
   "1b396bb638b3": 3,
   "25454947f50e": 2,
   "481d6b0eb719": 3,
+  "bb6c86e7ccb2": 3,
   "908be7eceb65": 2,
   "a2619e20c441": 3,
   "be98aaaa4bff": 3,
   "c1d29c170b00": 2,
   "1e72e3f8c898": 2,
   "c53f146de599": 2,
-  "f157649555a3": 2,
   "d5870925eae5": 2,
+  "f157649555a3": 2,
   "69c40b641606": 2
  },
  "posted": {
-  "vt:1562eb3f6d9c": {
-   "at": 1798485542.8023934,
-   "toks": [
-    "'unrelate'",
-    "against",
-    "ask",
-    "can't",
-    "case",
-    "court",
-    "doj",
-    "her",
-    "judge",
-    "keep",
-    "reye",
-    "ruling",
-    "so",
-    "trump"
-   ],
-   "score": 5.62
-  },
-  "vt:1aa225e7e387": {
-   "at": 1798485542.8023934,
-   "toks": [
-    "bitcoin",
-    "crypto",
-    "like",
-    "robinhood",
-    "sale",
-    "trade"
-   ],
-   "score": 5.62
-  },
   "vt:b5be6f0ba103": {
    "at": 1798485843.1359491,
    "toks": [
@@ -14189,6 +14157,22 @@
     "wednesday"
    ],
    "score": 5.62
+  },
+  "vt:7c6552205c00": {
+   "at": 1798658537.9423497,
+   "toks": [
+    "ai",
+    "bbc",
+    "code",
+    "did",
+    "google",
+    "hacker",
+    "how",
+    "new",
+    "secret",
+    "steal"
+   ],
+   "score": 6.18
   }
  },
  "wiki": {
