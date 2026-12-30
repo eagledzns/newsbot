@@ -202,9 +202,9 @@
   "070f59bd1f81": 2,
   "e5023be8d6b7": 2,
   "34da0914ec87": 2,
+  "eca76b37772a": 5,
   "a2619e20c441": 7,
   "f264b27bc27f": 3,
-  "eca76b37772a": 5,
   "9e37d2aa1526": 2,
   "12b1b0cfc570": 3,
   "6cc6bf80541a": 4,
@@ -213,13 +213,14 @@
   "6e4eee043384": 3,
   "dc764c50a609": 2,
   "402f1d93b745": 5,
-  "cebb9fa3a604": 2,
   "2d589152af10": 3,
+  "cebb9fa3a604": 2,
   "d410ae00e3d9": 2,
   "b3ea7286821e": 4,
   "afe0742b3b4b": 2,
   "b7d43888f6a4": 2,
   "8740ebc91ec5": 2,
+  "e88e1c175f9a": 2,
   "475f7dc2c1e6": 2,
   "5f09dfad7735": 2,
   "97f0268ee0f8": 3,
@@ -262,8 +263,8 @@
   "d3a81d56e238": 2,
   "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
-  "8b13dd5ef83e": 2,
   "bb6c86e7ccb2": 4,
+  "8b13dd5ef83e": 2,
   "752e7c385191": 2,
   "baa742cca232": 2,
   "ff3f90cc5d0e": 2,
@@ -285,40 +286,6 @@
   "be98aaaa4bff": 2
  },
  "posted": {
-  "vt:aec81bb56fe7": {
-   "at": 1798501471.056547,
-   "toks": [
-    "amato",
-    "américa",
-    "ana",
-    "die",
-    "ex",
-    "gabriela",
-    "julián",
-    "quiñone",
-    "striker",
-    "wife"
-   ],
-   "score": 5.73
-  },
-  "vt:4bc7d972de1c": {
-   "at": 1798501471.056547,
-   "toks": [
-    "combat",
-    "compensation",
-    "injurie",
-    "law",
-    "medically",
-    "related",
-    "retired",
-    "retirement",
-    "sign",
-    "trump",
-    "upping",
-    "veteran"
-   ],
-   "score": 5.62
-  },
   "vt:a038c99a29af": {
    "at": 1798501770.8433225,
    "toks": [
@@ -14250,6 +14217,43 @@
     "schedule",
     "spread",
     "tart"
+   ],
+   "score": 5.62
+  },
+  "vt:bb957c4043a7": {
+   "at": 1798674465.5475473,
+   "toks": [
+    "among",
+    "bairstow",
+    "edition",
+    "honour",
+    "jonny",
+    "king",
+    "lando",
+    "list",
+    "norri",
+    "recognised",
+    "sport",
+    "star",
+    "year"
+   ],
+   "score": 6.03
+  },
+  "vt:97731034f8cf": {
+   "at": 1798674465.5475473,
+   "toks": [
+    "allow",
+    "approval",
+    "block",
+    "construction",
+    "effort",
+    "golf",
+    "holding",
+    "judge",
+    "project",
+    "reject",
+    "trump",
+    "vote"
    ],
    "score": 5.62
   }
