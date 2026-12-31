@@ -213,9 +213,9 @@
  },
  "coverage": {
   "60c5ea715fbf": 3,
-  "86a5520e5efa": 3,
-  "a95f36f2aec9": 3,
   "753c5a7d7163": 3,
+  "6264b33a1610": 4,
+  "a95f36f2aec9": 2,
   "38de54f8a86f": 3,
   "21f04ebfae21": 2,
   "7edf131eb3cb": 2,
@@ -227,16 +227,17 @@
   "c05215fce5e0": 4,
   "cad5bde1bdca": 2,
   "99707143a5d1": 2,
+  "208ef326ffd8": 3,
+  "85c6774dd5be": 3,
   "54cc447e21e8": 3,
   "6abfcda1aa09": 3,
+  "1bb657e66b4f": 2,
   "79355ed7f5b6": 2,
   "22f3e48cce40": 3,
-  "1bb657e66b4f": 2,
   "3747a9b35df1": 3,
   "a9c40696b9d8": 4,
   "1c6391ace575": 4,
   "6f624f37b1c0": 2,
-  "e091a4500861": 3,
   "422c483dbca1": 3,
   "36ff5342f7f3": 3,
   "1b8ad4e03e57": 4,
@@ -248,28 +249,26 @@
   "4260b4d71ef1": 2,
   "d27394ab3423": 3,
   "592aeaf2e9ce": 2,
-  "f24c68c5ffb1": 2,
   "f1e663ec9d18": 2,
   "935fb2511128": 2,
-  "cf85a2ba4425": 3,
   "bad8025a3b1d": 2,
   "cd0ac3efd9e5": 2,
+  "cf85a2ba4425": 3,
   "b2d863375f5f": 2,
   "a8a53c579a66": 2,
   "068367f3e317": 4,
   "648b37930be8": 4,
   "89cc41762423": 2,
   "e5023be8d6b7": 3,
-  "9c39ec12506b": 2,
   "f96e0acbddf7": 2,
+  "9c39ec12506b": 2,
   "1c0a21ffd021": 3,
-  "b381baba04fe": 2,
   "8bb196dadf8c": 2,
   "170a6837342f": 2,
   "27fcfe66462b": 2,
   "fca1224c73e2": 3,
   "e91894b040d6": 2,
-  "3914a85c177e": 2,
+  "21e5ba34d288": 2,
   "3c5eedf73900": 2,
   "8ff7d56b0745": 5,
   "ae0dce920988": 2,
@@ -279,7 +278,6 @@
   "27023c1b6bf6": 2,
   "36c49a478af5": 2,
   "9c7f1c03fcb5": 4,
-  "c6a97439746d": 4,
   "6139d2407c4d": 4,
   "25259aabb6ca": 2,
   "410708b8b420": 2,
@@ -287,11 +285,12 @@
   "01b205062776": 2,
   "a1c888f4afeb": 2,
   "b8b3f2935dca": 3,
-  "85c6774dd5be": 2,
   "83d041bed0d1": 2,
+  "e091a4500861": 2,
   "5740294d30d7": 2,
   "28edf4a9565c": 2,
   "fdc885ec28dd": 2,
+  "c6a97439746d": 3,
   "487525048865": 2,
   "5f16c284fc45": 2,
   "bc797103aaf0": 2,
@@ -311,46 +310,14 @@
   "defb09184672": 2,
   "312417ea693f": 3,
   "8266f892db46": 2,
+  "644c0bc6f01a": 2,
   "4a5da006b947": 2,
   "47ae302fea18": 2,
-  "aef850194f14": 2,
   "0a6c0387e9d1": 2,
   "4f0605eb94de": 2,
   "8da59b68227c": 2
  },
  "posted": {
-  "vt:2118de54aed2": {
-   "at": 1798576564.501301,
-   "toks": [
-    "college",
-    "expert",
-    "football",
-    "game",
-    "on3",
-    "playoff",
-    "predict",
-    "quarterfinal",
-    "score",
-    "winner"
-   ],
-   "score": 5.62
-  },
-  "vt:ae2545f5adc5": {
-   "at": 1798576564.501301,
-   "toks": [
-    "add",
-    "advice",
-    "drop",
-    "fantasy",
-    "football",
-    "player",
-    "today",
-    "waiver",
-    "week",
-    "wire"
-   ],
-   "score": 5.62
-  },
   "vt:bfa053dc7f56": {
    "at": 1798576864.9468575,
    "toks": [
@@ -12754,6 +12721,46 @@
     "sonuçları"
    ],
    "score": 5.62
+  },
+  "vt:b964704a1816": {
+   "at": 1798749521.9546194,
+   "toks": [
+    "düzenlemesi",
+    "galata",
+    "gazze",
+    "güzergahı",
+    "imirzalıoğlu",
+    "kapanacak",
+    "kaçta",
+    "kenan",
+    "köprüsü",
+    "nerede",
+    "noktaları",
+    "ocak",
+    "saat",
+    "taşıma",
+    "toplanma",
+    "toplu",
+    "trafiğe",
+    "ve",
+    "yollar",
+    "yürüyüş",
+    "yürüyüşü"
+   ],
+   "score": 5.62
+  },
+  "vt:5a6367324cda": {
+   "at": 1798749521.9546194,
+   "toks": [
+    "burak",
+    "kerem",
+    "oğulları",
+    "sildiler",
+    "tableti",
+    "önündeki",
+    "özçivit"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14373,6 +14380,19 @@
     "win"
    ],
    "score": 7.62
+  },
+  "us:774474b73b6b": {
+   "at": 1798749521.9546194,
+   "toks": [
+    "ending",
+    "final",
+    "intense",
+    "minute",
+    "rocket",
+    "vs",
+    "warrior"
+   ],
+   "score": 8.46
   }
  }
 }
