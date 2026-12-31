@@ -199,11 +199,11 @@
  "coverage": {
   "e6e234a7f11e": 7,
   "7ff573bdf751": 5,
+  "34da0914ec87": 2,
   "070f59bd1f81": 2,
   "e5023be8d6b7": 2,
-  "34da0914ec87": 2,
-  "a2619e20c441": 7,
   "eca76b37772a": 5,
+  "a2619e20c441": 7,
   "9e37d2aa1526": 2,
   "12b1b0cfc570": 3,
   "c0728bb468ea": 2,
@@ -214,8 +214,9 @@
   "dc764c50a609": 2,
   "402f1d93b745": 5,
   "f264b27bc27f": 2,
-  "cebb9fa3a604": 2,
+  "1a21e3326a23": 2,
   "2d589152af10": 3,
+  "cebb9fa3a604": 2,
   "d410ae00e3d9": 2,
   "b3ea7286821e": 4,
   "afe0742b3b4b": 2,
@@ -244,6 +245,7 @@
   "444df8a1d952": 2,
   "f31877ca7f77": 2,
   "9ea929f02576": 2,
+  "2b16f20a9dfa": 2,
   "8e1ed68199ca": 2,
   "f8810bf4caaa": 4,
   "611da3ac9187": 3,
@@ -267,9 +269,9 @@
   "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
   "bb6c86e7ccb2": 4,
-  "752e7c385191": 2,
   "8b13dd5ef83e": 2,
   "4ad97cdd10bc": 2,
+  "752e7c385191": 2,
   "baa742cca232": 2,
   "ff3f90cc5d0e": 2,
   "932f69d3c705": 2,
@@ -282,33 +284,13 @@
   "ee9c6d8033b4": 2,
   "ed9ca71749a1": 2,
   "491e25a50b21": 2,
-  "2efa07051806": 2,
   "25454947f50e": 2,
+  "2efa07051806": 2,
   "fcddbb1a9024": 3,
   "c1d29c170b00": 2,
   "be98aaaa4bff": 2
  },
  "posted": {
-  "vt:74bc3e27aaa9": {
-   "at": 1798503271.1609461,
-   "toks": [
-    "actor",
-    "auto",
-    "definition",
-    "gonna",
-    "grand",
-    "he",
-    "it",
-    "me",
-    "not",
-    "play",
-    "that",
-    "theft",
-    "time",
-    "wasted"
-   ],
-   "score": 6.03
-  },
   "vt:b7ee1c5e108a": {
    "at": 1798503870.858989,
    "toks": [
@@ -14262,6 +14244,32 @@
     "يكتب"
    ],
    "score": 5.62
+  },
+  "vt:4a6f30052eec": {
+   "at": 1798676264.8633785,
+   "toks": [
+    "akişi",
+    "akışı",
+    "aralik",
+    "atv",
+    "bugün",
+    "diziler",
+    "kanal",
+    "listesi",
+    "ne",
+    "now",
+    "show",
+    "star",
+    "televizyonda",
+    "trt",
+    "tv",
+    "tv8",
+    "var",
+    "ve",
+    "yayin",
+    "yayın"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14291,26 +14299,6 @@
   ]
  },
  "us_posted": {
-  "us:74bc3e27aaa9": {
-   "at": 1798503271.1609461,
-   "toks": [
-    "actor",
-    "auto",
-    "definition",
-    "gonna",
-    "grand",
-    "he",
-    "it",
-    "me",
-    "not",
-    "play",
-    "that",
-    "theft",
-    "time",
-    "wasted"
-   ],
-   "score": 6.03
-  },
   "us:b7ee1c5e108a": {
    "at": 1798503870.858989,
    "toks": [
