@@ -214,29 +214,33 @@
  "coverage": {
   "60c5ea715fbf": 5,
   "6264b33a1610": 6,
+  "6be492c22a37": 6,
   "40e8fb21f315": 4,
   "a95f36f2aec9": 3,
-  "6be492c22a37": 5,
-  "753c5a7d7163": 3,
-  "a5d343c3b7be": 4,
-  "38de54f8a86f": 3,
   "7501fb9ad26e": 4,
+  "df4db1a938e4": 3,
   "0769ae7acfb7": 2,
+  "38de54f8a86f": 3,
+  "85c6774dd5be": 3,
+  "753c5a7d7163": 2,
   "5574e0974e20": 2,
+  "0e0b5c4fd036": 2,
   "599d6e6c72a4": 2,
-  "c6a97439746d": 5,
   "1bb657e66b4f": 2,
-  "704641d706b0": 2,
+  "944e4b5c059d": 2,
+  "c6a97439746d": 4,
   "3747a9b35df1": 4,
   "cad5bde1bdca": 2,
+  "16d097b11c32": 2,
   "1b041e1130d1": 2,
+  "2e1af955f48c": 2,
+  "0a874fbf6bf8": 3,
   "250aad51d173": 2,
   "21f04ebfae21": 2,
   "cd1d54e0cf9b": 2,
   "528956a1a2ce": 2,
   "f8b86043da2e": 4,
   "e5023be8d6b7": 2,
-  "df4db1a938e4": 2,
   "79f8ab53191c": 2,
   "a9c40696b9d8": 4,
   "f335bb043d13": 3,
@@ -252,26 +256,24 @@
   "bf4edb3dd299": 2,
   "37c450ed819e": 2,
   "1b8ad4e03e57": 4,
-  "614192b8c5c6": 2,
   "63e507ff8036": 2,
+  "614192b8c5c6": 2,
   "592aeaf2e9ce": 2,
   "4260b4d71ef1": 2,
   "9f79022e0751": 2,
   "b649f85531d3": 2,
+  "53ca0443e220": 2,
   "6144fb4d56ef": 2,
   "5a3dae0deddb": 3,
   "f1e663ec9d18": 2,
-  "37f8e8c91482": 3,
   "cd0ac3efd9e5": 2,
   "ec04dc5219e0": 2,
-  "48894d686e4c": 2,
   "a8a53c579a66": 2,
   "068367f3e317": 4,
   "648b37930be8": 4,
   "89cc41762423": 2,
   "9c86ae6261d6": 2,
   "73cb1b340969": 2,
-  "9c39ec12506b": 2,
   "153f73cb7ce0": 2,
   "77c5fe342269": 2,
   "63f79416ce5a": 2,
@@ -285,6 +287,7 @@
   "8c94fed24a22": 2,
   "e31fa659483e": 2,
   "27023c1b6bf6": 2,
+  "795b876afadd": 2,
   "bf7ad7e6cc2a": 2,
   "36c49a478af5": 2,
   "a1c888f4afeb": 3,
@@ -314,53 +317,16 @@
   "9ac906334c0a": 2,
   "a198ae94239d": 2,
   "c0043b718a46": 2,
+  "312417ea693f": 3,
   "7a75435bfa33": 2,
   "323c18119c46": 2,
   "defb09184672": 2,
   "19599cd223de": 2,
   "8266f892db46": 2,
   "d6e658cd7dc4": 2,
-  "312417ea693f": 2,
   "19fd18d58ca8": 2
  },
  "posted": {
-  "vt:8146cde06706": {
-   "at": 1798584964.5271723,
-   "toks": [
-    "billy",
-    "challenged",
-    "conviction",
-    "defense",
-    "elizabeth",
-    "evan",
-    "fraud",
-    "holme",
-    "inmate",
-    "lawyer",
-    "longtime",
-    "lose",
-    "texa"
-   ],
-   "score": 6.03
-  },
-  "vt:f20e1501362b": {
-   "at": 1798584964.5271723,
-   "toks": [
-    "beau",
-    "championship",
-    "dart",
-    "greave",
-    "littler",
-    "live",
-    "luke",
-    "score",
-    "stage",
-    "take",
-    "update",
-    "world"
-   ],
-   "score": 5.62
-  },
   "vt:30618461f5ff": {
    "at": 1798585264.044596,
    "toks": [
@@ -12817,6 +12783,33 @@
     "world"
    ],
    "score": 6.09
+  },
+  "vt:6c524389d9fc": {
+   "at": 1798757937.9124339,
+   "toks": [
+    "'elsinore'",
+    "andrew",
+    "career",
+    "elsinore",
+    "hi",
+    "interview",
+    "scott",
+    "video"
+   ],
+   "score": 5.62
+  },
+  "vt:04f6f188a170": {
+   "at": 1798757937.9124339,
+   "toks": [
+    "economy",
+    "energy",
+    "jolt",
+    "petrol",
+    "price",
+    "shock",
+    "today"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -12881,25 +12874,6 @@
   ]
  },
  "us_posted": {
-  "us:8146cde06706": {
-   "at": 1798584964.5271723,
-   "toks": [
-    "billy",
-    "challenged",
-    "conviction",
-    "defense",
-    "elizabeth",
-    "evan",
-    "fraud",
-    "holme",
-    "inmate",
-    "lawyer",
-    "longtime",
-    "lose",
-    "texa"
-   ],
-   "score": 6.03
-  },
   "us:eb139ca00a79": {
    "at": 1798585264.044596,
    "toks": [
