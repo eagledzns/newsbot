@@ -207,65 +207,6 @@
   "baa742cca232": 2
  },
  "posted": {
-  "0c01fe62adff": {
-   "at": 1798507470.5341668,
-   "toks": [
-    "anti",
-    "bare",
-    "before",
-    "cuba",
-    "extraordinary",
-    "house",
-    "image",
-    "laid",
-    "live",
-    "outside",
-    "protester",
-    "rally",
-    "satellite",
-    "strike",
-    "trump",
-    "update",
-    "war",
-    "white"
-   ],
-   "score": 6.33
-  },
-  "d7a1f8abcca3": {
-   "at": 1798507470.5341668,
-   "toks": [
-    "banner",
-    "communism",
-    "cuba",
-    "london",
-    "military",
-    "pro",
-    "protester",
-    "street",
-    "strike",
-    "take",
-    "trump",
-    "waving"
-   ],
-   "score": 5.79
-  },
-  "vt:ece67ae9c21e": {
-   "at": 1798507470.5341668,
-   "toks": [
-    "actor",
-    "boobie",
-    "game",
-    "gta",
-    "ike",
-    "likenes",
-    "played",
-    "rockstar",
-    "sue",
-    "vi",
-    "who"
-   ],
-   "score": 6.03
-  },
   "vt:c5dc0747c157": {
    "at": 1798508071.2627313,
    "toks": [
@@ -14144,6 +14085,21 @@
     "truck"
    ],
    "score": 5.62
+  },
+  "vt:9de8ed4a37fb": {
+   "at": 1798680464.8859434,
+   "toks": [
+    "अलर",
+    "गलन",
+    "नतम",
+    "पम",
+    "बढ",
+    "रह",
+    "लखनऊ",
+    "हर",
+    "हव"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14173,23 +14129,6 @@
   ]
  },
  "us_posted": {
-  "us:ece67ae9c21e": {
-   "at": 1798507470.5341668,
-   "toks": [
-    "actor",
-    "boobie",
-    "game",
-    "gta",
-    "ike",
-    "likenes",
-    "played",
-    "rockstar",
-    "sue",
-    "vi",
-    "who"
-   ],
-   "score": 6.03
-  },
   "us:0d99437fc332": {
    "at": 1798508370.556846,
    "toks": [
