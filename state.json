@@ -208,21 +208,6 @@
   "baa742cca232": 2
  },
  "posted": {
-  "vt:c1313bcfd2ef": {
-   "at": 1798508971.2677088,
-   "toks": [
-    "could",
-    "herald",
-    "jake",
-    "out",
-    "return",
-    "run",
-    "stunning",
-    "weatherald",
-    "why"
-   ],
-   "score": 6.91
-  },
   "vt:2490e66b1807": {
    "at": 1798509270.579489,
    "toks": [
@@ -15855,6 +15840,21 @@
     "vs"
    ],
    "score": 6.32
+  },
+  "us:dac17d716070": {
+   "at": 1798681965.5255032,
+   "toks": [
+    "'mystery'",
+    "adenoviru",
+    "around",
+    "be",
+    "expert",
+    "going",
+    "may",
+    "say",
+    "viru"
+   ],
+   "score": 8.46
   }
  }
 }
