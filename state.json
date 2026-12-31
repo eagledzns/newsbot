@@ -208,21 +208,6 @@
   "baa742cca232": 2
  },
  "posted": {
-  "vt:a40c463b80ba": {
-   "at": 1798508670.7862039,
-   "toks": [
-    "australia",
-    "blundell",
-    "century",
-    "jamieson",
-    "kyle",
-    "mcg",
-    "put",
-    "ragged",
-    "sword"
-   ],
-   "score": 6.59
-  },
   "vt:c1313bcfd2ef": {
    "at": 1798508971.2677088,
    "toks": [
@@ -14116,6 +14101,24 @@
     "sport"
    ],
    "score": 5.62
+  },
+  "b71c96e326df": {
+   "at": 1798681665.0019753,
+   "toks": [
+    "'stupid'",
+    "ai",
+    "apologise",
+    "audio",
+    "bbcnew",
+    "bos",
+    "calling",
+    "human",
+    "leaked",
+    "meta",
+    "slur",
+    "using"
+   ],
+   "score": 5.88
   }
  },
  "wiki": {
