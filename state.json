@@ -197,20 +197,23 @@
   }
  },
  "coverage": {
+  "e6e234a7f11e": 7,
   "6cc6bf80541a": 5,
-  "34da0914ec87": 3,
   "7aebcadd19b1": 5,
-  "e6e234a7f11e": 5,
+  "34da0914ec87": 3,
   "6b95accc49a6": 2,
-  "925f7b2e7fe0": 3,
+  "dee19f7b955d": 6,
+  "b312076b09f4": 3,
   "25454947f50e": 3,
   "dfd5263ff51d": 2,
   "9ea929f02576": 3,
-  "e5023be8d6b7": 2,
+  "925f7b2e7fe0": 3,
   "f8f0d45af1cd": 3,
+  "e5023be8d6b7": 2,
+  "f758ccba3357": 2,
   "d4a7cd4bc276": 2,
   "5324ad58a74b": 2,
-  "0b152e20297b": 4,
+  "ef323d818f4c": 2,
   "84c517785418": 2,
   "8b13dd5ef83e": 3,
   "6f3f7d9ee234": 2,
@@ -221,14 +224,14 @@
   "644675caf35e": 2,
   "3d76136ae5df": 3,
   "6e4eee043384": 3,
-  "a3f0d6d04c4e": 5,
   "dc764c50a609": 2,
   "402f1d93b745": 5,
   "f264b27bc27f": 2,
-  "2d589152af10": 3,
   "cebb9fa3a604": 2,
+  "2d589152af10": 3,
   "3b40ecee9429": 4,
   "b3ea7286821e": 4,
+  "63ef9ae1087b": 4,
   "afe0742b3b4b": 2,
   "35a092d01e2d": 2,
   "e88e1c175f9a": 2,
@@ -239,7 +242,6 @@
   "97f0268ee0f8": 3,
   "8da59b68227c": 2,
   "f313d1500d68": 2,
-  "7bbb74646a7d": 3,
   "09ab00524e85": 2,
   "12b1b0cfc570": 3,
   "3324c1402e63": 2,
@@ -248,7 +250,6 @@
   "b5847bacb38e": 3,
   "560b68dbeabb": 3,
   "279bc82a6a66": 2,
-  "f6cecaafad07": 3,
   "6998fb2ce089": 2,
   "444df8a1d952": 2,
   "f31877ca7f77": 2,
@@ -258,15 +259,14 @@
   "d1111092fb2c": 2,
   "0e410a8c1560": 2,
   "9888f24f5727": 3,
-  "826a414d04b3": 2,
   "44f497927d8c": 2,
-  "b312076b09f4": 2,
+  "826a414d04b3": 2,
   "9111983d6274": 2,
   "82f5cc0e0042": 2,
   "7cad3cc90338": 2,
   "1086b55b519f": 2,
-  "b925422886d2": 2,
   "d5870925eae5": 2,
+  "b925422886d2": 2,
   "6eb73c5eb82b": 2,
   "9d1d574c3968": 2,
   "9603caa6fdee": 2,
@@ -280,9 +280,10 @@
   "bc8c004081c2": 2,
   "205824c27792": 2,
   "0a6d5243d5a4": 2,
-  "c14a5ff06f1f": 2,
   "2efa07051806": 2,
+  "c14a5ff06f1f": 2,
   "d12ef2b9efbd": 2,
+  "7bbb74646a7d": 2,
   "8a5b56bfee4f": 2,
   "85af65d35641": 3,
   "ee9c6d8033b4": 2,
@@ -14045,31 +14046,104 @@
     "সেনা"
    ],
    "score": 6.06
+  },
+  "vt:0cace9936233": {
+   "at": 1798685865.5794837,
+   "toks": [
+    "debri",
+    "houthi",
+    "intercepted",
+    "killed",
+    "majdoul",
+    "missile",
+    "official",
+    "riyadh",
+    "say",
+    "tower",
+    "two",
+    "women"
+   ],
+   "score": 5.62
+  },
+  "vt:5c554bc59372": {
+   "at": 1798685865.5794837,
+   "toks": [
+    "احتفال",
+    "الإعلام",
+    "الدولة",
+    "السعودية",
+    "الملك",
+    "المملكة",
+    "بمرور",
+    "تأسيس",
+    "تطلق",
+    "سلمان",
+    "عام",
+    "على",
+    "هوية",
+    "وزارة"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
    {
-    "title": "কিউবা",
-    "views": 989,
+    "title": "সেলিমা রহমান",
+    "views": 4697,
     "ratio": 10,
     "lang": "bn",
-    "link": "https://bn.wikipedia.org/wiki/কিউবা"
+    "link": "https://bn.wikipedia.org/wiki/সেলিমা_রহমান"
    },
    {
-    "title": "শেখ ফজলুল করিম সেলিম",
-    "views": 821,
+    "title": ".এক্সওয়াইজেড",
+    "views": 2130,
     "ratio": 10,
     "lang": "bn",
-    "link": "https://bn.wikipedia.org/wiki/শেখ_ফজলুল_করিম_সেলিম"
+    "link": "https://bn.wikipedia.org/wiki/.এক্সওয়াইজেড"
    },
    {
-    "title": "National Payments Corporation of India",
-    "views": 324263,
-    "ratio": 7.6,
+    "title": "রাশেদ খান মেনন",
+    "views": 1748,
+    "ratio": 10,
+    "lang": "bn",
+    "link": "https://bn.wikipedia.org/wiki/রাশেদ_খান_মেনন"
+   },
+   {
+    "title": "আবু জাফর ওবায়দুল্লাহ",
+    "views": 1300,
+    "ratio": 10,
+    "lang": "bn",
+    "link": "https://bn.wikipedia.org/wiki/আবু_জাফর_ওবায়দুল্লাহ"
+   },
+   {
+    "title": "সাদেক খান (সাংবাদিক)",
+    "views": 1221,
+    "ratio": 10,
+    "lang": "bn",
+    "link": "https://bn.wikipedia.org/wiki/সাদেক_খান_(সাংবাদিক)"
+   },
+   {
+    "title": "এ জে এম এনায়েতুল্লাহ খান",
+    "views": 810,
+    "ratio": 10,
+    "lang": "bn",
+    "link": "https://bn.wikipedia.org/wiki/এ_জে_এম_এনায়েতুল্লাহ_খান"
+   },
+   {
+    "title": "Diógenes (footballer, born 2001)",
+    "views": 156615,
+    "ratio": 10,
     "lang": "en",
-    "link": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+    "link": "https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)"
+   },
+   {
+    "title": "Alexandr Wang",
+    "views": 109188,
+    "ratio": 6.6,
+    "lang": "en",
+    "link": "https://en.wikipedia.org/wiki/Alexandr_Wang"
    }
   ]
  },
@@ -15731,6 +15805,34 @@
     "trump"
    ],
    "score": 6.9
+  },
+  "us:d44a8c51f3de": {
+   "at": 1798685865.5794837,
+   "toks": [
+    "born",
+    "diógene",
+    "footballer"
+   ],
+   "score": 7.97
+  },
+  "us:bcee1765272d": {
+   "at": 1798685865.5794837,
+   "toks": [
+    "alexandr",
+    "wang"
+   ],
+   "score": 7.67
+  },
+  "us:35b108192b73": {
+   "at": 1798685865.5794837,
+   "toks": [
+    "deni",
+    "ja",
+    "morant",
+    "rumor",
+    "sick"
+   ],
+   "score": 7.22
   }
  }
 }
