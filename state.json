@@ -14147,6 +14147,39 @@
     "year"
    ],
    "score": 5.62
+  },
+  "vt:33c8b08439cc": {
+   "at": 1798678664.8864548,
+   "toks": [
+    "ahead",
+    "bad",
+    "deliver",
+    "fan",
+    "madnes",
+    "march",
+    "new",
+    "sport",
+    "tv",
+    "youtube"
+   ],
+   "score": 6.03
+  },
+  "vt:3297a7ba2a1d": {
+   "at": 1798678664.8864548,
+   "toks": [
+    "amelia",
+    "engaged",
+    "executive",
+    "fashion",
+    "get",
+    "gray",
+    "hamlin",
+    "harry",
+    "marciano",
+    "model",
+    "nicolai"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -15914,6 +15947,22 @@
     "that"
    ],
    "score": 7.29
+  },
+  "us:33c8b08439cc": {
+   "at": 1798678664.8864548,
+   "toks": [
+    "ahead",
+    "bad",
+    "deliver",
+    "fan",
+    "madnes",
+    "march",
+    "new",
+    "sport",
+    "tv",
+    "youtube"
+   ],
+   "score": 6.03
   }
  }
 }
