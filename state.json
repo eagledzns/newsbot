@@ -200,49 +200,13 @@
   "e6e234a7f11e": 4,
   "55b303503143": 2,
   "afe0742b3b4b": 2,
-  "b7d43888f6a4": 2,
   "e88e1c175f9a": 2,
+  "b7d43888f6a4": 2,
   "f6cecaafad07": 3,
   "12b1b0cfc570": 2,
-  "a1055dd9c20c": 2,
   "baa742cca232": 2
  },
  "posted": {
-  "vt:bf6dc5389aa4": {
-   "at": 1798510171.21093,
-   "toks": [
-    "am",
-    "bulletin",
-    "december",
-    "headline",
-    "jamuna",
-    "latest",
-    "new",
-    "tv",
-    "বাংলাদেশ",
-    "সকাল"
-   ],
-   "score": 6.48
-  },
-  "vt:07d2c9d981c2": {
-   "at": 1798510171.21093,
-   "toks": [
-    "ahead",
-    "change",
-    "ha",
-    "major",
-    "perez",
-    "raw",
-    "roxanne",
-    "smackdown",
-    "special",
-    "start",
-    "time",
-    "tonight",
-    "wwe"
-   ],
-   "score": 5.62
-  },
   "vt:886de9bff14b": {
    "at": 1798510471.3777442,
    "toks": [
@@ -14045,6 +14009,22 @@
     "year"
    ],
    "score": 5.74
+  },
+  "vt:5c29ad0a2dae": {
+   "at": 1798683164.9009101,
+   "toks": [
+    "am",
+    "bulletin",
+    "december",
+    "headline",
+    "jamuna",
+    "latest",
+    "new",
+    "tv",
+    "বাংলাদেশ",
+    "সকাল"
+   ],
+   "score": 6.11
   }
  },
  "wiki": {
@@ -15778,6 +15758,36 @@
     "trump"
    ],
    "score": 6.67
+  },
+  "us:401cf4d70e70": {
+   "at": 1798683164.9009101,
+   "toks": [
+    "china",
+    "could",
+    "fear",
+    "invade",
+    "remark",
+    "stoke",
+    "taiwan",
+    "trump"
+   ],
+   "score": 7.52
+  },
+  "us:fe80f89bca88": {
+   "at": 1798683164.9009101,
+   "toks": [
+    "buy",
+    "cuba",
+    "don",
+    "host",
+    "it",
+    "newsmax",
+    "slam",
+    "sorry",
+    "strike",
+    "trump"
+   ],
+   "score": 6.9
   }
  }
 }
