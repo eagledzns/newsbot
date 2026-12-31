@@ -207,28 +207,6 @@
   "baa742cca232": 2
  },
  "posted": {
-  "vt:56ec0fb1aea0": {
-   "at": 1798507171.081929,
-   "toks": [
-    "admission",
-    "brother",
-    "cause",
-    "day",
-    "espn",
-    "every",
-    "heartbreaking",
-    "honoring",
-    "late",
-    "laura",
-    "make",
-    "mis",
-    "rutledge",
-    "through",
-    "while",
-    "you"
-   ],
-   "score": 5.62
-  },
   "0c01fe62adff": {
    "at": 1798507470.5341668,
    "toks": [
@@ -14143,6 +14121,27 @@
     "or",
     "stay",
     "year"
+   ],
+   "score": 5.62
+  },
+  "vt:7e0a2a9477b0": {
+   "at": 1798680165.1072052,
+   "toks": [
+    "artificial",
+    "backed",
+    "bezo",
+    "bid",
+    "company",
+    "cybertruck",
+    "get",
+    "goodbye",
+    "intelligence",
+    "jeff",
+    "re",
+    "ready",
+    "startup",
+    "tesla",
+    "truck"
    ],
    "score": 5.62
   }
