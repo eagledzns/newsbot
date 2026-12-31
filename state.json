@@ -208,40 +208,6 @@
   "baa742cca232": 2
  },
  "posted": {
-  "vt:54c3f185f9bf": {
-   "at": 1798511071.1109526,
-   "toks": [
-    "'bah",
-    "'gmfb'",
-    "'holly",
-    "be",
-    "christma",
-    "going",
-    "have",
-    "humbug'",
-    "jolly'",
-    "payton",
-    "pritchard",
-    "saying",
-    "who",
-    "will"
-   ],
-   "score": 6.03
-  },
-  "vt:8a2630dc3142": {
-   "at": 1798511071.1109526,
-   "toks": [
-    "depth",
-    "devin",
-    "leader",
-    "player",
-    "rise",
-    "team",
-    "trusted",
-    "white"
-   ],
-   "score": 5.62
-  },
   "vt:5758854dea46": {
    "at": 1798511671.192838,
    "toks": [
@@ -14037,26 +14003,6 @@
   ]
  },
  "us_posted": {
-  "us:54c3f185f9bf": {
-   "at": 1798511071.1109526,
-   "toks": [
-    "'bah",
-    "'gmfb'",
-    "'holly",
-    "be",
-    "christma",
-    "going",
-    "have",
-    "humbug'",
-    "jolly'",
-    "payton",
-    "pritchard",
-    "saying",
-    "who",
-    "will"
-   ],
-   "score": 6.03
-  },
   "us:b7e2d5d7b8e3": {
    "at": 1798511671.192838,
    "toks": [
