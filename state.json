@@ -207,37 +207,6 @@
   "baa742cca232": 2
  },
  "posted": {
-  "vt:95332928d373": {
-   "at": 1798506871.3306003,
-   "toks": [
-    "australia",
-    "batter",
-    "boxing",
-    "clayton",
-    "day",
-    "embrace",
-    "jack",
-    "moment",
-    "ready",
-    "test"
-   ],
-   "score": 5.73
-  },
-  "vt:9a5f0599f19b": {
-   "at": 1798506871.3306003,
-   "toks": [
-    "christma",
-    "gifting",
-    "goff",
-    "jared",
-    "linemen",
-    "lion",
-    "offensive",
-    "suite",
-    "treat"
-   ],
-   "score": 5.62
-  },
   "vt:56ec0fb1aea0": {
    "at": 1798507171.081929,
    "toks": [
@@ -14142,6 +14111,40 @@
     "nicolai"
    ],
    "score": 5.62
+  },
+  "vt:4b619fe1811c": {
+   "at": 1798679865.2020106,
+   "toks": [
+    "bring",
+    "finale",
+    "game",
+    "into",
+    "michigan",
+    "momentum",
+    "nonconference",
+    "toledo",
+    "um",
+    "vs"
+   ],
+   "score": 6.32
+  },
+  "vt:bc5e448ebaa5": {
+   "at": 1798679865.2020106,
+   "toks": [
+    "another",
+    "darian",
+    "decision",
+    "go",
+    "ha",
+    "make",
+    "mensah",
+    "miami",
+    "nfl",
+    "or",
+    "stay",
+    "year"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14171,23 +14174,6 @@
   ]
  },
  "us_posted": {
-  "us:a610e9a4b42f": {
-   "at": 1798506871.3306003,
-   "toks": [
-    "baby",
-    "finish",
-    "miami",
-    "mr",
-    "need",
-    "president",
-    "resident",
-    "started",
-    "trump",
-    "we",
-    "you"
-   ],
-   "score": 7.07
-  },
   "us:ece67ae9c21e": {
    "at": 1798507470.5341668,
    "toks": [
@@ -15907,6 +15893,22 @@
     "youtube"
    ],
    "score": 6.03
+  },
+  "us:4b619fe1811c": {
+   "at": 1798679865.2020106,
+   "toks": [
+    "bring",
+    "finale",
+    "game",
+    "into",
+    "michigan",
+    "momentum",
+    "nonconference",
+    "toledo",
+    "um",
+    "vs"
+   ],
+   "score": 6.32
   }
  }
 }
