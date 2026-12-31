@@ -198,29 +198,28 @@
  },
  "coverage": {
   "e6e234a7f11e": 7,
-  "7ff573bdf751": 4,
+  "7ff573bdf751": 5,
   "070f59bd1f81": 2,
   "e5023be8d6b7": 2,
   "34da0914ec87": 2,
-  "eca76b37772a": 5,
+  "f264b27bc27f": 3,
   "a2619e20c441": 7,
+  "eca76b37772a": 5,
   "9e37d2aa1526": 2,
   "12b1b0cfc570": 3,
+  "c0728bb468ea": 2,
   "6cc6bf80541a": 4,
   "481d6b0eb719": 4,
   "3d76136ae5df": 3,
   "6e4eee043384": 3,
   "dc764c50a609": 2,
   "402f1d93b745": 5,
-  "f264b27bc27f": 2,
   "cebb9fa3a604": 2,
   "2d589152af10": 3,
   "d410ae00e3d9": 2,
-  "269936c9dedc": 2,
   "b3ea7286821e": 4,
   "afe0742b3b4b": 2,
   "8740ebc91ec5": 2,
-  "2a311f2d31b0": 2,
   "b7d43888f6a4": 2,
   "e88e1c175f9a": 2,
   "475f7dc2c1e6": 2,
@@ -230,7 +229,6 @@
   "8da59b68227c": 2,
   "dfd5263ff51d": 2,
   "f313d1500d68": 2,
-  "0b152e20297b": 2,
   "7bbb74646a7d": 3,
   "a1055dd9c20c": 3,
   "307c05c90e5b": 2,
@@ -239,6 +237,7 @@
   "13bf7213d63b": 2,
   "560b68dbeabb": 4,
   "bc8c004081c2": 3,
+  "37cce6abf65a": 3,
   "279bc82a6a66": 2,
   "f6cecaafad07": 3,
   "0e410a8c1560": 3,
@@ -246,8 +245,8 @@
   "444df8a1d952": 2,
   "f31877ca7f77": 2,
   "9ea929f02576": 2,
-  "7dd8c398d505": 3,
   "8e1ed68199ca": 2,
+  "f8810bf4caaa": 4,
   "611da3ac9187": 3,
   "b312076b09f4": 2,
   "826a414d04b3": 2,
@@ -255,9 +254,12 @@
   "44f497927d8c": 2,
   "66df67aa3f78": 2,
   "925f7b2e7fe0": 2,
+  "603455b29b13": 2,
   "b023c03e2e65": 2,
+  "82f5cc0e0042": 2,
   "7cad3cc90338": 2,
   "11315d2679d9": 2,
+  "bb6c86e7ccb2": 4,
   "1086b55b519f": 2,
   "f29efae16913": 3,
   "4478a63ca0df": 2,
@@ -267,58 +269,26 @@
   "9603caa6fdee": 2,
   "2a5d0067cc4f": 2,
   "8b13dd5ef83e": 2,
+  "4ad97cdd10bc": 2,
+  "752e7c385191": 2,
   "baa742cca232": 2,
   "ff3f90cc5d0e": 2,
   "932f69d3c705": 2,
   "a2cc95f06d27": 2,
   "d9434f236134": 2,
-  "53e07d61944e": 3,
   "0a6d5243d5a4": 2,
   "d12ef2b9efbd": 2,
   "8a5b56bfee4f": 2,
-  "c2a51bae7ea1": 2,
   "9888f24f5727": 2,
   "ee9c6d8033b4": 2,
-  "2efa07051806": 3,
   "491e25a50b21": 2,
-  "5473feebc4b4": 2,
   "25454947f50e": 2,
-  "bb6c86e7ccb2": 3,
+  "2efa07051806": 2,
   "fcddbb1a9024": 3,
   "c1d29c170b00": 2,
   "be98aaaa4bff": 2
  },
  "posted": {
-  "vt:02b9bb114115": {
-   "at": 1798502670.981019,
-   "toks": [
-    "but",
-    "chow",
-    "dog",
-    "there",
-    "vatican",
-    "well"
-   ],
-   "score": 6.32
-  },
-  "vt:7aca98081208": {
-   "at": 1798502670.981019,
-   "toks": [
-    "attorney",
-    "conviction",
-    "elizabeth",
-    "former",
-    "holme",
-    "include",
-    "legal",
-    "overturn",
-    "seek",
-    "she",
-    "team",
-    "trump"
-   ],
-   "score": 6.03
-  },
   "vt:228f96be4b06": {
    "at": 1798502971.0657356,
    "toks": [
@@ -14256,6 +14226,25 @@
     "জাফ"
    ],
    "score": 7.01
+  },
+  "vt:7e4f8c5b28a1": {
+   "at": 1798675664.8642802,
+   "toks": [
+    "খান",
+    "সাংবাদিক",
+    "সাদেক"
+   ],
+   "score": 6.99
+  },
+  "vt:4678400c8ed7": {
+   "at": 1798675664.8642802,
+   "toks": [
+    "এনায়েতুল্লাহ",
+    "এম",
+    "খান",
+    "জে"
+   ],
+   "score": 6.89
   }
  },
  "wiki": {
@@ -14285,53 +14274,6 @@
   ]
  },
  "us_posted": {
-  "us:02b9bb114115": {
-   "at": 1798502670.981019,
-   "toks": [
-    "but",
-    "chow",
-    "dog",
-    "there",
-    "vatican",
-    "well"
-   ],
-   "score": 6.32
-  },
-  "us:7aca98081208": {
-   "at": 1798502670.981019,
-   "toks": [
-    "attorney",
-    "conviction",
-    "elizabeth",
-    "former",
-    "holme",
-    "include",
-    "legal",
-    "overturn",
-    "seek",
-    "she",
-    "team",
-    "trump"
-   ],
-   "score": 6.03
-  },
-  "us:228f96be4b06": {
-   "at": 1798502670.981019,
-   "toks": [
-    "about",
-    "defense",
-    "inactive",
-    "lion",
-    "macdonald",
-    "mike",
-    "run",
-    "seahawks'",
-    "stout",
-    "talk",
-    "today"
-   ],
-   "score": 6.03
-  },
   "us:74bc3e27aaa9": {
    "at": 1798503271.1609461,
    "toks": [
@@ -16106,6 +16048,26 @@
     "warn"
    ],
    "score": 7.72
+  },
+  "us:97731034f8cf": {
+   "at": 1798675664.8642802,
+   "toks": [
+    "allow",
+    "eve",
+    "friendly",
+    "golf",
+    "greenlight",
+    "hi",
+    "judge",
+    "panel",
+    "planning",
+    "project",
+    "trump",
+    "vote",
+    "want",
+    "year"
+   ],
+   "score": 6.03
   }
  }
 }
