@@ -200,39 +200,14 @@
   "e6e234a7f11e": 4,
   "55b303503143": 2,
   "afe0742b3b4b": 2,
-  "e88e1c175f9a": 2,
   "b7d43888f6a4": 2,
+  "e88e1c175f9a": 2,
   "f6cecaafad07": 3,
   "12b1b0cfc570": 2,
   "a1055dd9c20c": 2,
   "baa742cca232": 2
  },
  "posted": {
-  "vt:1b8bac554e42": {
-   "at": 1798509870.491525,
-   "toks": [
-    "live",
-    "উত্তেজনা",
-    "কাকরাইল",
-    "ঘটনাস্থল",
-    "পরিস্থিতি",
-    "সবশেষ"
-   ],
-   "score": 6.8
-  },
-  "vt:c897c9bc9871": {
-   "at": 1798509870.491525,
-   "toks": [
-    "dec",
-    "game",
-    "jameson",
-    "ram",
-    "recap",
-    "seahawk",
-    "william"
-   ],
-   "score": 5.62
-  },
   "vt:bf6dc5389aa4": {
    "at": 1798510171.21093,
    "toks": [
@@ -14050,6 +14025,26 @@
     "using"
    ],
    "score": 5.88
+  },
+  "36ab540b378f": {
+   "at": 1798682864.9000103,
+   "toks": [
+    "dash",
+    "descend",
+    "despite",
+    "eve",
+    "firework",
+    "harbour",
+    "prime",
+    "rain",
+    "reveller",
+    "spot",
+    "sydney",
+    "thousand",
+    "threat",
+    "year"
+   ],
+   "score": 5.74
   }
  },
  "wiki": {
