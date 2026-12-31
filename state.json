@@ -207,43 +207,6 @@
   "baa742cca232": 2
  },
  "posted": {
-  "vt:de12b90a8ddd": {
-   "at": 1798505071.318322,
-   "toks": [
-    "changed",
-    "giant",
-    "jj",
-    "mccarthy",
-    "no",
-    "season",
-    "storie",
-    "top",
-    "trade",
-    "york"
-   ],
-   "score": 5.62
-  },
-  "vt:e2fb6c94518f": {
-   "at": 1798505071.318322,
-   "toks": [
-    "can",
-    "full",
-    "haye",
-    "monday",
-    "montana",
-    "night",
-    "raw",
-    "result",
-    "review",
-    "show",
-    "sr",
-    "tag",
-    "title",
-    "win",
-    "wwe"
-   ],
-   "score": 5.62
-  },
   "1dd875be0867": {
    "at": 1798505370.890865,
    "toks": [
@@ -14164,6 +14127,44 @@
     "সাময়িক"
    ],
    "score": 6.29
+  },
+  "vt:6a7ef638f3ca": {
+   "at": 1798678065.0784197,
+   "toks": [
+    "amazon",
+    "broadcast",
+    "deal",
+    "eye",
+    "insider",
+    "major",
+    "nascar",
+    "predict",
+    "race",
+    "shake",
+    "tnt",
+    "up"
+   ],
+   "score": 5.62
+  },
+  "vt:ba9ef92ccb2c": {
+   "at": 1798678065.0784197,
+   "toks": [
+    "'overcharged'",
+    "being",
+    "brit",
+    "complete",
+    "energy",
+    "eve",
+    "five",
+    "million",
+    "minute",
+    "or",
+    "risk",
+    "task",
+    "urged",
+    "year"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14193,32 +14194,6 @@
   ]
  },
  "us_posted": {
-  "us:408783b3d1bf": {
-   "at": 1798505071.318322,
-   "toks": [
-    "76er",
-    "clipper",
-    "december",
-    "full",
-    "game",
-    "highlight"
-   ],
-   "score": 8.35
-  },
-  "us:691e34b5cfa5": {
-   "at": 1798505071.318322,
-   "toks": [
-    "calm",
-    "cuba",
-    "florida",
-    "key",
-    "sheriff",
-    "strike",
-    "urge",
-    "us"
-   ],
-   "score": 7.89
-  },
   "us:1b53cb4df4ed": {
    "at": 1798506270.5527556,
    "toks": [
