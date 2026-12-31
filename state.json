@@ -200,31 +200,14 @@
   "e6e234a7f11e": 4,
   "55b303503143": 2,
   "afe0742b3b4b": 2,
-  "b7d43888f6a4": 2,
   "e88e1c175f9a": 2,
+  "b7d43888f6a4": 2,
   "f6cecaafad07": 3,
   "12b1b0cfc570": 2,
   "a1055dd9c20c": 2,
   "baa742cca232": 2
  },
  "posted": {
-  "vt:2bc95116ec5f": {
-   "at": 1798509570.883569,
-   "toks": [
-    "aged",
-    "be",
-    "brit",
-    "could",
-    "due",
-    "dwp",
-    "mean",
-    "no",
-    "payment",
-    "testing",
-    "year"
-   ],
-   "score": 5.62
-  },
   "vt:1b8bac554e42": {
    "at": 1798509870.491525,
    "toks": [
@@ -14096,19 +14079,6 @@
   ]
  },
  "us_posted": {
-  "us:4c420b97aa68": {
-   "at": 1798509570.883569,
-   "toks": [
-    "bipartisan",
-    "cuba",
-    "frustration",
-    "grow",
-    "justification",
-    "no",
-    "strike"
-   ],
-   "score": 6.61
-  },
   "us:c897c9bc9871": {
    "at": 1798510471.3777442,
    "toks": [
