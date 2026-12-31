@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/tarique-rahman-all-party-meeting-44-parties": {
-   "title": "What We Need To About the All-Party Meeting Led by PM",
-   "desc": "PM Tarique Rahman’s all-party meeting with 44 parties called for nationwide protests, Sheikh Hasina’s return and questions to India.",
-   "ts": 1798454964
-  },
   "https://www.nutshelltoday.com/article/bangladesh-armed-forces-separate-pay-scale": {
    "title": "Govt to Introduce Separate Pay Scale for Armed Forces",
    "desc": "Bangladesh government to introduce a separate ‘Vertical Scale’ pay structure for Armed Forces personnel based on rank and seniority.",
@@ -208,8 +203,8 @@
  },
  "coverage": {
   "085fd6539e4a": 6,
-  "9dddc8abdbba": 5,
   "40e8fb21f315": 4,
+  "9dddc8abdbba": 5,
   "82724ef17b90": 2,
   "8bddd4174971": 3,
   "ec62ad648df7": 2,
@@ -218,11 +213,12 @@
   "6998fb2ce089": 4,
   "465eb55f43b3": 2,
   "5ad24b986400": 3,
+  "43b6aa4532c2": 3,
   "fe01f99427c6": 3,
   "4b06e459d53a": 2,
   "98b8625ede2e": 4,
-  "45c6e04bab9a": 3,
   "b3ccd0eafa55": 3,
+  "45c6e04bab9a": 3,
   "c6a97439746d": 3,
   "8cdcaa7c587e": 2,
   "6ce165836c11": 2,
@@ -240,7 +236,7 @@
   "3fdfed0cf27e": 2,
   "ab96fddb19b8": 2,
   "6a2cb3e335a1": 2,
-  "2a330dc0d672": 3,
+  "15a1cbb55ceb": 2,
   "442362f9f470": 2,
   "644675caf35e": 2,
   "ab195380d101": 2,
@@ -250,12 +246,11 @@
   "3a67cd93eb7b": 2,
   "6139d2407c4d": 2,
   "44f497927d8c": 3,
+  "2a330dc0d672": 3,
   "7f1de9c7e9b1": 3,
   "5d54b28b4303": 3,
   "8ff7d56b0745": 3,
-  "6b9e8891a027": 3,
   "9e053472bfa5": 3,
-  "ec0d686c9831": 2,
   "5b0948cbc1be": 2,
   "614192b8c5c6": 2,
   "defb09184672": 2,
@@ -264,17 +259,18 @@
   "4f0605eb94de": 2,
   "04b5a2588ac1": 2,
   "286026c05503": 2,
+  "8266f892db46": 2,
   "2adeb8b284ff": 2,
   "3ed30002252d": 2,
   "0f5b52d11aa1": 2,
   "312417ea693f": 2,
   "f3bd68796269": 3,
   "63ef9ae1087b": 3,
+  "bf4edb3dd299": 2,
   "984dd7a09529": 2,
   "3821e8c1cc1c": 2,
-  "bf4edb3dd299": 2,
-  "a82d049b4f40": 2,
   "d4a7cd4bc276": 2,
+  "a82d049b4f40": 2,
   "e62761bc5114": 2,
   "0a6c0387e9d1": 2,
   "f8b86043da2e": 2,
@@ -285,12 +281,12 @@
   "f346d5300b6f": 2,
   "34da0914ec87": 2,
   "8da59b68227c": 2,
-  "251853d3bae3": 4,
   "09ab00524e85": 2,
   "84c517785418": 2,
   "bc8c004081c2": 3,
   "bad8025a3b1d": 2,
   "279bc82a6a66": 2,
+  "251853d3bae3": 4,
   "5cd4ab1004ae": 3,
   "66fd8c53a189": 2,
   "d1111092fb2c": 2,
@@ -303,39 +299,10 @@
   "9a753c11d5f1": 2,
   "df54181706c4": 2,
   "9d57d7d9dc5a": 2,
-  "5021498afaf6": 2,
   "932f69d3c705": 2,
   "205824c27792": 2
  },
  "posted": {
-  "4f780e68b816": {
-   "at": 1798541422.3304126,
-   "toks": [
-    "অভিনন্দন",
-    "ঐক্যবদ্ধ",
-    "ঐক্যবদ্ধভাব",
-    "চক্র",
-    "জনগণ",
-    "দিয়েছ",
-    "দিয়েছ",
-    "দেশ",
-    "নিয়",
-    "পুনরা",
-    "প্রধানমন্ত্রী",
-    "ফ্যাসিবাদী",
-    "বিতাড়িত",
-    "বিতাড়িত",
-    "বী",
-    "রুখ",
-    "ষড়যন্ত্",
-    "ষড়যন্ত্",
-    "সন্ত্রাস",
-    "সফল",
-    "সীমান্",
-    "সৃষ্টিকারী"
-   ],
-   "score": 5.59
-  },
   "vt:42060ade8ea7": {
    "at": 1798541722.099527,
    "toks": [
@@ -13319,6 +13286,38 @@
     "صلاحيات",
     "واتساب",
     "يمنح"
+   ],
+   "score": 5.62
+  },
+  "vt:196b83464ec9": {
+   "at": 1798714406.0627463,
+   "toks": [
+    "bangladesh",
+    "ekattortv",
+    "kidney",
+    "pakistan",
+    "কিডনি",
+    "পা'চা",
+    "পাকিস্তান",
+    "বাংলাদেশি",
+    "যুবক"
+   ],
+   "score": 6.06
+  },
+  "vt:8bbae30bb3bf": {
+   "at": 1798714406.0627463,
+   "toks": [
+    "amedspor",
+    "avrupa",
+    "basel'den",
+    "besnik",
+    "direktörüne",
+    "hasi",
+    "kulüplerinin",
+    "radarında",
+    "takip",
+    "teknik",
+    "yakın"
    ],
    "score": 5.62
   }
