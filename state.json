@@ -200,51 +200,14 @@
   "e6e234a7f11e": 4,
   "55b303503143": 2,
   "afe0742b3b4b": 2,
-  "e88e1c175f9a": 2,
   "b7d43888f6a4": 2,
+  "e88e1c175f9a": 2,
   "f6cecaafad07": 3,
   "12b1b0cfc570": 2,
   "a1055dd9c20c": 2,
   "baa742cca232": 2
  },
  "posted": {
-  "vt:2490e66b1807": {
-   "at": 1798509270.579489,
-   "toks": [
-    "announce",
-    "barry",
-    "bowl",
-    "gibb",
-    "jahmyr",
-    "lions'",
-    "named",
-    "nfl",
-    "pro",
-    "roster",
-    "sander",
-    "surprise",
-    "video"
-   ],
-   "score": 6.03
-  },
-  "vt:b4b490f21743": {
-   "at": 1798509270.579489,
-   "toks": [
-    "ahead",
-    "ben",
-    "giant",
-    "lion",
-    "make",
-    "monday",
-    "move",
-    "night",
-    "roster",
-    "saul",
-    "showdown",
-    "two"
-   ],
-   "score": 5.62
-  },
   "vt:2bc95116ec5f": {
    "at": 1798509570.883569,
    "toks": [
@@ -14133,25 +14096,6 @@
   ]
  },
  "us_posted": {
-  "us:2490e66b1807": {
-   "at": 1798509270.579489,
-   "toks": [
-    "announce",
-    "barry",
-    "bowl",
-    "gibb",
-    "jahmyr",
-    "lions'",
-    "named",
-    "nfl",
-    "pro",
-    "roster",
-    "sander",
-    "surprise",
-    "video"
-   ],
-   "score": 6.03
-  },
   "us:4c420b97aa68": {
    "at": 1798509570.883569,
    "toks": [
@@ -15855,6 +15799,20 @@
     "viru"
    ],
    "score": 8.46
+  },
+  "us:6a24bc101fdb": {
+   "at": 1798682265.223219,
+   "toks": [
+    "call",
+    "iran",
+    "meeting",
+    "next",
+    "source",
+    "step",
+    "talk",
+    "trump"
+   ],
+   "score": 6.67
   }
  }
 }
