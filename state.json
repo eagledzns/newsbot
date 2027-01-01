@@ -142,8 +142,9 @@
   }
  },
  "coverage": {
-  "ea7ca2574bce": 7,
   "c659f6e2e9a2": 5,
+  "ea7ca2574bce": 7,
+  "da03d4a1c66c": 4,
   "dbb5d07a800a": 2,
   "1fd6a21d0fdb": 6,
   "ffa16fbec7ac": 3,
@@ -178,13 +179,11 @@
   "338c2f7f27da": 2,
   "7d268cc4ed69": 2,
   "9771da20d0e3": 2,
-  "dbc84fb0e4c0": 3,
   "cd177e664523": 2,
   "896fdde4d345": 2,
   "69dddb186822": 2,
-  "caf2d356aee2": 2,
-  "a141a5321918": 2,
   "a577ba3c159b": 2,
+  "a141a5321918": 2,
   "ecd47f77b13f": 3,
   "2c14828353fe": 2,
   "bc8762f83e46": 2,
@@ -192,6 +191,7 @@
   "c96392bf781f": 2,
   "42349e680e87": 2,
   "c90bb4231593": 2,
+  "dbc84fb0e4c0": 3,
   "980a54fe2937": 2,
   "76d8974dfa82": 2,
   "e29fef941046": 2,
@@ -224,15 +224,14 @@
   "633d0799f8c2": 2,
   "43e37c02d7a4": 2,
   "0b4451234c9b": 2,
-  "2b1e0f9ee50d": 2,
   "6a38621414dd": 2,
-  "b7ba09f30e22": 2,
+  "2b1e0f9ee50d": 2,
   "bf4aa22ed78c": 2,
+  "b7ba09f30e22": 2,
   "af75defeaa53": 2,
   "b95cad52cfb4": 3,
   "6b2723ce9b05": 3,
   "ef2dab5c6367": 4,
-  "76877b3af101": 2,
   "0950d2afa1e6": 5,
   "5060144cd03d": 4,
   "1e401531d6bb": 3,
@@ -245,25 +244,6 @@
   "c1783174fefc": 2
  },
  "posted": {
-  "vt:513aa116e284": {
-   "at": 1798669338.5380182,
-   "toks": [
-    "all",
-    "chiesa",
-    "dal",
-    "del",
-    "della",
-    "di",
-    "flop",
-    "idea",
-    "italia",
-    "liverpool",
-    "roma",
-    "sogna",
-    "tornare"
-   ],
-   "score": 5.62
-  },
   "vt:3fd109e42cbe": {
    "at": 1798669637.8202887,
    "toks": [
@@ -13069,6 +13049,19 @@
     "transferde",
     "çifte",
     "çok"
+   ],
+   "score": 5.62
+  },
+  "vt:0e02686c2185": {
+   "at": 1798842315.9889364,
+   "toks": [
+    "abandoning",
+    "accuse",
+    "gm",
+    "kristap",
+    "porzingi",
+    "team",
+    "warrior"
    ],
    "score": 5.62
   }
