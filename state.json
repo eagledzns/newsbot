@@ -142,19 +142,20 @@
   }
  },
  "coverage": {
-  "c659f6e2e9a2": 5,
+  "d20fe4fabae5": 3,
+  "7b785245516b": 2,
   "6e8b4ec41226": 2,
+  "cd177e664523": 4,
   "1fd6a21d0fdb": 7,
-  "d20fe4fabae5": 2,
   "ea7ca2574bce": 6,
   "2ed22dc73f5e": 2,
-  "a138a2f1ebaf": 3,
   "fbc7ea40398d": 4,
   "74f7d8fcf6a6": 2,
   "ffa16fbec7ac": 3,
   "8641f6dde2c3": 2,
   "dbb5d07a800a": 2,
   "bbd91bcc629a": 8,
+  "a138a2f1ebaf": 2,
   "7a8cba963c8a": 6,
   "471ff13d38a6": 7,
   "e5023be8d6b7": 2,
@@ -163,17 +164,16 @@
   "b38a4618185c": 2,
   "ebeb348a020a": 2,
   "2b1e0f9ee50d": 3,
-  "0ee71428b655": 3,
   "21a0cc1db9ec": 2,
-  "cd177e664523": 2,
-  "29f6af5cf050": 4,
-  "6f0e402b013e": 3,
   "373a4956188a": 2,
+  "6f0e402b013e": 3,
   "c40030323c14": 3,
-  "229372a597f7": 2,
+  "29f6af5cf050": 4,
   "7188d898b197": 2,
+  "caf2d356aee2": 2,
   "8eea137d3454": 2,
   "152dcac606b0": 2,
+  "6b9dcb293b5f": 3,
   "3fd963d10db2": 2,
   "eaa7977d197a": 2,
   "44eb6e07d2d4": 4,
@@ -183,16 +183,14 @@
   "f20754a9a88c": 3,
   "dc757be4bd3e": 2,
   "cf2196929452": 4,
-  "5f2c5a0e7d10": 5,
   "9e749b970c94": 2,
+  "5f2c5a0e7d10": 5,
   "5aa233551e61": 4,
   "338c2f7f27da": 2,
   "7d268cc4ed69": 2,
-  "896fdde4d345": 2,
   "69dddb186822": 2,
-  "6b9dcb293b5f": 2,
-  "a141a5321918": 2,
   "a577ba3c159b": 2,
+  "a141a5321918": 2,
   "ecd47f77b13f": 3,
   "ddee8d0e2e6f": 2,
   "2c14828353fe": 2,
@@ -219,8 +217,8 @@
   "83454e47d460": 4,
   "11468c246b53": 2,
   "a829b5501432": 2,
-  "936976300442": 2,
   "6bcf460cd094": 2,
+  "936976300442": 2,
   "4212706fc9b5": 2,
   "b5d22c8918f0": 2,
   "fe9a25e1a278": 3,
@@ -249,41 +247,6 @@
   "b581032d75a3": 2
  },
  "posted": {
-  "vt:831f11c1c216": {
-   "at": 1798672664.8733084,
-   "toks": [
-    "basketball",
-    "big",
-    "day",
-    "game",
-    "live",
-    "non",
-    "opener",
-    "purdue",
-    "re",
-    "ten",
-    "usc",
-    "vs"
-   ],
-   "score": 5.62
-  },
-  "vt:24b4b388e8fb": {
-   "at": 1798672664.8733084,
-   "toks": [
-    "'milk'",
-    "apologise",
-    "big",
-    "bos",
-    "cow",
-    "gucci",
-    "like",
-    "owner",
-    "saying",
-    "spender",
-    "they"
-   ],
-   "score": 5.62
-  },
   "34da0914ec87": {
    "at": 1798672965.014445,
    "toks": [
@@ -13146,6 +13109,73 @@
     "we"
    ],
    "score": 5.62
+  },
+  "51c61082cc6f": {
+   "at": 1798845616.2121081,
+   "toks": [
+    "assassinate",
+    "iran",
+    "israel",
+    "khamenei",
+    "leader",
+    "mojtaba",
+    "say",
+    "source",
+    "supreme",
+    "trie"
+   ],
+   "score": 6.7
+  },
+  "53e8c06c3cf8": {
+   "at": 1798845616.2121081,
+   "toks": [
+    "ahead",
+    "day",
+    "eisenkot",
+    "iran",
+    "meeting",
+    "scoop",
+    "speak",
+    "trump",
+    "year"
+   ],
+   "score": 5.56
+  },
+  "vt:b01ff7433540": {
+   "at": 1798845616.2121081,
+   "toks": [
+    "'the",
+    "about",
+    "craig",
+    "daniel",
+    "everything",
+    "know",
+    "magician",
+    "narnia",
+    "need",
+    "nephew'",
+    "superfan",
+    "you"
+   ],
+   "score": 5.62
+  },
+  "vt:cd24b7e2b0d4": {
+   "at": 1798845616.2121081,
+   "toks": [
+    "apparent",
+    "bombing",
+    "high",
+    "iran",
+    "mashhad",
+    "official",
+    "outlet",
+    "ranking",
+    "report",
+    "saudi",
+    "strike",
+    "targeted"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14821,6 +14851,19 @@
     "trump"
    ],
    "score": 8.46
+  },
+  "us:a4bbf4c9f704": {
+   "at": 1798845616.2121081,
+   "toks": [
+    "breaking",
+    "explosion",
+    "iranian",
+    "media",
+    "report",
+    "state",
+    "tehran"
+   ],
+   "score": 7.03
   }
  }
 }
