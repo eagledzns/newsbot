@@ -161,8 +161,8 @@
   "7a8cba963c8a": 6,
   "cd177e664523": 3,
   "471ff13d38a6": 7,
-  "ebeb348a020a": 2,
   "2b1e0f9ee50d": 3,
+  "ebeb348a020a": 2,
   "373a4956188a": 2,
   "9706ad2f201c": 2,
   "6f0e402b013e": 3,
@@ -173,9 +173,9 @@
   "152dcac606b0": 2,
   "e5023be8d6b7": 2,
   "44eb6e07d2d4": 4,
-  "f20754a9a88c": 3,
   "72fdc27df8b9": 2,
   "efddbc509847": 2,
+  "f20754a9a88c": 3,
   "dc757be4bd3e": 2,
   "cf2196929452": 4,
   "5f2c5a0e7d10": 5,
@@ -183,8 +183,8 @@
   "980a54fe2937": 3,
   "338c2f7f27da": 2,
   "7d268cc4ed69": 2,
-  "a141a5321918": 2,
   "a577ba3c159b": 2,
+  "a141a5321918": 2,
   "ecd47f77b13f": 3,
   "9e749b970c94": 2,
   "ddee8d0e2e6f": 2,
@@ -195,8 +195,8 @@
   "dbc84fb0e4c0": 3,
   "76d8974dfa82": 2,
   "3e5580dfa968": 2,
-  "e29fef941046": 2,
   "bc335c8a61ce": 3,
+  "e29fef941046": 2,
   "dedb17d8c13e": 2,
   "3fd963d10db2": 2,
   "eaa7977d197a": 2,
@@ -206,15 +206,14 @@
   "02b49ee755f8": 2,
   "906801f103fd": 2,
   "b89248658fbc": 2,
-  "69c28606e11d": 2,
   "9b102e4a0372": 2,
   "668b4aeca492": 3,
   "83454e47d460": 4,
   "11468c246b53": 2,
   "a829b5501432": 2,
   "af75defeaa53": 2,
-  "6bcf460cd094": 2,
   "936976300442": 2,
+  "6bcf460cd094": 2,
   "4212706fc9b5": 2,
   "b5d22c8918f0": 2,
   "fe9a25e1a278": 3,
@@ -244,21 +243,6 @@
   "b581032d75a3": 2
  },
  "posted": {
-  "vt:18d673f3da5a": {
-   "at": 1798674765.579271,
-   "toks": [
-    "full",
-    "honour",
-    "list",
-    "meet",
-    "oxfordshire",
-    "pdf",
-    "recognised",
-    "resident",
-    "year"
-   ],
-   "score": 5.62
-  },
   "vt:d177b4d1d9e6": {
    "at": 1798675065.7077491,
    "toks": [
@@ -13195,6 +13179,55 @@
     "tehran"
    ],
    "score": 5.62
+  },
+  "vt:5f9f2ef8067e": {
+   "at": 1798847716.1944442,
+   "toks": [
+    "bowl",
+    "cfp",
+    "channel",
+    "delay",
+    "forest",
+    "how",
+    "live",
+    "rose",
+    "sarkisian",
+    "steve",
+    "stream",
+    "texa",
+    "time",
+    "tv",
+    "vs",
+    "wake",
+    "watch"
+   ],
+   "score": 6.03
+  },
+  "vt:e7a748f0e2f7": {
+   "at": 1798847716.1944442,
+   "toks": [
+    "about",
+    "all",
+    "biggest",
+    "comment",
+    "during",
+    "fan",
+    "game",
+    "herbstreit",
+    "kirk",
+    "know",
+    "leavitt",
+    "lsu",
+    "need",
+    "player",
+    "sam",
+    "tell",
+    "tennessee",
+    "they",
+    "who",
+    "year"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14947,6 +14980,57 @@
     "targeted"
    ],
    "score": 6.77
+  },
+  "us:e38fc487d9f4": {
+   "at": 1798847716.1944442,
+   "toks": [
+    "cuba",
+    "drone",
+    "ground",
+    "intel",
+    "more",
+    "take",
+    "troop",
+    "trump",
+    "us"
+   ],
+   "score": 7.43
+  },
+  "us:b52ffc123a30": {
+   "at": 1798847716.1944442,
+   "toks": [
+    "collapsed",
+    "flight",
+    "front",
+    "gear",
+    "jetblue",
+    "land",
+    "landing"
+   ],
+   "score": 7.15
+  },
+  "us:5f9f2ef8067e": {
+   "at": 1798847716.1944442,
+   "toks": [
+    "bowl",
+    "cfp",
+    "channel",
+    "delay",
+    "forest",
+    "how",
+    "live",
+    "rose",
+    "sarkisian",
+    "steve",
+    "stream",
+    "texa",
+    "time",
+    "tv",
+    "vs",
+    "wake",
+    "watch"
+   ],
+   "score": 6.03
   }
  }
 }
