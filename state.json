@@ -145,28 +145,26 @@
   "b76a01b06a92": 4,
   "51b0bcd0037f": 4,
   "1fd6a21d0fdb": 6,
-  "df4db1a938e4": 3,
+  "bf4edb3dd299": 2,
   "bbd91bcc629a": 9,
   "11860f51816e": 2,
   "ebeb348a020a": 2,
-  "279aa187934b": 3,
-  "8b7101dedc5e": 2,
   "471ff13d38a6": 6,
   "c40030323c14": 3,
   "eaa7977d197a": 4,
-  "af75defeaa53": 5,
+  "9b7dee3e0d02": 2,
+  "74f7d8fcf6a6": 4,
   "72fdc27df8b9": 2,
   "f20754a9a88c": 3,
   "21a0cc1db9ec": 2,
   "02b1912c02fe": 3,
-  "3bdfc42f57c0": 2,
+  "6d55de4f1098": 2,
   "5aa233551e61": 4,
   "7a8cba963c8a": 5,
-  "6d55de4f1098": 2,
   "9771da20d0e3": 2,
+  "373a4956188a": 2,
   "4fd1ef08dab2": 2,
   "cd177e664523": 2,
-  "373a4956188a": 2,
   "964107b2bfb8": 6,
   "ef2dab5c6367": 5,
   "b5d22c8918f0": 2,
@@ -176,33 +174,28 @@
   "338c2f7f27da": 2,
   "4fb5e9da485b": 3,
   "e29fef941046": 2,
-  "229372a597f7": 2,
   "07043277d340": 2,
   "465aea57ab35": 2,
   "44eb6e07d2d4": 3,
   "14b356f97b9f": 2,
   "02b49ee755f8": 2,
   "906801f103fd": 2,
+  "5308b2616de0": 2,
   "16cf9f5eaaa3": 2,
   "84c77e28e4c9": 2,
-  "b89248658fbc": 2,
   "ef4ded125660": 2,
   "a138a2f1ebaf": 2,
-  "28efd0daddd8": 2,
   "c9436abdc661": 2,
   "b7de961ac560": 3,
   "668b4aeca492": 3,
   "83454e47d460": 4,
   "ddd79f4c2d9d": 3,
-  "9706ad2f201c": 2,
   "8641f6dde2c3": 2,
   "c86dbc052dd6": 3,
-  "1a718cd2a4cd": 2,
   "11468c246b53": 2,
   "a829b5501432": 2,
   "467896a5fac0": 2,
   "4aaba3974964": 2,
-  "cb9dd98f9664": 3,
   "4212706fc9b5": 2,
   "fe9a25e1a278": 3,
   "7db11b8628d2": 2,
@@ -219,10 +212,11 @@
   "bf4aa22ed78c": 2,
   "b7ba09f30e22": 2,
   "f88d352e34a3": 3,
-  "35b6fa599eed": 2,
   "5f2c5a0e7d10": 3,
+  "35b6fa599eed": 2,
   "b95cad52cfb4": 3,
   "76877b3af101": 2,
+  "cb9dd98f9664": 2,
   "ecd47f77b13f": 2,
   "6b2723ce9b05": 2,
   "1e401531d6bb": 3,
@@ -231,68 +225,13 @@
   "72489063a992": 2,
   "0f74cc87791e": 2,
   "c17ea98fd9b0": 2,
-  "1b041e1130d1": 2,
+  "38039125e210": 3,
   "b581032d75a3": 2,
-  "cac56f49ab52": 3,
   "f20ffb5a10ae": 2,
   "70ab0bff0fee": 2,
-  "6be492c22a37": 2,
   "c1783174fefc": 2
  },
  "posted": {
-  "448cc79e8517": {
-   "at": 1798660338.2662163,
-   "toks": [
-    "aldi",
-    "cole",
-    "dan",
-    "day",
-    "eve",
-    "guide",
-    "hour",
-    "kmart",
-    "know",
-    "murphy",
-    "open",
-    "start",
-    "trading",
-    "what",
-    "woolworth",
-    "year",
-    "your"
-   ],
-   "score": 6.71
-  },
-  "vt:24dbccbf6805": {
-   "at": 1798660338.2662163,
-   "toks": [
-    "do",
-    "january",
-    "man",
-    "marcu",
-    "rashford",
-    "should",
-    "utd",
-    "what"
-   ],
-   "score": 5.73
-  },
-  "vt:03c0b743773c": {
-   "at": 1798660338.2662163,
-   "toks": [
-    "arsenal",
-    "fulham",
-    "league",
-    "live",
-    "manchester",
-    "more",
-    "premier",
-    "schedule",
-    "sunderland",
-    "united"
-   ],
-   "score": 5.62
-  },
   "vt:2265e0b46c19": {
    "at": 1798660637.887205,
    "toks": [
@@ -13013,6 +12952,37 @@
     "storm"
    ],
    "score": 6.32
+  },
+  "vt:c51dd6c9dcc0": {
+   "at": 1798833315.9976943,
+   "toks": [
+    "burres",
+    "dame",
+    "football",
+    "former",
+    "ha",
+    "nfl",
+    "notre",
+    "plaxico",
+    "player",
+    "several",
+    "son"
+   ],
+   "score": 6.32
+  },
+  "vt:06565e5611f2": {
+   "at": 1798833315.9976943,
+   "toks": [
+    "earner",
+    "finish",
+    "monday",
+    "paying",
+    "security",
+    "social",
+    "tax",
+    "top"
+   ],
+   "score": 5.73
   }
  },
  "wiki": {
@@ -14662,6 +14632,38 @@
     "waiting",
     "wake",
     "want"
+   ],
+   "score": 6.32
+  },
+  "us:55799ae967ab": {
+   "at": 1798833315.9976943,
+   "toks": [
+    "detail",
+    "explosion",
+    "give",
+    "injured",
+    "into",
+    "ny",
+    "official",
+    "that",
+    "truck"
+   ],
+   "score": 6.92
+  },
+  "us:c51dd6c9dcc0": {
+   "at": 1798833315.9976943,
+   "toks": [
+    "burres",
+    "dame",
+    "football",
+    "former",
+    "ha",
+    "nfl",
+    "notre",
+    "plaxico",
+    "player",
+    "several",
+    "son"
    ],
    "score": 6.32
   }
