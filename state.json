@@ -142,7 +142,7 @@
   }
  },
  "coverage": {
-  "b76a01b06a92": 7,
+  "b76a01b06a92": 6,
   "ffa16fbec7ac": 3,
   "1fd6a21d0fdb": 6,
   "51b0bcd0037f": 2,
@@ -154,9 +154,10 @@
   "471ff13d38a6": 7,
   "11860f51816e": 2,
   "ebeb348a020a": 2,
+  "a138a2f1ebaf": 3,
   "eaa7977d197a": 4,
-  "c40030323c14": 3,
   "f77e60ea70f5": 2,
+  "c40030323c14": 3,
   "5aa233551e61": 5,
   "cd177e664523": 3,
   "8eea137d3454": 2,
@@ -164,15 +165,15 @@
   "efddbc509847": 2,
   "f20754a9a88c": 3,
   "21a0cc1db9ec": 2,
+  "373a4956188a": 2,
   "cf2196929452": 4,
   "29f6af5cf050": 4,
-  "373a4956188a": 2,
   "74f7d8fcf6a6": 2,
   "3bdfc42f57c0": 2,
   "5f2c5a0e7d10": 5,
   "338c2f7f27da": 2,
   "9771da20d0e3": 2,
-  "0a603eaa6711": 2,
+  "d976d01ce35d": 2,
   "d7eeb52ab861": 2,
   "896fdde4d345": 2,
   "caf2d356aee2": 2,
@@ -194,12 +195,11 @@
   "465aea57ab35": 2,
   "14b356f97b9f": 2,
   "02b49ee755f8": 2,
-  "906801f103fd": 2,
   "5308b2616de0": 2,
+  "906801f103fd": 2,
   "84c77e28e4c9": 2,
   "b89248658fbc": 2,
   "ef4ded125660": 2,
-  "a138a2f1ebaf": 2,
   "28efd0daddd8": 2,
   "668b4aeca492": 3,
   "83454e47d460": 4,
@@ -241,8 +241,8 @@
   "f88d352e34a3": 2,
   "3b8532007444": 2,
   "27d6dd079c25": 2,
-  "1b041e1130d1": 2,
   "c17ea98fd9b0": 2,
+  "1b041e1130d1": 2,
   "b581032d75a3": 2,
   "f20ffb5a10ae": 2,
   "70ab0bff0fee": 2,
@@ -251,42 +251,6 @@
   "c1783174fefc": 2
  },
  "posted": {
-  "vt:04d8cbe7aa45": {
-   "at": 1798664238.6855743,
-   "toks": [
-    "arsenal",
-    "launch",
-    "live",
-    "man",
-    "manzambi",
-    "move",
-    "new",
-    "shock",
-    "stone",
-    "transfer",
-    "utd",
-    "want"
-   ],
-   "score": 5.62
-  },
-  "vt:59e4a69ac218": {
-   "at": 1798664238.6855743,
-   "toks": [
-    "deal",
-    "era",
-    "every",
-    "hib",
-    "mackay",
-    "malky",
-    "microscope",
-    "rated",
-    "sacking",
-    "signing",
-    "transfer",
-    "under"
-   ],
-   "score": 5.62
-  },
   "9e37d2aa1526": {
    "at": 1798664537.8172224,
    "toks": [
@@ -13103,6 +13067,31 @@
     "team"
    ],
    "score": 5.62
+  },
+  "vt:3e3dd54f8dde": {
+   "at": 1798837216.5784044,
+   "toks": [
+    "afc",
+    "bengal",
+    "bill",
+    "bracket",
+    "brown",
+    "can",
+    "clinch",
+    "down",
+    "lock",
+    "mode",
+    "must",
+    "nfl",
+    "no",
+    "north",
+    "playoff",
+    "scenario",
+    "seed",
+    "week",
+    "win"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14785,6 +14774,16 @@
     "year"
    ],
    "score": 7.04
+  },
+  "us:151e1d2f9752": {
+   "at": 1798837216.5784044,
+   "toks": [
+    "ball",
+    "lamelo",
+    "night",
+    "rough"
+   ],
+   "score": 7.7
   }
  }
 }
