@@ -155,8 +155,7 @@
   "28efd0daddd8": 2,
   "c40030323c14": 3,
   "eaa7977d197a": 4,
-  "af75defeaa53": 6,
-  "ef2dab5c6367": 5,
+  "af75defeaa53": 5,
   "72fdc27df8b9": 2,
   "f20754a9a88c": 3,
   "21a0cc1db9ec": 2,
@@ -170,8 +169,10 @@
   "cd177e664523": 2,
   "373a4956188a": 2,
   "964107b2bfb8": 6,
+  "ef2dab5c6367": 5,
   "b5d22c8918f0": 2,
   "c96392bf781f": 2,
+  "c90bb4231593": 2,
   "546fdae34218": 3,
   "338c2f7f27da": 2,
   "4fb5e9da485b": 3,
@@ -203,12 +204,14 @@
   "752ad1c35d0b": 2,
   "4aaba3974964": 2,
   "cb9dd98f9664": 3,
+  "4212706fc9b5": 2,
   "fe9a25e1a278": 3,
   "7db11b8628d2": 2,
   "372087fbc2b7": 2,
+  "0a603eaa6711": 2,
   "e2b220210985": 3,
-  "5c780fe01e61": 2,
   "d9fd072a3f29": 2,
+  "5c780fe01e61": 2,
   "fb539ad598e3": 2,
   "43e37c02d7a4": 2,
   "0b4451234c9b": 2,
@@ -229,55 +232,16 @@
   "4b4b2badd33a": 2,
   "72489063a992": 2,
   "0f74cc87791e": 2,
-  "cac56f49ab52": 3,
+  "1b041e1130d1": 2,
   "c17ea98fd9b0": 2,
   "b581032d75a3": 2,
+  "cac56f49ab52": 3,
   "f20ffb5a10ae": 2,
   "70ab0bff0fee": 2,
-  "6be492c22a37": 2,
-  "c1783174fefc": 2
+  "c1783174fefc": 2,
+  "6be492c22a37": 2
  },
  "posted": {
-  "vt:7ffa4d97a253": {
-   "at": 1798659738.1074715,
-   "toks": [
-    "announcement",
-    "despite",
-    "entering",
-    "jesse",
-    "legree",
-    "midseason",
-    "oregon",
-    "portal",
-    "re",
-    "reportedly",
-    "signing",
-    "star",
-    "state",
-    "transfer",
-    "wr"
-   ],
-   "score": 5.62
-  },
-  "vt:b631d30bdea7": {
-   "at": 1798659738.1074715,
-   "toks": [
-    "'super",
-    "actor",
-    "confirmed",
-    "despite",
-    "harry",
-    "impressive'",
-    "mourn",
-    "performance",
-    "potter",
-    "recasting",
-    "season",
-    "tv",
-    "viewer"
-   ],
-   "score": 5.62
-  },
   "vt:367251ea82a4": {
    "at": 1798660038.1520214,
    "toks": [
@@ -13051,6 +13015,42 @@
     "year"
    ],
    "score": 7.28
+  },
+  "vt:50fb19646fea": {
+   "at": 1798832716.0564835,
+   "toks": [
+    "göcek",
+    "köprü",
+    "otoyollara",
+    "tüneli",
+    "ve",
+    "yeni",
+    "yıl",
+    "zammı"
+   ],
+   "score": 5.62
+  },
+  "vt:912184c2c0f3": {
+   "at": 1798832716.0564835,
+   "toks": [
+    "brighton",
+    "chelsea",
+    "city",
+    "everton",
+    "league",
+    "leed",
+    "man",
+    "matchday",
+    "more",
+    "newcastle",
+    "odd",
+    "premier",
+    "spur",
+    "united",
+    "utd",
+    "vs"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
@@ -14712,6 +14712,27 @@
     "warning"
    ],
    "score": 6.03
+  },
+  "us:38f98e9bde0e": {
+   "at": 1798832716.0564835,
+   "toks": [
+    "'we've",
+    "been",
+    "bowl",
+    "coache",
+    "don't",
+    "enough'",
+    "forest",
+    "long",
+    "longhorn",
+    "postponed",
+    "rose",
+    "texa",
+    "waiting",
+    "wake",
+    "want"
+   ],
+   "score": 6.32
   }
  }
 }
