@@ -152,18 +152,18 @@
   "8b7101dedc5e": 2,
   "28efd0daddd8": 2,
   "eaa7977d197a": 4,
+  "6d55de4f1098": 3,
   "ac154274fde0": 3,
   "471ff13d38a6": 6,
   "72fdc27df8b9": 2,
   "efddbc509847": 2,
   "02b1912c02fe": 3,
-  "0a1d182e5e07": 2,
-  "6d55de4f1098": 2,
+  "9771da20d0e3": 2,
   "cd177e664523": 2,
   "cf2196929452": 3,
   "964107b2bfb8": 6,
-  "7a8cba963c8a": 5,
   "373a4956188a": 2,
+  "7a8cba963c8a": 5,
   "752ad1c35d0b": 2,
   "546fdae34218": 3,
   "338c2f7f27da": 2,
@@ -193,13 +193,13 @@
   "467896a5fac0": 2,
   "c40030323c14": 2,
   "4aaba3974964": 2,
-  "cb9dd98f9664": 3,
   "5aa233551e61": 4,
+  "cb9dd98f9664": 3,
   "4212706fc9b5": 2,
   "b5d22c8918f0": 2,
   "8b5e2d3cd6d5": 2,
-  "7db11b8628d2": 2,
   "fe9a25e1a278": 3,
+  "7db11b8628d2": 2,
   "372087fbc2b7": 2,
   "e2b220210985": 3,
   "470c01eed538": 2,
@@ -232,8 +232,8 @@
   "72489063a992": 2,
   "0f74cc87791e": 2,
   "c17ea98fd9b0": 2,
-  "bb5d21b7c6d8": 3,
   "1b041e1130d1": 2,
+  "bb5d21b7c6d8": 3,
   "b581032d75a3": 2,
   "f20ffb5a10ae": 2,
   "70ab0bff0fee": 2,
@@ -244,17 +244,6 @@
   "c96392bf781f": 2
  },
  "posted": {
-  "vt:d9c7761c5ec9": {
-   "at": 1798657938.1150236,
-   "toks": [
-    "devrede",
-    "gülay",
-    "için",
-    "sefa",
-    "trabzonspor"
-   ],
-   "score": 5.62
-  },
   "vt:67bc8f7ada45": {
    "at": 1798658238.5089755,
    "toks": [
@@ -13045,6 +13034,45 @@
     "yaptın",
     "yi",
     "çömez"
+   ],
+   "score": 5.62
+  },
+  "vt:a8f7404f1244": {
+   "at": 1798830915.7918115,
+   "toks": [
+    "ban",
+    "britain",
+    "create",
+    "enact",
+    "free",
+    "generation",
+    "generational",
+    "groundbreaking",
+    "law",
+    "smoke",
+    "tobacco"
+   ],
+   "score": 5.62
+  },
+  "vt:8da0158148d3": {
+   "at": 1798830915.7918115,
+   "toks": [
+    "başlıyor",
+    "burak",
+    "kaç",
+    "kaçta",
+    "musun",
+    "mısın",
+    "ocak",
+    "rehberi",
+    "saat",
+    "tv",
+    "var",
+    "yaşında",
+    "yok",
+    "yılbaşı",
+    "özel",
+    "özçivit"
    ],
    "score": 5.62
   }
