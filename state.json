@@ -144,20 +144,20 @@
  "coverage": {
   "51b0bcd0037f": 4,
   "1fd6a21d0fdb": 6,
-  "4fac4eaa3b82": 2,
   "df4db1a938e4": 3,
   "bbd91bcc629a": 9,
-  "c40030323c14": 3,
   "b76a01b06a92": 4,
   "11860f51816e": 2,
   "ebeb348a020a": 2,
+  "279aa187934b": 3,
   "8b7101dedc5e": 2,
   "471ff13d38a6": 6,
   "28efd0daddd8": 2,
+  "c40030323c14": 3,
   "eaa7977d197a": 4,
-  "f20754a9a88c": 3,
+  "af75defeaa53": 6,
   "72fdc27df8b9": 2,
-  "279aa187934b": 3,
+  "f20754a9a88c": 3,
   "02b1912c02fe": 3,
   "5aa233551e61": 4,
   "3bdfc42f57c0": 2,
@@ -165,15 +165,17 @@
   "9771da20d0e3": 2,
   "4fd1ef08dab2": 2,
   "cd177e664523": 2,
-  "964107b2bfb8": 6,
   "373a4956188a": 2,
+  "964107b2bfb8": 6,
   "7a8cba963c8a": 5,
+  "b5d22c8918f0": 2,
   "c96392bf781f": 2,
   "546fdae34218": 3,
   "338c2f7f27da": 2,
   "4fb5e9da485b": 3,
   "e29fef941046": 2,
   "229372a597f7": 2,
+  "d4f4dfe7e607": 2,
   "07043277d340": 2,
   "465aea57ab35": 2,
   "44eb6e07d2d4": 3,
@@ -185,10 +187,9 @@
   "b89248658fbc": 2,
   "ef4ded125660": 2,
   "21a0cc1db9ec": 2,
-  "1a3e7db1c75e": 4,
   "a138a2f1ebaf": 2,
-  "c9436abdc661": 2,
   "b7de961ac560": 3,
+  "c9436abdc661": 2,
   "668b4aeca492": 3,
   "83454e47d460": 4,
   "ddd79f4c2d9d": 3,
@@ -203,7 +204,6 @@
   "4aaba3974964": 2,
   "cb9dd98f9664": 3,
   "4212706fc9b5": 2,
-  "b5d22c8918f0": 2,
   "fe9a25e1a278": 3,
   "7db11b8628d2": 2,
   "372087fbc2b7": 2,
@@ -219,8 +219,8 @@
   "bf4aa22ed78c": 2,
   "b7ba09f30e22": 2,
   "f88d352e34a3": 3,
-  "5f2c5a0e7d10": 3,
   "35b6fa599eed": 2,
+  "5f2c5a0e7d10": 3,
   "b95cad52cfb4": 3,
   "76877b3af101": 2,
   "ecd47f77b13f": 2,
@@ -233,43 +233,16 @@
   "72489063a992": 2,
   "f3b15c014c6a": 2,
   "0f74cc87791e": 2,
+  "1b041e1130d1": 2,
   "c17ea98fd9b0": 2,
   "bb5d21b7c6d8": 3,
-  "1b041e1130d1": 2,
   "f20ffb5a10ae": 2,
   "70ab0bff0fee": 2,
   "cac56f49ab52": 2,
-  "c1783174fefc": 2,
-  "6be492c22a37": 2
+  "6be492c22a37": 2,
+  "c1783174fefc": 2
  },
  "posted": {
-  "ea0f78367b63": {
-   "at": 1798659138.7052634,
-   "toks": [
-    "350m",
-    "500m",
-    "about",
-    "agree",
-    "child",
-    "harm",
-    "limit",
-    "million",
-    "minor",
-    "overhaul",
-    "owner",
-    "pay",
-    "platform",
-    "safety",
-    "settlement",
-    "snap",
-    "snapchat",
-    "teen",
-    "up",
-    "us",
-    "usage"
-   ],
-   "score": 5.66
-  },
   "vt:bac3ed0013d0": {
    "at": 1798659438.8975675,
    "toks": [
@@ -13082,6 +13055,28 @@
     "স্থিতিশীলতা"
    ],
    "score": 5.98
+  },
+  "vt:54f64b01064e": {
+   "at": 1798832116.4135115,
+   "toks": [
+    "20am",
+    "30am",
+    "ca",
+    "diego",
+    "issued",
+    "january",
+    "me",
+    "near",
+    "nw",
+    "pst",
+    "san",
+    "severe",
+    "thunderstorm",
+    "tornado",
+    "until",
+    "warning"
+   ],
+   "score": 6.03
   }
  },
  "wiki": {
@@ -14708,6 +14703,41 @@
     "scientist"
    ],
    "score": 7.34
+  },
+  "us:d66763087ca4": {
+   "at": 1798832116.4135115,
+   "toks": [
+    "again",
+    "down",
+    "going",
+    "larry",
+    "never",
+    "slide",
+    "uncle"
+   ],
+   "score": 7.0
+  },
+  "us:54f64b01064e": {
+   "at": 1798832116.4135115,
+   "toks": [
+    "20am",
+    "30am",
+    "ca",
+    "diego",
+    "issued",
+    "january",
+    "me",
+    "near",
+    "nw",
+    "pst",
+    "san",
+    "severe",
+    "thunderstorm",
+    "tornado",
+    "until",
+    "warning"
+   ],
+   "score": 6.03
   }
  }
 }
