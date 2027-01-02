@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/lalmonirhat-border-bsf-killing-2026-toll-16": {
-   "title": "BSF Kills Another Bangladeshi in Lalmonirhat; 2026 Toll Hits 16",
-   "desc": "BSF shot dead a Bangladeshi man near Lalmonirhat’s Burimari border and took his body into India, raising the 2026 toll to at least 16.",
-   "ts": 1798626260
-  },
   "https://www.nutshelltoday.com/article/dhaka-condemns-houthi-riyadh-strike-civilians": {
    "title": "“Attacks on Civilians Must Stop”: Dhaka Condemns Houthi Strike on Riyadh",
    "desc": "Dhaka condemns the Houthi missile strike on Riyadh that killed two women and injured 24, including a Bangladeshi, urging restraint and civilian protection.",
@@ -93,28 +88,29 @@
  },
  "coverage": {
   "7affb74cbcc6": 11,
-  "9285b16f17a4": 5,
   "58da3f8a3152": 8,
+  "9285b16f17a4": 5,
   "713e8af387ba": 7,
-  "3deecbd8165b": 4,
+  "b26f5097e9ea": 4,
+  "99914369e17e": 3,
   "a8c29c27fc66": 2,
   "b4089679fafd": 5,
   "014e6a0eca93": 3,
-  "25e4b242fce3": 3,
   "ec12f6347dc2": 2,
   "7d4d154d7fb5": 3,
   "1fd6a21d0fdb": 9,
-  "99914369e17e": 2,
-  "9018668346d3": 3,
   "4840c6fe37c7": 3,
+  "e3207e67826c": 2,
   "cff6172cc807": 2,
   "c17e74d1e4c7": 6,
   "b08da4a4316a": 2,
+  "461d3d636e16": 2,
   "acf729e218ff": 2,
+  "25e4b242fce3": 3,
   "3a11151c22da": 2,
   "638e1b046ccf": 2,
-  "e29fef941046": 3,
   "232d79285432": 2,
+  "39448f307bc8": 2,
   "60ddd3809f46": 2,
   "909cc5f94f89": 3,
   "cf6893a61023": 3,
@@ -130,7 +126,6 @@
   "31de40db46f0": 2,
   "3ec65fdd626b": 2,
   "d7eb21a9f69e": 2,
-  "4ffd5169f374": 2,
   "d890877a7d4e": 2,
   "de3a4ae7b727": 2,
   "1462bd7fecd9": 3,
@@ -147,10 +142,9 @@
   "708ff06b3f9f": 2,
   "8e084da6ad44": 3,
   "752ad1c35d0b": 2,
-  "05ed18b896da": 2,
+  "066a1b50bf88": 2,
   "e43447f22ecc": 2,
   "eb823e56603d": 2,
-  "7afaa75c5bfa": 2,
   "698b2035be81": 2,
   "471ff13d38a6": 4,
   "a7f700b7a572": 2,
@@ -158,18 +152,17 @@
   "fa81d211c630": 2,
   "bc8762f83e46": 2,
   "9465ced6fed5": 2,
-  "61af69919c5c": 2,
   "88997aeba511": 2,
   "89a41bb0c5d7": 5,
   "8eea137d3454": 2,
   "45b308f22a8d": 2,
-  "44eb6e07d2d4": 4,
   "f43e54546b5c": 2,
-  "54000f39f456": 2,
+  "44eb6e07d2d4": 4,
   "cd177e664523": 2,
   "a84bb80d9157": 2,
   "df809cd18fd4": 2,
   "5aa233551e61": 3,
+  "e29fef941046": 2,
   "37e3af690878": 2,
   "5dcfc05dc96c": 2,
   "80370b664176": 2,
@@ -184,47 +177,10 @@
   "11468c246b53": 2,
   "a829b5501432": 2,
   "4212706fc9b5": 2,
-  "297c0f6c8f2d": 2
+  "297c0f6c8f2d": 2,
+  "fe9a25e1a278": 2
  },
  "posted": {
-  "36c854921c03": {
-   "at": 1798712605.8277502,
-   "toks": [
-    "armed",
-    "biggest",
-    "eve",
-    "firework",
-    "heavily",
-    "heavy",
-    "police",
-    "prepare",
-    "presence",
-    "secure",
-    "sydney",
-    "year"
-   ],
-   "score": 6.12
-  },
-  "vt:4a7402a8df00": {
-   "at": 1798712605.8277502,
-   "toks": [
-    "akaryakıt",
-    "benzin",
-    "fiyatlarında",
-    "için",
-    "karar",
-    "lpg",
-    "motorin",
-    "oranı",
-    "sigarada",
-    "ve",
-    "yeni",
-    "zam",
-    "önlemi",
-    "ötv"
-   ],
-   "score": 6.32
-  },
   "3e8ccffa3acd": {
    "at": 1798712905.2986465,
    "toks": [
@@ -14610,6 +14566,41 @@
     "يواصل"
    ],
    "score": 5.62
+  },
+  "vt:401b803b94bc": {
+   "at": 1798885543.874719,
+   "toks": [
+    "attack",
+    "international",
+    "iran",
+    "new",
+    "retaliatory",
+    "ইরান",
+    "একযোগ",
+    "একাধিক",
+    "ক্ষেপণাস্ত্",
+    "দেশ",
+    "হামলা"
+   ],
+   "score": 6.09
+  },
+  "vt:fdc2a45f09d2": {
+   "at": 1798885543.874719,
+   "toks": [
+    "ekattor",
+    "igp",
+    "tv",
+    "আইজিপি",
+    "এআই",
+    "গু",
+    "গোপালগঞ্জ",
+    "তৈরি",
+    "বাহিনী",
+    "ভিডিও",
+    "যৌথ",
+    "লিবর্ষণ"
+   ],
+   "score": 6.09
   }
  },
  "wiki": {
