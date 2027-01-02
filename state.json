@@ -87,47 +87,46 @@
   }
  },
  "coverage": {
-  "bf0c761ee009": 17,
+  "eefbe545d249": 16,
   "711d1f734f15": 8,
   "e83d03fe3f47": 3,
-  "ab500773a65a": 2,
   "7f02fc06451f": 2,
+  "683632d1a78c": 3,
   "27a75716745a": 2,
   "0ede831b3ea0": 5,
   "ba3e8e77e78d": 4,
   "c6cd45bab9a3": 5,
-  "683632d1a78c": 3,
   "b1decd6cd72b": 4,
   "115ea89510e6": 2,
+  "bc9063931053": 3,
   "8ec4f7f9f1fe": 6,
-  "bc9063931053": 2,
+  "9e3e8c225fa4": 3,
   "4230d9da1f40": 2,
   "ed0310807e53": 2,
   "b3808b39b353": 3,
   "3a51ae658d97": 3,
-  "2ec485535c0b": 3,
   "b08da4a4316a": 2,
   "b09bc9a8f23e": 2,
-  "9e3e8c225fa4": 3,
+  "2ec485535c0b": 3,
   "76b5b4669f38": 2,
-  "1cbfec859e46": 2,
   "47e2c8cfbfe1": 3,
-  "b4089679fafd": 5,
   "5397b9bf8a26": 4,
-  "0498f6c03fc1": 2,
   "4bdaa6ec91fb": 5,
   "1f64d90b1a80": 2,
   "1fe4903045b7": 2,
   "461d3d636e16": 2,
+  "b4089679fafd": 5,
   "3a11151c22da": 2,
+  "c91982f0e7c5": 2,
   "d890877a7d4e": 3,
   "07d12f1c71db": 2,
   "bc407fb2ed06": 2,
   "29c438b70ff8": 2,
   "155da91f358a": 2,
+  "232d79285432": 2,
+  "36af369248f1": 3,
   "465a5613953a": 3,
   "200efef33dad": 2,
-  "36af369248f1": 3,
   "60fd119ae68d": 2,
   "1b7b389d7cd7": 2,
   "d25ee32dbded": 2,
@@ -165,24 +164,23 @@
   "31d53acc80c7": 2,
   "1a6f3398e599": 2,
   "ceacc0624688": 2,
-  "9750bbb60d5b": 2,
   "9c226c25bd05": 2,
   "708ff06b3f9f": 2,
   "6e6d580e747b": 2,
   "eb823e56603d": 2,
-  "cda0d8532c56": 3,
   "c7ce40664f75": 4,
   "317a9136061f": 2,
   "fa81d211c630": 2,
+  "cda0d8532c56": 3,
   "45c5049ea5fa": 2,
   "3863aa198ce4": 3,
   "cd177e664523": 2,
   "e9a191930da7": 2,
   "a84bb80d9157": 2,
-  "4f1fbff47c8f": 3,
   "37e3af690878": 2,
+  "ae318e554bc1": 2,
   "89a41bb0c5d7": 2,
-  "ae318e554bc1": 2
+  "4f1fbff47c8f": 2
  },
  "posted": {
   "vt:4ff6b4cbb40b": {
@@ -14922,6 +14920,42 @@
     "হাড়"
    ],
    "score": 6.1
+  },
+  "vt:5fdc5e958a32": {
+   "at": 1798902355.9285405,
+   "toks": [
+    "artist",
+    "awkward",
+    "con",
+    "facing",
+    "marco",
+    "moment",
+    "rubio",
+    "trump",
+    "tweet"
+   ],
+   "score": 6.41
+  },
+  "vt:86026961dc19": {
+   "at": 1798902355.9285405,
+   "toks": [
+    "al",
+    "contestazione",
+    "di",
+    "diretta",
+    "fiorentina",
+    "franchi",
+    "gattuso",
+    "la",
+    "lazio",
+    "oggi",
+    "partita",
+    "segui",
+    "serie",
+    "tra",
+    "vanoli"
+   ],
+   "score": 6.41
   }
  },
  "wiki": {
@@ -17317,6 +17351,21 @@
     "what"
    ],
    "score": 6.32
+  },
+  "us:5fdc5e958a32": {
+   "at": 1798902355.9285405,
+   "toks": [
+    "artist",
+    "awkward",
+    "con",
+    "facing",
+    "marco",
+    "moment",
+    "rubio",
+    "trump",
+    "tweet"
+   ],
+   "score": 6.03
   }
  }
 }
