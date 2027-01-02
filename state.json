@@ -142,23 +142,25 @@
   }
  },
  "coverage": {
-  "cce246875e7d": 7,
-  "8538cd07bd37": 2,
-  "d20fe4fabae5": 7,
+  "c69597a06aa0": 5,
+  "cce246875e7d": 3,
+  "d20fe4fabae5": 8,
+  "5ae03f137092": 2,
   "1fd6a21d0fdb": 7,
-  "2ed22dc73f5e": 3,
   "ea7ca2574bce": 7,
   "471ff13d38a6": 7,
+  "8641f6dde2c3": 2,
   "fbc7ea40398d": 4,
-  "b38a4618185c": 2,
-  "bbd91bcc629a": 9,
+  "44dd7c5d2074": 2,
   "ffa16fbec7ac": 3,
   "dbb5d07a800a": 2,
+  "b38a4618185c": 2,
+  "bbd91bcc629a": 8,
   "7a8cba963c8a": 6,
-  "8641f6dde2c3": 2,
   "373a4956188a": 2,
   "2b1e0f9ee50d": 3,
   "ebeb348a020a": 2,
+  "29f6af5cf050": 4,
   "729c39d5bb5f": 2,
   "9706ad2f201c": 2,
   "6f0e402b013e": 3,
@@ -168,6 +170,7 @@
   "152dcac606b0": 2,
   "44eb6e07d2d4": 4,
   "f20754a9a88c": 3,
+  "72fdc27df8b9": 2,
   "efddbc509847": 2,
   "dc757be4bd3e": 2,
   "cf2196929452": 4,
@@ -190,8 +193,8 @@
   "e29fef941046": 2,
   "bc335c8a61ce": 3,
   "dedb17d8c13e": 2,
-  "eaa7977d197a": 2,
   "8fcf1a96cbaa": 2,
+  "eaa7977d197a": 2,
   "1d3d784152ef": 2,
   "14b356f97b9f": 2,
   "f7acaabcabec": 2,
@@ -203,14 +206,13 @@
   "668b4aeca492": 3,
   "83454e47d460": 4,
   "11468c246b53": 2,
-  "29f6af5cf050": 3,
   "a829b5501432": 2,
   "af75defeaa53": 2,
   "6bcf460cd094": 2,
   "4212706fc9b5": 2,
   "b5d22c8918f0": 2,
-  "7db11b8628d2": 2,
   "fe9a25e1a278": 3,
+  "7db11b8628d2": 2,
   "b7de961ac560": 2,
   "e2b220210985": 3,
   "08cd377f8379": 3,
@@ -13374,6 +13376,36 @@
     "çeyrek"
    ],
    "score": 5.62
+  },
+  "vt:c841e09303a9": {
+   "at": 1798850129.4778042,
+   "toks": [
+    "base",
+    "confirm",
+    "iran",
+    "iranian",
+    "media",
+    "report",
+    "retaliation",
+    "strike",
+    "trump",
+    "us"
+   ],
+   "score": 6.13
+  },
+  "vt:689f3e49828e": {
+   "at": 1798850129.4778042,
+   "toks": [
+    "barrage",
+    "escalate",
+    "iran",
+    "israel",
+    "launche",
+    "missile",
+    "toward",
+    "war"
+   ],
+   "score": 6.11
   }
  },
  "wiki": {
@@ -15249,6 +15281,21 @@
     "transfer"
    ],
    "score": 6.03
+  },
+  "us:7d56dd9bfcf1": {
+   "at": 1798850129.4778042,
+   "toks": [
+    "against",
+    "breaking",
+    "iran",
+    "israel",
+    "launched",
+    "multiple",
+    "official",
+    "per",
+    "strike"
+   ],
+   "score": 7.84
   }
  }
 }
