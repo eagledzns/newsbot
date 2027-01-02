@@ -161,21 +161,20 @@
   "d20fe4fabae5": 3,
   "fbc7ea40398d": 4,
   "0e373498cf91": 3,
-  "a2a475bac576": 2,
-  "ef2dab5c6367": 5,
+  "ef2dab5c6367": 4,
   "be98aaaa4bff": 2,
   "8641f6dde2c3": 2,
-  "29f6af5cf050": 5,
   "f97d53cc602d": 2,
   "2b1e0f9ee50d": 3,
   "ffa16fbec7ac": 2,
   "ebeb348a020a": 2,
   "9706ad2f201c": 2,
   "84c77e28e4c9": 2,
-  "7a8cba963c8a": 5,
+  "29f6af5cf050": 5,
   "6f0e402b013e": 3,
   "c40030323c14": 3,
   "4fe28fba3662": 2,
+  "7a8cba963c8a": 4,
   "7188d898b197": 2,
   "8eea137d3454": 2,
   "152dcac606b0": 2,
@@ -208,6 +207,7 @@
   "cda0d8532c56": 2,
   "af75defeaa53": 2,
   "668b4aeca492": 3,
+  "e0610ad7c526": 2,
   "ddd79f4c2d9d": 3,
   "83454e47d460": 4,
   "11468c246b53": 2,
@@ -228,35 +228,20 @@
   "942356e75cc1": 2,
   "c67723686208": 2,
   "6a38621414dd": 2,
+  "b7ba09f30e22": 2,
   "f88d352e34a3": 3,
   "b95cad52cfb4": 3,
   "6b2723ce9b05": 3,
+  "5060144cd03d": 4,
   "6cfe3543737f": 2,
   "0950d2afa1e6": 5,
   "1e401531d6bb": 3,
   "3b8532007444": 2,
-  "5060144cd03d": 3,
   "27d6dd079c25": 2,
   "c17ea98fd9b0": 2,
   "b581032d75a3": 2
  },
  "posted": {
-  "vt:5c29ad0a2dae": {
-   "at": 1798683164.9009101,
-   "toks": [
-    "am",
-    "bulletin",
-    "december",
-    "headline",
-    "jamuna",
-    "latest",
-    "new",
-    "tv",
-    "বাংলাদেশ",
-    "সকাল"
-   ],
-   "score": 6.11
-  },
   "vt:932e3337035b": {
    "at": 1798684665.2855792,
    "toks": [
@@ -13584,6 +13569,37 @@
     "wait"
    ],
    "score": 6.38
+  },
+  "vt:d39df8fdbc67": {
+   "at": 1798856128.7613168,
+   "toks": [
+    "am",
+    "bulletin",
+    "headline",
+    "jamuna",
+    "january",
+    "latest",
+    "new",
+    "tv",
+    "বাংলাদেশ",
+    "সকাল"
+   ],
+   "score": 6.53
+  },
+  "vt:ee1e833f1864": {
+   "at": 1798856128.7613168,
+   "toks": [
+    "court",
+    "emirate",
+    "former",
+    "guernsey",
+    "million",
+    "order",
+    "pay",
+    "pilot",
+    "sovereign"
+   ],
+   "score": 5.73
   }
  },
  "wiki": {
@@ -13599,36 +13615,6 @@
   ]
  },
  "us_posted": {
-  "us:401cf4d70e70": {
-   "at": 1798683164.9009101,
-   "toks": [
-    "china",
-    "could",
-    "fear",
-    "invade",
-    "remark",
-    "stoke",
-    "taiwan",
-    "trump"
-   ],
-   "score": 7.52
-  },
-  "us:fe80f89bca88": {
-   "at": 1798683164.9009101,
-   "toks": [
-    "buy",
-    "cuba",
-    "don",
-    "host",
-    "it",
-    "newsmax",
-    "slam",
-    "sorry",
-    "strike",
-    "trump"
-   ],
-   "score": 6.9
-  },
   "us:d44a8c51f3de": {
    "at": 1798685865.5794837,
    "toks": [
