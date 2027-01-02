@@ -142,49 +142,53 @@
   }
  },
  "coverage": {
+  "89b553c70455": 2,
+  "f41c012b9d09": 8,
   "cc2162ff7170": 3,
+  "4fc2ff000e9c": 3,
   "be85e12880ea": 2,
+  "1fd6a21d0fdb": 10,
+  "eefbe545d249": 3,
+  "821f2d56b42a": 3,
   "eb823e56603d": 2,
   "1d70c5362184": 4,
-  "1fd6a21d0fdb": 10,
-  "755a09890b0d": 2,
+  "3fb14e1b67f9": 4,
   "8c086bc6615f": 2,
   "bc9063931053": 2,
-  "3e3698034e41": 3,
-  "6f0e402b013e": 4,
-  "be8b476dbaa9": 2,
-  "ea7ca2574bce": 8,
-  "3fb14e1b67f9": 4,
   "8ec4f7f9f1fe": 4,
-  "a9c151eec02a": 3,
-  "8674ce032531": 4,
-  "b7de961ac560": 3,
   "c3b2ed4a4c37": 2,
-  "7b785245516b": 2,
+  "70e447f7a3c2": 2,
+  "6f0e402b013e": 4,
+  "471ff13d38a6": 4,
+  "1972bebf4229": 2,
+  "8674ce032531": 4,
+  "a9c151eec02a": 3,
   "4c4f359b3fb7": 2,
+  "46b4e253cb1c": 2,
   "dbb5d07a800a": 2,
   "d890877a7d4e": 2,
+  "752ad1c35d0b": 2,
   "5397b9bf8a26": 2,
+  "b7de961ac560": 3,
   "4fb5e9da485b": 3,
   "fbc7ea40398d": 4,
   "d20fe4fabae5": 3,
   "701860df6c66": 2,
   "0e373498cf91": 3,
   "fccafd734041": 2,
-  "5ae03f137092": 2,
   "698b2035be81": 2,
-  "471ff13d38a6": 4,
   "a7f700b7a572": 2,
   "7ee19a62b1a2": 2,
   "729c39d5bb5f": 2,
   "2ed22dc73f5e": 3,
   "b03090cbf3de": 2,
-  "be98aaaa4bff": 2,
+  "5ae03f137092": 2,
   "7ca6dad39298": 3,
   "f97d53cc602d": 2,
   "2b1e0f9ee50d": 3,
   "9b102e4a0372": 2,
   "29f6af5cf050": 5,
+  "fcc5d955f78d": 2,
   "4fe28fba3662": 2,
   "f20754a9a88c": 4,
   "8eea137d3454": 2,
@@ -216,16 +220,16 @@
   "11468c246b53": 2,
   "a829b5501432": 2,
   "08554fecd226": 3,
-  "bc8762f83e46": 2,
+  "9706ad2f201c": 2,
   "9e749b970c94": 2,
   "4212706fc9b5": 2,
   "b2c08770c6cc": 2,
   "fe9a25e1a278": 3,
   "7db11b8628d2": 2,
-  "a91906e84b43": 2,
+  "e6c769c5c566": 2,
   "599ba751b9af": 4,
-  "d9fd072a3f29": 2,
   "5c780fe01e61": 2,
+  "d9fd072a3f29": 2,
   "fb539ad598e3": 2,
   "c4cfb39c3902": 2,
   "43e37c02d7a4": 2,
@@ -236,7 +240,6 @@
   "c67723686208": 2,
   "6a38621414dd": 2,
   "1eedb3373b07": 2,
-  "9706ad2f201c": 2,
   "e0610ad7c526": 2,
   "b95cad52cfb4": 3,
   "af75defeaa53": 2,
@@ -246,40 +249,6 @@
   "31572736ebf8": 2
  },
  "posted": {
-  "vt:28b6a61326b7": {
-   "at": 1798690365.75517,
-   "toks": [
-    "artvin",
-    "dakika",
-    "devrildi",
-    "erzurum",
-    "kara",
-    "kaza",
-    "otobü",
-    "son",
-    "var",
-    "ve",
-    "yaralılar",
-    "yolunda",
-    "ölü",
-    "şarampole"
-   ],
-   "score": 5.62
-  },
-  "vt:c20313860fb3": {
-   "at": 1798690365.75517,
-   "toks": [
-    "aftermath",
-    "golden",
-    "huge",
-    "rocket",
-    "state",
-    "trade",
-    "visit",
-    "warrior"
-   ],
-   "score": 5.62
-  },
   "vt:3f5c50326528": {
    "at": 1798690666.064942,
    "toks": [
@@ -13834,6 +13803,43 @@
     "وكشمير"
    ],
    "score": 5.73
+  },
+  "vt:cf5101af60f4": {
+   "at": 1798863329.229277,
+   "toks": [
+    "abu",
+    "advice",
+    "alert",
+    "all",
+    "clear",
+    "dhabi",
+    "dubai",
+    "fresh",
+    "issue",
+    "missile",
+    "phone",
+    "safety",
+    "uae"
+   ],
+   "score": 7.13
+  },
+  "vt:877d4c721b6c": {
+   "at": 1798863329.229277,
+   "toks": [
+    "jamuna",
+    "khamenei",
+    "mojataba",
+    "tv",
+    "usa",
+    "ইসরায়েল",
+    "খামেনি",
+    "বাঙ্কার",
+    "মিসাইল",
+    "মোজতাবা",
+    "যুক্তরাষ্ট্",
+    "হামলা"
+   ],
+   "score": 6.56
   }
  },
  "wiki": {
@@ -15974,6 +15980,50 @@
     "who"
    ],
    "score": 6.03
+  },
+  "us:df94b6a05beb": {
+   "at": 1798863329.229277,
+   "toks": [
+    "76er",
+    "buck",
+    "full",
+    "game",
+    "highlight",
+    "january",
+    "spur",
+    "wizard"
+   ],
+   "score": 8.59
+  },
+  "us:074569f9c391": {
+   "at": 1798863329.229277,
+   "toks": [
+    "base",
+    "centcom",
+    "dropped",
+    "irgc",
+    "island",
+    "moab",
+    "naval",
+    "used",
+    "wa"
+   ],
+   "score": 8.08
+  },
+  "us:a607053b73f4": {
+   "at": 1798863329.229277,
+   "toks": [
+    "alarm",
+    "dangerou",
+    "dem",
+    "iran",
+    "lawmaker",
+    "move",
+    "next",
+    "sound",
+    "strike"
+   ],
+   "score": 7.26
   }
  }
 }
