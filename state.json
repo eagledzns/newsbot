@@ -1,10 +1,5 @@
 {
  "page_cache": {
-  "https://www.nutshelltoday.com/article/hasina-petrapole-five-minutes-zero-line-analysis": {
-   "title": "Five minutes at the zero line",
-   "desc": "Analysis of Sheikh Hasina’s five-minute Petrapole appearance, India’s official account and unresolved questions over sovereignty, border politics and extradition.",
-   "ts": 1798623064
-  },
   "https://www.nutshelltoday.com/article/us-cuba-attack-illegal-legal-experts": {
    "title": "US Faces Global Backlash as More Than 100 Legal Experts Call Its Cuba Attack Illegal",
    "desc": "More than 100 international law experts call the US attack on Cuba illegal as world powers urge Washington against another strike.",
@@ -103,31 +98,33 @@
  },
  "coverage": {
   "07af1d710666": 11,
-  "58da3f8a3152": 7,
   "713e8af387ba": 7,
+  "efc75cb7799e": 7,
   "dec671c6c896": 6,
-  "acbd79a3d4b7": 3,
+  "a8c29c27fc66": 2,
   "00e05d855d44": 4,
   "9285b16f17a4": 4,
-  "a8c29c27fc66": 2,
-  "eb4899959351": 5,
   "3e0ac28fb786": 2,
+  "eb4899959351": 5,
   "1501fda01b6b": 4,
   "638e1b046ccf": 2,
-  "73b2eec01000": 8,
   "76b5b4669f38": 2,
+  "73b2eec01000": 8,
   "99914369e17e": 2,
   "5397b9bf8a26": 3,
   "7d4d154d7fb5": 2,
   "8674ce032531": 4,
   "5ee6b20b2c1b": 2,
   "07d12f1c71db": 2,
+  "25e4b242fce3": 3,
+  "cf6893a61023": 3,
   "acf729e218ff": 2,
   "9018668346d3": 3,
   "7b3a145b576e": 2,
   "d7eb21a9f69e": 2,
   "1fd6a21d0fdb": 7,
   "cff6172cc807": 2,
+  "4c4f359b3fb7": 3,
   "909cc5f94f89": 3,
   "67244df3a1b0": 3,
   "74918a719b2d": 2,
@@ -135,7 +132,6 @@
   "8b4325b60253": 2,
   "c3b2ed4a4c37": 2,
   "aca52a481b4f": 3,
-  "cf6893a61023": 2,
   "fcdc87f7b1de": 2,
   "31de40db46f0": 2,
   "3ec65fdd626b": 2,
@@ -151,8 +147,8 @@
   "9750bbb60d5b": 2,
   "ce34c3da83c4": 2,
   "a7e0eed7daf5": 2,
-  "729c39d5bb5f": 2,
   "9c226c25bd05": 2,
+  "729c39d5bb5f": 2,
   "708ff06b3f9f": 2,
   "f97d53cc602d": 2,
   "752ad1c35d0b": 2,
@@ -161,33 +157,31 @@
   "a829b5501432": 2,
   "eb823e56603d": 2,
   "cd74926b46e6": 3,
-  "471ff13d38a6": 4,
   "698b2035be81": 2,
+  "471ff13d38a6": 4,
   "a7f700b7a572": 2,
   "9465ced6fed5": 2,
   "bc8762f83e46": 2,
   "88997aeba511": 2,
-  "a62a5d93866c": 4,
   "8eea137d3454": 2,
   "45b308f22a8d": 2,
+  "267a39eb34c4": 3,
   "a141a5321918": 3,
-  "5f2c5a0e7d10": 2,
   "44eb6e07d2d4": 4,
   "f43e54546b5c": 2,
   "ddee8d0e2e6f": 2,
   "cd177e664523": 2,
-  "df809cd18fd4": 2,
   "5aa233551e61": 3,
   "e29fef941046": 2,
+  "5dcfc05dc96c": 2,
   "80370b664176": 2,
   "9e749b970c94": 2,
   "e6a1fa928635": 2,
-  "906801f103fd": 2,
   "7315462722c3": 2,
   "ae318e554bc1": 2,
-  "fb539ad598e3": 2,
   "69c28606e11d": 2,
   "8e36d3166b2d": 2,
+  "fb539ad598e3": 2,
   "43e37c02d7a4": 2,
   "83454e47d460": 4,
   "d5b785a03351": 2,
@@ -200,40 +194,6 @@
   "c40030323c14": 2
  },
  "posted": {
-  "vt:e409a3fd5817": {
-   "at": 1798709583.1251767,
-   "toks": [
-    "ceza",
-    "dört",
-    "kanala",
-    "lhan",
-    "lira",
-    "milyon",
-    "rtük",
-    "sözcü",
-    "taşcı",
-    "verdi"
-   ],
-   "score": 6.32
-  },
-  "vt:7cda7ab744b0": {
-   "at": 1798709583.1251767,
-   "toks": [
-    "ai",
-    "amid",
-    "attack",
-    "bolster",
-    "cyber",
-    "driven",
-    "finalise",
-    "pakistan",
-    "plan",
-    "raast",
-    "response",
-    "strategic"
-   ],
-   "score": 6.03
-  },
   "vt:f822b73715f0": {
    "at": 1798709883.0557277,
    "toks": [
@@ -14531,6 +14491,35 @@
     "للطيران"
    ],
    "score": 6.03
+  },
+  "vt:44ef90c12da1": {
+   "at": 1798882544.3912969,
+   "toks": [
+    "ekattor",
+    "gopalganj",
+    "latest",
+    "tv",
+    "update",
+    "এবা",
+    "গোপালগঞ্জ",
+    "ঘটব",
+    "থমথম"
+   ],
+   "score": 6.04
+  },
+  "vt:4f747ad40655": {
+   "at": 1798882544.3912969,
+   "toks": [
+    "akaryakıt",
+    "bir",
+    "daha",
+    "fiyatları",
+    "güncel",
+    "indirim",
+    "mazot",
+    "motorine"
+   ],
+   "score": 5.62
   }
  },
  "wiki": {
